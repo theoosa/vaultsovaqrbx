@@ -4,7 +4,7 @@ projeto: Fight a Goblin (SOVAQ Studios)
 fase: 1 — protótipo visual do combate
 atualizado_em: 2026-11-16
 place: "Lute contra um Goblin" (placeId 98446777448097)
-tags: [roblox, combate, prototipo, nuke, animacao, vfx, camera, sistema-solar/lua, status/revisar]
+tags: [roblox, combate, prototipo, nuke, animacao, vfx, camera, sistema-solar/lua, status/revisar, orbita/p7]
 orbita: lua
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]", "[[Planeta 3 - Game Feel]]"]
 status: revisar

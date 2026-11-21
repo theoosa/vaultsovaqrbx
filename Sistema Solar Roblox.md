@@ -7,19 +7,37 @@ tags: [roblox, sistema-solar/mapa]
 
 # 🌌 Sistema Solar Roblox
 
-Mapa do vault. Tudo o que sabemos sobre Roblox está organizado como um sistema solar: quanto mais perto do Sol, mais
-importante e mais geral é a nota.
+Mapa do vault. O sistema solar vive no **grafo** (o Graph view 2D e o plugin 3D Graph): as notas ficam nas pastas de
+sempre, e são as ligações e as cores que formam o Sol, os planetas, as luas, os cometas e os asteroides. Quanto mais
+perto do Sol, mais importante e mais geral é a nota.
 
-| Corpo | O que é | Pasta |
-|---|---|---|
-| ☀️ **Sol** | Princípios que valem pra **qualquer** jogo de Roblox | `1 ☀️ Sol` |
-| 🪐 **Planetas** | Grandes áreas de conhecimento, em órbita por importância | `2 🪐 Planetas` |
-| 🌙 **Luas** | Notas específicas de um planeta: estudos com dados, sistemas, documentação técnica | `3 🌙 Luas` |
-| ☄️ **Cometas** | Vídeos e ideias úteis, mas pontuais ou ainda não validados | `4 ☄️ Cometas` |
-| 🪨 **Asteroides** | Notas antigas, incompletas ou desatualizadas. Ficam guardadas, com o problema anotado | `5 🪨 Asteroides` |
+| Corpo | O que é | Tag | Cor no grafo |
+|---|---|---|---|
+| ☀️ **Sol** | Princípios que valem pra **qualquer** jogo de Roblox (e este mapa) | `sistema-solar/sol` | dourado |
+| 🪐 **Planetas** | Grandes áreas de conhecimento, em órbita por importância | `sistema-solar/planeta` | uma cor por planeta |
+| 🛰️ **Projeto** | Hub do jogo atual | `sistema-solar/projeto` | branco |
+| 🌙 **Luas** | Notas específicas de um planeta: estudos com dados, sistemas, documentação técnica | `sistema-solar/lua` + `orbita/pN` | tom claro da cor do seu planeta |
+| ☄️ **Cometas** | Vídeos e ideias úteis, mas pontuais ou ainda não validados | `sistema-solar/cometa` | ciano |
+| 🪨 **Asteroides** | Notas antigas, incompletas ou desatualizadas. Ficam guardadas, com o problema anotado | `sistema-solar/asteroide` | marrom |
 
 Cada nota tem no frontmatter `orbita:` (sol, lua, cometa, asteroide), `planeta:` (o planeta que ela orbita; o primeiro
-é o principal) e a tag `sistema-solar/...`. Notas que precisam de revisão têm `status: revisar`.
+é o principal) e a tag `sistema-solar/...`. É o `planeta:` que liga cada lua e cada cometa ao seu planeta no grafo.
+Notas que precisam de revisão têm `status: revisar`. Os hubs do Sol e dos planetas ficam na pasta `Sistema Solar`.
+
+**Cores em degradê:** do quente perto do Sol ao frio longe dele. Planetas 1 laranja → 2 coral → 3 rosa → 4 magenta →
+5 roxo → 6 violeta → 7 azul. Cada lua e cada cometa leva a tag `orbita/pN` do seu planeta principal, e a lua fica com a
+versão clara da cor dele. As regras de cor ficam em `.obsidian/graph.json` (2D, vale a primeira regra que combina) e em
+`.obsidian/plugins/3d-graph/data.json` (3D, vale a última).
+
+**Órbitas em escala:** o grafo é uma simulação de física e não fixa posições. A versão exata está no canvas
+[[Sistema Solar - Órbitas]]:
+- o Sol fica no centro;
+- os planetas ficam em órbitas a cada 720 unidades, separados por ângulos iguais de 51,4°;
+- as luas ficam em anéis em volta do seu planeta;
+- o cinturão de asteroides fica entre os planetas 4 e 5;
+- os cometas ficam no anel de fora, na direção do seu planeta.
+
+Os anéis são desenhados pelo `Sistema Solar/Órbitas.svg`.
 
 ## ☀️ O Sol
 **[[Sol - Fundamentos Roblox]]**: as leis que aparecem em várias fontes e servem pra qualquer projeto. O núcleo é o
@@ -60,7 +78,7 @@ Nenhum foi apagado. Cada um tem um aviso no topo com o problema e uma sugestão.
 
 | Nota | Onde está | Problema | Sugestão |
 |---|---|---|---|
-| [[LISTA]] | `5 🪨 Asteroides` | Cronograma da semana de 17/11, sem data e sem links | Arquivar como histórico ou atualizar |
+| [[LISTA]] | raiz do vault | Cronograma da semana de 17/11, sem data e sem links | Arquivar como histórico ou atualizar |
 | [[GoblinLord_AssetNotes]] | `GoblinLord/art/...` | Goblin Lord realista (v1), substituído pelo [[GoblinLord_v3_AssetNotes]] | Manter como histórico |
 
 Luas que precisam de revisão (`status: revisar`), mas continuam na órbita:
@@ -87,7 +105,9 @@ delas quebrariam.
 
 ## Como manter o sistema
 1. Link novo → [[Vídeos Úteis]] (fila).
-2. Estudar seguindo [[_Como estudo os vídeos]]. A nota nasce em `4 ☄️ Cometas`.
-3. Promover a lua (`3 🌙 Luas/Estudos`) quando outra fonte confirmar ou quando trouxer números e casos reais.
+2. Estudar seguindo [[_Como estudo os vídeos]]. A nota nasce em `Vídeos Úteis` com `orbita: cometa`, a tag
+   `sistema-solar/cometa` e o `planeta:` certo.
+3. Promover a lua (trocar pra `orbita: lua` e `sistema-solar/lua`) quando outra fonte confirmar ou quando trouxer
+   números e casos reais. A nota não muda de pasta.
 4. O que valer pra qualquer jogo entra no [[00 - Conhecimento Consolidado]]; o planeta ganha o link.
 5. Nota velha ou superada → aviso de asteroide no topo. Nunca apagar.

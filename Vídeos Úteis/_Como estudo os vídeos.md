@@ -2,7 +2,7 @@
 tipo: processo
 orbita: lua
 planeta: ["[[Planeta 6 - Métricas e Processo]]"]
-tags: [sistema-solar/lua]
+tags: [sistema-solar/lua, orbita/p6]
 ---
 
 # Processo padrão: "Claude, veja este vídeo"
@@ -20,8 +20,8 @@ Sempre que o Théo pedir para ver um vídeo:
 tradução automática). Sem legenda (vídeo só com música, ou carrossel de fotos): pausar em vários tempos e ler o texto da
 tela pelos frames. Clipes curtos do mesmo criador viram **uma nota por criador**, com o link de cada dica.
 
-**Onde arquivar (desde 2026-11-21, [[Sistema Solar Roblox]]):** o "nesta pasta" do passo 3 agora é `4 ☄️ Cometas`,
-com `orbita: cometa` e `planeta:` no frontmatter. A nota vira lua (`3 🌙 Luas/Estudos`) quando outra fonte confirma ou
-quando traz números e casos reais. No passo 5, adicionar também o link no hub do planeta.
+**No grafo (desde 2026-11-21, [[Sistema Solar Roblox]]):** a nota nova continua nesta pasta, com `orbita: cometa`,
+a tag `sistema-solar/cometa` e `planeta:` no frontmatter. Ela vira lua (`orbita: lua`, tag `sistema-solar/lua`) quando
+outra fonte confirma ou quando traz números e casos reais. No passo 5, adicionar também o link no hub do planeta.
 
 Fila de vídeos: colar os links na nota [[Vídeos Úteis]].

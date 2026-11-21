@@ -2,7 +2,7 @@
 orbita: lua
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
 status: revisar
-tags: [sistema-solar/lua, status/revisar]
+tags: [sistema-solar/lua, status/revisar, orbita/p7]
 ---
 
 > [!warning] Precisa de revisão (desatualizada)

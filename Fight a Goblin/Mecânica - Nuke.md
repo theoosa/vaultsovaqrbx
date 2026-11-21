@@ -4,7 +4,7 @@ projeto: Fight a Goblin (SOVAQ Studios)
 sistema: Nuke
 definido_por: Théo
 atualizado_em: 2026-11-16
-tags: [roblox, combate, nuke, armas, onboarding, game-feel, multiplayer, sistema-solar/lua]
+tags: [roblox, combate, nuke, armas, onboarding, game-feel, multiplayer, sistema-solar/lua, orbita/p2]
 orbita: lua
 planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 3 - Game Feel]]"]
 ---

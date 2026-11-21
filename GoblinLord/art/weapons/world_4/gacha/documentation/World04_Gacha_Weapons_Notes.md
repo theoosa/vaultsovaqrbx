@@ -1,7 +1,7 @@
 ---
 orbita: lua
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
-tags: [sistema-solar/lua]
+tags: [sistema-solar/lua, orbita/p7]
 ---
 
 # WORLD_04_GACHA_WEAPONS — Notas (Sovaq Studios · Mundo 4, The Everfrost Frontier)

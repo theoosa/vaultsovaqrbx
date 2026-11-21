@@ -4,7 +4,7 @@ canal: "@lihfolk (TikTok)"
 formato: 2 vídeos (205 s e 125 s); o link ZSpE5krRn é duplicata do ZSpE5Jsun
 estudado_em: 2026-11-21
 fonte_transcricao: legendas automáticas do TikTok (ASR, inglês)
-tags: [roblox, ia, 3d, vfx, animacao, inimigos, thumbnails, ctr, ads, sistema-solar/cometa]
+tags: [roblox, ia, 3d, vfx, animacao, inimigos, thumbnails, ctr, ads, sistema-solar/cometa, orbita/p7]
 orbita: cometa
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]", "[[Planeta 5 - Marketing e Lançamento]]"]
 ---

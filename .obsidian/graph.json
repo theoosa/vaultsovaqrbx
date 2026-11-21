@@ -6,17 +6,158 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "tag:#sistema-solar/sol",
+      "color": {
+        "a": 1,
+        "rgb": 16765276
+      }
+    },
+    {
+      "query": "tag:#sistema-solar/mapa",
+      "color": {
+        "a": 1,
+        "rgb": 16771496
+      }
+    },
+    {
+      "query": "file:\"Planeta 1 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 15967305
+      }
+    },
+    {
+      "query": "file:\"Planeta 2 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 15948361
+      }
+    },
+    {
+      "query": "file:\"Planeta 3 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 15944066
+      }
+    },
+    {
+      "query": "file:\"Planeta 4 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 15944145
+      }
+    },
+    {
+      "query": "file:\"Planeta 5 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 12995059
+      }
+    },
+    {
+      "query": "file:\"Planeta 6 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 7752179
+      }
+    },
+    {
+      "query": "file:\"Planeta 7 - \"",
+      "color": {
+        "a": 1,
+        "rgb": 4813299
+      }
+    },
+    {
+      "query": "tag:#sistema-solar/projeto",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
+      "query": "tag:#sistema-solar/asteroide",
+      "color": {
+        "a": 1,
+        "rgb": 10128508
+      }
+    },
+    {
+      "query": "tag:#sistema-solar/cometa",
+      "color": {
+        "a": 1,
+        "rgb": 13629695
+      }
+    },
+    {
+      "query": "tag:#orbita/p1",
+      "color": {
+        "a": 1,
+        "rgb": 15781544
+      }
+    },
+    {
+      "query": "tag:#orbita/p2",
+      "color": {
+        "a": 1,
+        "rgb": 15773608
+      }
+    },
+    {
+      "query": "tag:#orbita/p3",
+      "color": {
+        "a": 1,
+        "rgb": 15771840
+      }
+    },
+    {
+      "query": "tag:#orbita/p4",
+      "color": {
+        "a": 1,
+        "rgb": 15771873
+      }
+    },
+    {
+      "query": "tag:#orbita/p5",
+      "color": {
+        "a": 1,
+        "rgb": 14526704
+      }
+    },
+    {
+      "query": "tag:#orbita/p6",
+      "color": {
+        "a": 1,
+        "rgb": 12298480
+      }
+    },
+    {
+      "query": "tag:#orbita/p7",
+      "color": {
+        "a": 1,
+        "rgb": 11057648
+      }
+    },
+    {
+      "query": "tag:#sistema-solar/lua",
+      "color": {
+        "a": 1,
+        "rgb": 13161440
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.5,
+  "lineSizeMultiplier": 0.6,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.38230109687699504,
-  "close": true
+  "centerStrength": 0.45,
+  "repelStrength": 14,
+  "linkStrength": 0.7,
+  "linkDistance": 180,
+  "scale": 0.27268599173600333,
+  "close": false
 }

@@ -4,7 +4,7 @@ canal: "@momentumcash (TikTok)"
 formato: 20 clipes curtos (8–26 s), todos no formato "Tell your Claude agent to..."
 estudado_em: 2026-11-21
 fonte_transcricao: legendas automáticas do TikTok (eng-US, tradução automática)
-tags: [roblox, claude, workflow, sfx, game-feel, ux, loja, thumbnails, marketing, performance, ideias, sistema-solar/cometa]
+tags: [roblox, claude, workflow, sfx, game-feel, ux, loja, thumbnails, marketing, performance, ideias, sistema-solar/cometa, orbita/p3]
 orbita: cometa
 planeta: ["[[Planeta 3 - Game Feel]]", "[[Planeta 7 - Produção - Arte e Técnica]]", "[[Planeta 5 - Marketing e Lançamento]]"]
 ---

@@ -5,7 +5,7 @@ titulo_original: "How My 100 Player AI Roblox Game Made 2,000,000 Robux (NO BULL
 url: https://youtu.be/KoGT6LokHBE
 duracao: "24:06"
 estudado_em: 2026-11-15
-tags: [roblox, monetizacao, nicho, ia, thumbnails, ads, workflow, sistema-solar/lua]
+tags: [roblox, monetizacao, nicho, ia, thumbnails, ads, workflow, sistema-solar/lua, orbita/p1]
 orbita: lua
 planeta: ["[[Planeta 1 - Ideia, Nicho e Fantasia]]", "[[Planeta 4 - Monetização]]", "[[Planeta 5 - Marketing e Lançamento]]"]
 ---

@@ -6,7 +6,7 @@ url: https://youtu.be/Apjn_rwLpZc
 duracao: "14:54"
 publicado_em: 2026-11-16
 estudado_em: 2026-11-17
-tags: [roblox, nicho, ideia-de-jogo, publico, comunidade, anime, tendencias, monetizacao, sistema-solar/lua]
+tags: [roblox, nicho, ideia-de-jogo, publico, comunidade, anime, tendencias, monetizacao, sistema-solar/lua, orbita/p1]
 orbita: lua
 planeta: ["[[Planeta 1 - Ideia, Nicho e Fantasia]]", "[[Planeta 4 - Monetização]]"]
 ---
