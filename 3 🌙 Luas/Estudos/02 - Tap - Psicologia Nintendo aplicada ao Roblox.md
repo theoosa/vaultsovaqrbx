@@ -5,7 +5,9 @@ titulo_original: "Apply this and your Roblox Game will Feel 100x Better (NO BULL
 url: https://youtu.be/ePsW6SU6Kb4
 duracao: "14:12"
 estudado_em: 2026-11-15
-tags: [roblox, game-feel, sound-design, feedback-visual, suspense, monetizacao, pricing]
+tags: [roblox, game-feel, sound-design, feedback-visual, suspense, monetizacao, pricing, sistema-solar/lua]
+orbita: lua
+planeta: ["[[Planeta 3 - Game Feel]]", "[[Planeta 4 - Monetização]]"]
 ---
 
 # Tap — Psicologia Nintendo aplicada ao Roblox

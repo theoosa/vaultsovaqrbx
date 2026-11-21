@@ -4,7 +4,9 @@ projeto: Fight a Goblin (SOVAQ Studios)
 definido_por: Théo
 versao: W1-1.0
 atualizado_em: 2026-11-19
-tags: [roblox, chefes, hp, balanceamento, mundo-1]
+tags: [roblox, chefes, hp, balanceamento, mundo-1, sistema-solar/lua]
+orbita: lua
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]"]
 ---
 
 # Balanceamento: Chefes do Mundo 1 (versão W1-1.0)

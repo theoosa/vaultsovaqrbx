@@ -4,8 +4,14 @@ projeto: Fight a Goblin (SOVAQ Studios)
 fase: 1 — protótipo visual do combate
 atualizado_em: 2026-11-16
 place: "Lute contra um Goblin" (placeId 98446777448097)
-tags: [roblox, combate, prototipo, nuke, animacao, vfx, camera]
+tags: [roblox, combate, prototipo, nuke, animacao, vfx, camera, sistema-solar/lua, status/revisar]
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]", "[[Planeta 3 - Game Feel]]"]
+status: revisar
 ---
+
+> [!warning] Precisa de revisão (desatualizada)
+> Esta nota descreve a fase 1 (16/11): "tudo só no cliente", dano cosmético, "sem combo fixo" e 0,5 s entre golpes. Depois disso vieram o dano no servidor (`Combat.BasicHit`), o combo de 4 golpes e os 0,40 s (ver [[Balanceamento - Dano das Armas Mundo 1]]). **Sugestão:** acrescentar uma seção "Estado atual" e manter o resto como histórico.
 
 # Protótipo de Combate — documentação técnica
 

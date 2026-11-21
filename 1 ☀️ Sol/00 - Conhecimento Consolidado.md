@@ -3,6 +3,8 @@ tipo: conhecimento-consolidado
 projeto: Fight a Goblin (SOVAQ Studios)
 atualizado_em: 2026-11-21
 fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]", "[[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]", "[[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]", "[[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]", "[[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]", "[[09 - TikTok - Jaymeal - Bounce rate e playtime]]", "[[10 - TikTok - Vários - UI, 3D, animação e live ops]]"]
+orbita: sol
+tags: [sistema-solar/sol]
 ---
 
 # Conhecimento Consolidado: Vídeos Úteis

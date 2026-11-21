@@ -5,7 +5,9 @@ url: https://vt.tiktok.com/ZSpEPvVKj/
 duracao: "3:00"
 estudado_em: 2026-11-21
 fonte_transcricao: legendas automáticas do TikTok (ASR, inglês)
-tags: [roblox, ads, ctr, thumbnails, marketing]
+tags: [roblox, ads, ctr, thumbnails, marketing, sistema-solar/cometa]
+orbita: cometa
+planeta: ["[[Planeta 5 - Marketing e Lançamento]]"]
 ---
 
 # @skumstudio — Como rodar ads gastando até US$ 20/dia

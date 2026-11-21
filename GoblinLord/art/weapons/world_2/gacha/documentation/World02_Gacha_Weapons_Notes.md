@@ -1,3 +1,9 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+tags: [sistema-solar/lua]
+---
+
 # WORLD_02_GACHA_WEAPONS — Notas (Sovaq Studios · Mundo 2, fantasia medieval / RPG)
 
 Seis armas de gacha (7 malhas: as Gêmeas são duas espadas), modeladas a partir da prancha do Gemini

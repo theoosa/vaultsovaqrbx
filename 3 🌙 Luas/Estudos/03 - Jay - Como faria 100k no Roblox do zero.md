@@ -5,7 +5,9 @@ titulo_original: "how i'd make $100,000 on roblox starting from $0"
 url: https://youtu.be/hB9L0aZJDNo
 duracao: "13:44"
 estudado_em: 2026-11-15
-tags: [roblox, core-loop, game-fantasy, mvp, algoritmo, metricas, consistencia]
+tags: [roblox, core-loop, game-fantasy, mvp, algoritmo, metricas, consistencia, sistema-solar/lua]
+orbita: lua
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 1 - Ideia, Nicho e Fantasia]]", "[[Planeta 6 - Métricas e Processo]]"]
 ---
 
 # Jay (Build by Jay) — Como eu faria US$ 100k no Roblox começando do zero

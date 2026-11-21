@@ -1,3 +1,13 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+status: revisar
+tags: [sistema-solar/lua, status/revisar]
+---
+
+> [!warning] Precisa de revisão (desatualizada)
+> A inspeção de 17/11 cita `BASIC_INTERVAL` = 0,5 s. Hoje o valor é **0,40 s** (Théo, 19/11; ver [[Balanceamento - Dano das Armas Mundo 1]]). **Sugestão:** atualizar os tempos citados.
+
 # Ataques básicos por classe — Notas (Sovaq Studios)
 
 ## O que existe no projeto (inspeção, 17/11/2026)

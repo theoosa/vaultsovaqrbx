@@ -4,7 +4,9 @@ canal: "@builttbyjay (TikTok) — mesmo Jay de [[03 - Jay - Como faria 100k no R
 formato: 3 vídeos (56 s, 158 s, 87 s)
 estudado_em: 2026-11-21
 fonte_transcricao: legendas automáticas do TikTok (ASR, inglês)
-tags: [roblox, core-loop, retencao, d1, ptr, game-design, consistencia]
+tags: [roblox, core-loop, retencao, d1, ptr, game-design, consistencia, sistema-solar/lua]
+orbita: lua
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 6 - Métricas e Processo]]"]
 ---
 
 # Jay (TikTok) — Core loop, D1 e habilidade de game design

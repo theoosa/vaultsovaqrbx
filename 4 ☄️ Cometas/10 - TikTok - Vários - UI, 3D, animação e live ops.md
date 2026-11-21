@@ -3,7 +3,9 @@ tipo: estudo-de-video
 canal: "vários (TikTok): @oddblockstudios, @adamdoesroblox, @phoxik.dev, @trixoitdev, @secretlyatk, @santonixs"
 formato: 6 clipes curtos; 3 sem fala, analisados pelos frames e pelo texto na tela
 estudado_em: 2026-11-21
-tags: [roblox, ui, figma, 3d, ia, live-ops, cutscene, vfx]
+tags: [roblox, ui, figma, 3d, ia, live-ops, cutscene, vfx, sistema-solar/cometa]
+orbita: cometa
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]", "[[Planeta 5 - Marketing e Lançamento]]"]
 ---
 
 # Vários criadores — UI, 3D, animação e live ops

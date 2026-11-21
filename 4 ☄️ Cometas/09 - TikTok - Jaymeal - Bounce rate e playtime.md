@@ -4,7 +4,9 @@ canal: "@jaymealrblx (TikTok)"
 url: https://vt.tiktok.com/ZSpE5FkMR/
 formato: carrossel de 7 imagens (sem áudio), lido slide a slide
 estudado_em: 2026-11-21
-tags: [roblox, tutorial, funis, fomo, comunidade, competicao, retencao]
+tags: [roblox, tutorial, funis, fomo, comunidade, competicao, retencao, sistema-solar/cometa]
+orbita: cometa
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 6 - Métricas e Processo]]"]
 ---
 
 # Jaymeal — Dicas pra melhorar bounce rate e playtime médio

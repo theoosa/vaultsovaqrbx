@@ -1,3 +1,8 @@
+---
+orbita: cometa
+tags: [sistema-solar/cometa]
+---
+
 https://youtu.be/KoGT6LokHBE?is=yqydzWghxltPQlK_
 ✅ Estudado → [[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]
 
@@ -13,6 +18,7 @@ https://youtu.be/Apjn_rwLpZc
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
 ⚙️ Processo: [[_Como estudo os vídeos]]
+🌌 Mapa do vault: [[Sistema Solar Roblox]]
 
 Videos tik tok (todos estudados em 2026-11-21):
 
