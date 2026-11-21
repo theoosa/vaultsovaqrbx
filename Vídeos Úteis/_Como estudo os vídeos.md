@@ -12,4 +12,9 @@ Sempre que o Théo pedir para ver um vídeo:
 4. **Consolidar:** atualizar [[00 - Conhecimento Consolidado]] com o que é novo, citando a fonte, e a seção de aplicação no jogo atual da SOVAQ Studios.
 5. **Indexar:** adicionar o link da nota em [[Vídeos Úteis]].
 
+**TikTok:** não tem painel de transcrição. Abrir o link no navegador, ler o JSON `#__UNIVERSAL_DATA_FOR_REHYDRATION__`
+(`webapp.video-detail` → `itemStruct.video.subtitleInfos`) e baixar a legenda WebVTT (preferir `Source` ASR; MT é
+tradução automática). Sem legenda (vídeo só com música, ou carrossel de fotos): pausar em vários tempos e ler o texto da
+tela pelos frames. Clipes curtos do mesmo criador viram **uma nota por criador**, com o link de cada dica.
+
 Fila de vídeos: colar os links na nota [[Vídeos Úteis]].

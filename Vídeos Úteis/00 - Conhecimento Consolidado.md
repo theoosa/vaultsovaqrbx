@@ -1,8 +1,8 @@
 ---
 tipo: conhecimento-consolidado
 projeto: Fight a Goblin (SOVAQ Studios)
-atualizado_em: 2026-11-17
-fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]"]
+atualizado_em: 2026-11-21
+fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]", "[[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]", "[[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]", "[[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]", "[[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]", "[[09 - TikTok - Jaymeal - Bounce rate e playtime]]", "[[10 - TikTok - Vários - UI, 3D, animação e live ops]]"]
 ---
 
 # Conhecimento Consolidado: Vídeos Úteis
@@ -25,6 +25,13 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - Core loop em ≤ 4 passos: *faz → ganha → monetiza → repete.* (Jay #03)
 - **Primeiros 30–60 s são os mais viciantes**, com o jogador no gameplay imediatamente e sem espera. (Jay #03)
 - Onboarding curto + **boost de 15–30 min para novatos**. (Tap #02)
+- **Core loop explicável em < 10 s**, senão o jogo morre. (Jay #07)
+- **Escada de retenção:** viciado em 60 s → preso em 5 min → sessão de 20–30 min → motivo pra voltar amanhã. **Nunca
+  deixe o conteúdo acabar em uma sessão.** (Jay #07)
+- **Tutorial por ação, não por texto:** poucas palavras por passo, com recompensa a cada passo. (Jaymeal #09)
+- **FOMO:** o jogador tem que sentir que perde algo se sair (eventos com hora marcada, itens limitados). (Jaymeal #09,
+  admin panel/live events do @trixoitdev #10)
+- **Competição visível** (leaderboards, raridades exibidas) funciona em qualquer gênero multiplayer. (Jaymeal #09)
 
 ## 3. Game feel (o que faz o jogo "parecer bom")
 - **Feedback visual** em todo acerto, progresso e drop raro (texto grande, VFX, números). (Tap #02)
@@ -33,6 +40,15 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - **Suspense** em toda revelação (tremer → rachar → revelar). (Tap #02)
 - **Mostre que o jogador importa:** impacto visível no mundo. (Tap #02)
 - "Pedra A vs. pedra B": a mesma ação com feedback sempre vence. (Tap #02)
+- **Pitch aleatório 0,92–1,08** em hits, passos e pickups, pra nenhum som repetir igual. Combina com o Dó-Ré-Mi: pitch
+  sobe no combo, com variação pequena por cima. (@momentumcash #05)
+- **Teste sem som:** todo evento importante tem que ser percebido só pelo visual. **Toda compra, upgrade e tarefa
+  completa precisa de resposta.** (@momentumcash #05)
+- **SFX com IA:** dá pra gerar candidatos (ElevenLabs), mas a curadoria e o balanceamento de volume/pitch/EQ são à mão.
+  (#05 vs. Tap #02)
+- **Teste "isso é IA?":** UI genérica, arte inconsistente e modelos fora da estética denunciam o jogo. Identidade visual
+  coerente. (@momentumcash #05)
+- **UI com game feel:** até um botão tem hover, press, gleam e partículas no clique. (@phoxik #10)
 
 ## 4. Progressão e monetização
 - Early game **muito rápido** → mid/late com uma **parede** → compra de pass ou poção. (Tap #02)
@@ -40,11 +56,23 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - **Conversion rate** pesa no algoritmo: dev products baratos e recompráveis (~9 R$) + **starter pack de tempo limitado** (~27 R$ / 72h). (Tap #02)
 - **Preços casados com os pacotes de Robux**, sem deixar troco "inútil". (Tap #02)
 - **Profundidade e rejogabilidade sem pay-to-win:** builds únicas, vários slots/caminhos, risco (ex.: perma-death) e cosméticos/revives/customização. *Bloodlines* fatura no Top Earning com ~6k CCU assim. (Tap #04)
+- **Loja estilo cardápio de fast food / loja mobile:** pouca escolha, hierarquia clara, cada item mostra o que faz, o
+  preço e por que vale. (@momentumcash #05)
 
 ## 5. Marketing e página do jogo
 - Separar **verba de ads** desde o início. (Tap #01)
 - **100+ thumbnails → top 10 → testar CTR.** Referência: 1–2% é média, 3–5%+ é bom. A thumbnail conta a fantasia. (Tap #01)
 - **Vídeo de gameplay na página é obrigatório**: sem ele, os cliques não viram plays. (Tap #01)
+- **Réguas de CTR:** média de mercado 1–2% (Tap); abaixo de 3% refaça (lihfolk, skum); **meta ≥ 5%** (skum); 4–6% com
+  ChatGPT adaptando thumbs vencedoras do nicho (lihfolk); ~8% com ForgeUI, segundo o skum.
+- **Thumbnails simples vencem:** dois painéis, ou um visual do jogador evoluindo. Adapte as vencedoras do nicho e teste
+  ~7 por 1 dia, cortando as piores. (lihfolk #06) Psicologia MrBeast: lacuna de curiosidade, contraste, reação.
+  (@momentumcash #05)
+- **Ads:** objetivo **"Plays", não "Engagement"** (~US$ 16/dia → 100+ jogadores/dia, segundo ele), **4–5 thumbs por
+  anúncio** com verba curta. **O anúncio tem que mostrar o que o jogo é de verdade**, senão o PTR morre. (skum #08)
+- **Marketing orgânico:** vídeos que escondem o nome do jogo ("que jogo é esse?" nos comentários) usando **um personagem
+  reconhecível** do jogo. Teste hooks e dobre a aposta no que comenta mais. (@momentumcash #05)
+- **Live ops no lançamento:** admin panel, itens "OG" grátis e eventos ao vivo geram FOMO e conteúdo. (@trixoitdev #10)
 
 ## 6. Métricas e processo
 - Métricas-chave: **playthrough rate**, playtime/engajamento, retenção D1, CTR, conversion rate. (Jay #03, Tap #02)
@@ -52,6 +80,20 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - **MVP rápido, volume e saber matar ideias.** (Jay #03)
 - **Workflow com IA:** Claude + Obsidian (memória de sistemas e estudos) + Figma MCP (thumbnails/UI/ícones). (Tap #01)
 - Consistência e visão de longo prazo. (Jay #03)
+- **IA não substitui habilidade de game design.** Sem entender core loop, um hit não se repete. Maratona, não corrida;
+  não se apegue aos jogos. (Jay #07)
+- **Funis de analytics** pra ver onde o jogador desiste e redesenhar com base nisso. (Jaymeal #09)
+- **Comunidade:** crítica é feedback; filtre o raciocínio e descarte o ódio vazio. (Jaymeal #09)
+- **Ideias:** trends do TikTok/Steam/memes **sem jogo popular no Roblox ainda**, construíveis em 48 h e rankeadas por
+  demanda e concorrência; ou tarefas satisfatórias de profissões incomuns. (@momentumcash #05)
+- **Pipeline de arte com IA:** **spec numérica antes do modelo** (hero, explodido, turnaround, medidas, hex, o que brilha
+  e o que se mexe) e construir a partir da spec, não da imagem (oddblock, momentum). **Crítico de animação quadro a
+  quadro** em loop. Inimigos com pacote completo de animações (block, dodge, hit direcional, stagger, stun, knock-up,
+  morte, spawn) e o Claude fazendo ~10 perguntas antes de gerar. (lihfolk #06)
+- **UI:** estudar a UI dos jogos de 100k+ CCU como referência de padrão e montar no Figma (adamdoesroblox, phoxik #10).
+- **Performance:** testar em celular fraco durante gameplay real; otimizar os 10 modelos mais pesados sem mudar o
+  visual. (@momentumcash #05)
+- **Agente que aprende:** toda semana, transformar os erros dos logs em regras de uma linha no CLAUDE.md. (@momentumcash #05)
 
 ---
 
@@ -73,3 +115,18 @@ Premissa: girar pets e traits, usar armas fortes para farmar bosses cada vez mai
 - [ ] **Comunidade antes e depois do lançamento (Tap #04):** Discord do jogo, teste fechado com alguns criadores de conteúdo para gerar vídeos e hype.
 - [ ] **Profundidade de builds (Tap #04):** combinações de arma + pet + trait que façam cada build parecer única, um bom motivo para recomeçar ou ter outro slot, e monetizar em cosméticos sem virar pay-to-win.
 - [ ] **Checar o público (Tap #04):** Fight a Goblin é para crianças ou para 16+? Isso muda risco, preço e tom. Público mais velho gasta mais.
+
+**Adições dos TikToks (2026-11-21):**
+- [ ] **Core loop em uma frase de < 10 s:** "Gira arma/pet/trait → bate no goblin → mata o boss → fica mais forte." (Jay #07)
+- [ ] **Hits com pitch aleatório 0,92–1,08** por cima do Dó-Ré-Mi do combo. (#05)
+- [ ] **Teste sem som** no combate e nos spins: crit, drop raro e morte do boss legíveis só pelo visual. (#05)
+- [ ] **Bosses com pacote completo de reações:** stagger, stun, knock-up, hit direcional, spawn/intro e morte. (lihfolk #06)
+- [ ] **Pedestal/ovo de reveal estilizado** pros spins, com partículas (estilo @secretlyatk #10).
+- [ ] **Leaderboard de dano/boss kills** e raridades visíveis pros outros. (Jaymeal #09)
+- [ ] **Tutorial por ação:** "Clique pra atacar" → hit → recompensa. Sem parágrafos. (Jaymeal #09)
+- [ ] **Funis no AnalyticsService:** spawn → 1º hit → 1º kill → 1º spin → 1º boss. (Jaymeal #09)
+- [ ] **Lançamento com live ops:** admin panel, item OG pra quem jogar no dia 1, eventos ao vivo. Natal/neve ajuda. (#10)
+- [ ] **Ads:** objetivo Plays, 4–5 thumbs no anúncio, meta de CTR ≥ 5%, thumb fiel ao combate real. (skum #08, lihfolk #06)
+- [ ] **TikTok orgânico** com o Goblin Lord como personagem reconhecível + hook de curiosidade. (#05)
+- [ ] **Loja clara** (o que faz, preço, por quê) + **teste em celular fraco** com o VFX do combate ligado. (#05)
+- [ ] **Teste "isso é IA?"** nas armas dos 4 mundos: o mesmo estilo de arte em todas. (#05)

@@ -12,43 +12,43 @@ https://youtu.be/Apjn_rwLpZc
 
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
-⚙️ Processo: [[_Como estudo os vídeos[]
+⚙️ Processo: [[_Como estudo os vídeos]]
 
-Videos tik tok:
+Videos tik tok (todos estudados em 2026-11-21):
 
-https://vt.tiktok.com/ZSpEPPhcv/
-https://vt.tiktok.com/ZSpEPxJcP/
-https://vt.tiktok.com/ZSpEPpfhT/
-https://vt.tiktok.com/ZSpEPWgC3/
-https://vt.tiktok.com/ZSpEPQ3tX/
-https://vt.tiktok.com/ZSpEP5ydL/
-https://vt.tiktok.com/ZSpEPga9w/
-https://vt.tiktok.com/ZSpEPGRvq/
-https://vt.tiktok.com/ZSpEPyQ4E/
-https://vt.tiktok.com/ZSpEPCdsd/
-https://vt.tiktok.com/ZSpEPGXrX/
-https://vt.tiktok.com/ZSpEP39rb/
-https://vt.tiktok.com/ZSpE5dR5K/
-https://vt.tiktok.com/ZSpE5JbXY/
-https://vt.tiktok.com/ZSpEP3DGR/
-https://vt.tiktok.com/ZSpE5Jsun/
-https://vt.tiktok.com/ZSpE5krRn/
-https://vt.tiktok.com/ZSpE5NYnP/
-https://vt.tiktok.com/ZSpE5dcqa/
-https://vt.tiktok.com/ZSpE5M41u/
-https://vt.tiktok.com/ZSpEPvvk4/
-https://vt.tiktok.com/ZSpE5LFFk/
-https://vt.tiktok.com/ZSpEPTaE1/
-https://vt.tiktok.com/ZSpEPofm1/
-https://vt.tiktok.com/ZSpE5NFr2/
-https://vt.tiktok.com/ZSpE5NL6y/
-https://vt.tiktok.com/ZSpE5LHg5/
-https://vt.tiktok.com/ZSpE5koB6/
-https://vt.tiktok.com/ZSpE5Bjq2/
-https://vt.tiktok.com/ZSpE5FkMR/
-https://vt.tiktok.com/ZSpEPvVKj/
-https://vt.tiktok.com/ZSpE5UDFH/
-https://vt.tiktok.com/ZSpE5DxTw/
+https://vt.tiktok.com/ZSpEPPhcv/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpEPxJcP/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPpfhT/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpEPWgC3/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPQ3tX/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEP5ydL/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPga9w/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPGRvq/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPyQ4E/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPCdsd/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPGXrX/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEP39rb/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5dR5K/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5JbXY/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEP3DGR/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5Jsun/ ✅ [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]
+https://vt.tiktok.com/ZSpE5krRn/ ✅ [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]
+https://vt.tiktok.com/ZSpE5NYnP/ ✅ [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]
+https://vt.tiktok.com/ZSpE5dcqa/ ✅ [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]
+https://vt.tiktok.com/ZSpE5M41u/ ✅ [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]
+https://vt.tiktok.com/ZSpEPvvk4/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpE5LFFk/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpEPTaE1/ ✅ [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]
+https://vt.tiktok.com/ZSpEPofm1/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5NFr2/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5NL6y/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5LHg5/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5koB6/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5Bjq2/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5FkMR/ ✅ [[09 - TikTok - Jaymeal - Bounce rate e playtime]]
+https://vt.tiktok.com/ZSpEPvVKj/ ✅ [[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]
+https://vt.tiktok.com/ZSpE5UDFH/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpE5DxTw/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
 
 
 pedro homossexual
