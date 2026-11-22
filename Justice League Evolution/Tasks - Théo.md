@@ -24,8 +24,7 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 - [ ] **T02 · Prompts para o Pedro** — P0 · ~2h · *destrava o Pedro na segunda*
   - Seguir o pipeline do vault: **spec numérica antes do modelo** (hero shot, turnaround, medidas, hex, o que brilha)
     e o Claude fazendo ~10 perguntas antes de gerar (lihfolk #06, #05).
-  - Prompts: 12 heróis (fiéis ao canon; **a lista de personagens ainda vai ser definida** e precisa sair até segunda
-    à noite), inimigos (gangues de Gotham; LexCorp, robô e alienígena de Metrópolis),
+  - Prompts: os 24 personagens da lista do Design, seção 5 (fiéis ao canon), inimigos (gangues de Gotham; LexCorp, robô e alienígena de Metrópolis),
     6 chefes (Pinguim, Charada, Coringa, Lex Luthor com armadura, Metallo, Brainiac), 10 pets, conceito do lobby
     e da pista de Gotham e de Metrópolis, e 10+ thumbnails.
   - Pronto quando: os prompts estiverem em `Justice League Evolution/Prompts/` e o Pedro tiver começado.
@@ -61,7 +60,11 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
   - Combo de ataque genérico para todos os heróis (3 golpes), loop de treino por tipo de estação, reação a golpe e
     morte dos inimigos, intro e 2–3 ataques telegrafados por chefe.
   - Lição do Fight a Goblin: **verificar no avatar real em Play**, não só no boneco de preview.
-- [ ] **T09 · Heróis** — P0 · ~2h · depende dos modelos do Pedro (P06)
+- [ ] **T21 · Versões evoluídas do Mundo 2** — P0 · ~3h · terça
+  - Green Arrow (traje blindado do Dawn of DC), **Flash Wally West**, Mulher-Maravilha (armadura da Águia Dourada),
+    Superman com o traje preto de regeneração e **Batman de *The Dark Knight* (TDK)**. Gerar com IA a partir dos prompts e ajustar no estilo dos modelos do Pedro. Conferir o canon
+    (wiki + arte oficial) e anotar as fontes.
+- [ ] **T09 · Heróis** — P0 · ~2h · depende dos modelos do Pedro (P06) e do T21
   - Compra em sequência com Vitórias, troca de avatar, multiplicador, `HeroiAtual`.
 
 ## Quarta 25/11 (manhã → testers à tarde)

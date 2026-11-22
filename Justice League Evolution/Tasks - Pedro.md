@@ -41,8 +41,11 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
   - Entregar a etapa 1 **primeiro** (segunda à tarde) para o Théo testar o sistema.
 
 ## Terça 24/11
-- [ ] **P06 · Modelos dos heróis** — P0 · ~6h · usa os prompts do Théo (T02) · ⚠️ **aguarda a lista de personagens do Théo**
-  - 6 do Mundo 1 primeiro, depois 6 do Mundo 2. **Fiéis ao canon e ao guia da DC** (conferir em wiki/arte oficial).
+- [ ] **P06 · Modelos dos heróis** — P0 · ~9h · usa os prompts do Théo (T02)
+  - Lista ✅ no [[Design - Core Loop e Sistemas#5. Personagens da DC ✅|Design, seção 5]]: **19 personagens distintos**
+    (os 12 de Gotham + os 7 primeiros de Metrópolis). As 5 versões evoluídas do Mundo 2 (Green Arrow, Flash,
+    Mulher-Maravilha, Superman de regeneração e Batman TDK; o Flash do Mundo 2 é o Wally West) ficam com o Théo (T21), para equilibrar as horas.
+  - Ordem: os 12 de Gotham primeiro (o Mundo 1 tem que estar jogável na terça). **Fiéis ao canon** (wiki + arte oficial).
   - Rig R15 padrão, nome igual ao do Config.
 - [ ] **P07 · Inimigos e chefes** — P0 · ~4h
   - **Gotham:** capangas e gangues (2 tipos) + **Pinguim, Charada e Coringa** (etapas 5/10/15).

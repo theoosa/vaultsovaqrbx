@@ -88,9 +88,42 @@ O rebirth:
 - Comprados com **Vitórias**. O jogador **joga como eles** (troca de avatar).
 - Cada um dá um **multiplicador de Força** no treino.
 - 💡 Compra **em sequência** (precisa ter o anterior), como no Avengers: deixa claro qual é o próximo objetivo.
-- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. ❓ **Os personagens jogáveis ainda não foram definidos pelo Théo** (os vilões já estão, na seção 0). Sugestão casada com os
-  mundos: **Gotham** — Robin → Batgirl → Asa Noturna → Arqueiro Verde → Flash → **Batman**; **Metrópolis** — Ciborgue
-  → Aquaman → Lanterna Verde → Mulher-Maravilha → Supergirl → **Superman**. O ícone de cada cidade fecha o mundo.
+- ✅ **12 personagens por mundo, 24 no lançamento** (22/11), em ordem de compra (do mais fraco ao mais forte):
+
+| # | Mundo 1 — Gotham | Mundo 2 — Metrópolis |
+|---:|---|---|
+| 1 | Robin — Damian Wayne | Supergirl — Kara Zor-El |
+| 2 | Batgirl — Barbara Gordon | Shazam — Billy Batson |
+| 3 | Nightwing — Dick Grayson | Lanterna Verde — Hal Jordan |
+| 4 | Batwoman — Kate Kane | Aquaman — Arthur Curry |
+| 5 | Red Hood — Jason Todd (anti-herói) | Cyborg — Victor Stone |
+| 6 | Catwoman — Selina Kyle (anti-heroína) | Martian Manhunter — J'onn J'onzz |
+| 7 | Harley Quinn (versão anti-heroína) | Canário Negro — Dinah Lance |
+| 8 | Green Arrow — Oliver Queen | Green Arrow — traje blindado do Dawn of DC |
+| 9 | Flash — Barry Allen | **Flash — Wally West** |
+| 10 | Mulher-Maravilha — Diana | Mulher-Maravilha — armadura da Águia Dourada |
+| 11 | Superman — traje clássico | Superman — traje preto de regeneração (quadrinhos) |
+| 12 | **Batman — Bruce Wayne, traje clássico** | **Batman — traje de *The Dark Knight* (TDK)** |
+
+  - Os 5 últimos de cada mundo são os **mesmos heróis** (no Flash, o manto passa de Barry para **Wally West**): no
+    Mundo 2 voltam numa **versão evoluída**. Isso é a fantasia
+    "Evolution" do gênero (o avatar muda de visual, #11) aplicada aos heróis.
+  - **Fiéis ao canon:** conferir cada traje em wiki e arte
+    oficial, principalmente o **traje preto de regeneração** do Superman (fase "Reign of the Supermen") e a
+    **traje TDK** do Batman.
+  - ✅ **Versões do Mundo 2 (aprovadas pelo Théo em 22/11).** Mulher-Maravilha e Green Arrow como o Claude sugeriu; o
+    Théo trocou o Flash por **Wally West** e o Batman Hellbat pelo **Batman de *The Dark Knight* (TDK)**.
+    | Herói | Traje sugerido | Origem | O que muda no visual |
+    |---|---|---|---|
+    | Mulher-Maravilha | **Armadura da Águia Dourada** | *Kingdom Come* (Waid e Alex Ross, 1996); entra na continuidade em *Wonder Woman* vol. 2 #144; volta no filme *Mulher-Maravilha 1984* | Armadura dourada completa, elmo de águia e **asas**. É o maior salto visual dos três |
+    | Flash | **Wally West** (escolha do Théo) | O segundo Flash, sucessor do Barry | 💡 Traje padrão: o clássico do Wally (o da série animada *Liga da Justiça*). Conferir na hora de modelar |
+    | Batman | **TDK** (escolha do Théo) | Filme *The Dark Knight* (2008) | Traje tático escuro e segmentado, capuz rígido |
+    | Green Arrow | **Traje blindado do Dawn of DC** | *Green Arrow* (Joshua Williamson, 2023); o #7 explica a mudança | Partes blindadas cinza, capuz e capa maiores, arco e flechas tecnológicos |
+    Fontes: [DC — as armaduras da Mulher-Maravilha](https://www.dc.com/blog/2020/07/27/going-for-the-gold-inside-wonder-woman-1984s-iconic-winged-armor) ·
+    [Den of Geek — Águia Dourada](https://www.denofgeek.com/movies/wonder-woman-costume-golden-eagle-armor-explained/) ·
+    [ComicBook — traje novo do Green Arrow](https://comicbook.com/comics/news/dc-green-arrow-new-costume-2023-joshua-williamson/) ·
+    [ComicBook — Green Arrow #7](https://comicbook.com/comics/news/green-arrow-7-new-costume-arrowcar-dc-spoilers).
+    Antes de modelar, conferir a arte oficial das edições citadas (regra de fidelidade).
 - 💡 Habilidade própria (E/R) **não** entra na v1 (Théo escolheu só o multiplicador). Fica como update, e combina com o
   sistema inovador.
 

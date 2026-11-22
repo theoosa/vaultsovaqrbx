@@ -11,14 +11,14 @@ planeta: ["[[Planeta 5 - Marketing e Lançamento]]", "[[Planeta 6 - Métricas e 
 
 Hub: [[Projeto - Justice League Evolution]] · [[Tasks - Théo]] · [[Tasks - Pedro]]
 
-Divisão **50/50** (~50 h cada, com o Abismo). O Théo puxa back-end, mecânicas, animação, prompts e o sistema inovador. O Pedro puxa
+Divisão **50/50** (~53 h cada, com o Abismo e os 24 personagens). O Théo puxa back-end, mecânicas, animação, prompts e o sistema inovador. O Pedro puxa
 interface, mapa e modelos de personagem.
 
 | Dia                | Théo                                                                         | Pedro                                                                                   | Marco do dia                           |
 | ------------------ | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------- |
 | **Dom 22** (noite) | T01 contrato · T02 prompts · T03 base + save                                 | P01 contrato · P02 guia de estilo                                                       | Nomes fechados, prompts entregues      |
 | **Seg 23**         | T04 treino · T05 rebirth · T06 combate · **T17 discutir o sistema inovador** | P03 lobby M1 · P04 HUD · P05 etapa 1 → pista M1                                         | **Treinar → Força → rebirth funciona** |
-| **Ter 24**         | T07 etapas · T08 animações · T09 heróis · (noite) T20 Abismo                 | P05 fim da pista M1 · P06 heróis · P07 inimigos/chefes · P08 lojas · (noite) P15 Abismo | **Mundo 1 jogável do começo ao fim**   |
+| **Ter 24**         | T07 etapas · T08 animações · T21 heróis evoluídos · T09 heróis · (noite) T20 Abismo                 | P05 fim da pista M1 · P06 heróis (19) · P07 inimigos/chefes · P08 lojas · (noite) P15 Abismo | **Mundo 1 jogável do começo ao fim**   |
 | **Qua 25** manhã   | T20 fim do Abismo · T10 pets · T11 ganchos · T12 monetização · T13 funil     | P15 fim do Abismo · P09 Mundo 2 · P11 telas de presentes/códigos                        | Os 2 mundos + Abismo dentro            |
 | **Qua 25** tarde   | T14 playtest · **build para os testers**                                     | P12 playtest                                                                            | 🧪 **Testers jogando** (ex.: 17h)      |
 | **Qua 25** noite   | Correções · T19 thumbnails                                                   | Correções                                                                               | Lista de bugs fechada                  |

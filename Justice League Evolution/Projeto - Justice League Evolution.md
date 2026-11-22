@@ -44,6 +44,8 @@ os heróis da Liga da Justiça.
 - **Sistema inovador:** vai ser implementado; o desenho ainda será discutido.
 - **Sem cortes de escopo:** o lançamento sai completo, mesmo com o prazo curto.
 - **O Abismo entra no lançamento** (26/11).
+- **Personagens jogáveis:** 12 por mundo (24 no lançamento). Gotham vai do Robin ao Batman clássico; Metrópolis vai
+  da Supergirl ao Batman de *The Dark Knight* (TDK). Lista completa no Design, seção 5.
 - **Mundos:** 1 = **Gotham City** (capangas e gangues; chefes Pinguim, Charada e Coringa). 2 = **Metrópolis** (LexCorp,
   robôs e alienígenas; chefes Lex Luthor com armadura, Metallo e Brainiac). Detalhes no Design, seção 0.
 - **Nome no Roblox: "+1 Justice League Evolution"** (entra na busca do gênero). A tag de update vai na frente, ex.:
@@ -62,8 +64,6 @@ sistema inovador.
 
 ## ❓ Perguntas em aberto (para o Théo)
 1. **Sistema inovador:** a definir.
-2. **Heróis/personagens jogáveis:** ainda não definidos. A lista de **vilões** de cada mundo está fechada. Os modelos
-   dos heróis (P06) começam na terça, então a lista precisa sair até segunda à noite. Há uma sugestão no Design, seção 5.
 
 ## 🎯 Checklist do vault aplicado ao projeto
 - [ ] **Fantasia no nome e na thumbnail** (Tap #01): herói da DC + número subindo. A licença é o diferencial que nenhum
