@@ -22,7 +22,7 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
 - [ ] **P01 · Fechar o contrato com o Théo** — P0 · ~1h
   - Ler juntos o [[Contrato de Integração - Back x Front]].
 - [ ] **P02 · Guia de estilo** — P0 · ~2h
-  - Paleta, fontes e ícones **dentro do guia de marca da DC** (❓ o que o contrato exige). Referência: a UI dos jogos
+  - Paleta, fontes e ícones com a identidade da DC (licença comprada, sem aprovação prévia). Referência: a UI dos jogos
     de 100k+ CCU do gênero (Venom Evolution) e a de jogos grandes em geral (adamdoesroblox, @phoxik #10).
   - Teste "isso é IA?": UI, modelos e mapa no **mesmo estilo** (#05).
 
@@ -60,7 +60,7 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
     jogador (#11).
 - [ ] **P12 · Playtest geral com o Théo** — P0 · ~3h · celular + PC.
 
-## Dungeon (estilo Abismo) — ❓ lançamento ou Update 1
+## Dungeon (estilo Abismo) — ✅ no lançamento · terça à noite + quarta de manhã
 Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado]].
 - [ ] **P15 · Mapa e UI da Dungeon** — P0 · ~7h
   - Portal no lobby (com cara de "lugar perigoso"), andares e câmaras com tema próprio, arena de chefe.
@@ -71,5 +71,4 @@ Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo A
 - [ ] **P13 · Página do jogo** — P0 · ~3h
   - O Théo gera as **10+ thumbnails** com IA (T19). O Pedro escolhe as melhores, ajusta para o estilo do jogo, faz o
     **ícone** e o **vídeo de gameplay** da página (Tap #01). Depois, testar as thumbs com ads. Herói da DC em destaque e o número subindo (a fantasia da evolução).
-  - ❓ Precisa da aprovação da DC antes de publicar?
 - [ ] **P14 · Correções visuais dos testers** — P0

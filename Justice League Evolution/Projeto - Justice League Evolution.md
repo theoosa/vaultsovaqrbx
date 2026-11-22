@@ -31,7 +31,8 @@ os heróis da Liga da Justiça.
 | [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] | Estudo dos jogos de referência: loop, ganchos, monetização, mercado |
 
 ## ✅ Decidido (pelo Théo, 22/11)
-- Nome: **Justice League Evolution**, com licença da DC.
+- Nome: **Justice League Evolution**, com **licença da DC já comprada**. A DC **não precisa aprovar** assets, thumbnail
+  nem página, e não há restrição de monetização (22/11).
 - **2 mundos** no lançamento, **15 etapas** cada.
 - Treino em **mini estações** liberadas por **rebirth**. O treino dá **Força**.
 - Cada etapa começa num **muro opaco com o número e a Força recomendada**. Dentro: **2 waves de 4 inimigos (8 por
@@ -41,6 +42,11 @@ os heróis da Liga da Justiça.
 - **Modo Dungeon** cooperativo opcional, inspirado no **Abismo Espiral do Genshin Impact**.
 - **Sistema inovador:** vai ser implementado; o desenho ainda será discutido.
 - **Sem cortes de escopo:** o lançamento sai completo, mesmo com o prazo curto.
+- **A Dungeon entra no lançamento** (26/11).
+- **Nome no Roblox: "+1 Justice League Evolution"** (entra na busca do gênero). A tag de update vai na frente, ex.:
+  "[UPD🦇] +1 Justice League Evolution".
+- **Faixa etária: todas as idades.** Combate cartunesco: sem sangue, e o inimigo some com efeito ao morrer. O rótulo
+  final sai do questionário de maturidade do Roblox, que precisa ser respondido com sinceridade.
 - **Vitórias: só vale a maior etapa** (não acumulam entre as etapas).
 - **Rebirth:** zera a Força, multiplicador de treino, libera estações e o Mundo 2.
 - **Personagens da DC** comprados com vitórias, com **multiplicador de Força**. **Pets** comprados com vitórias.
@@ -52,14 +58,9 @@ balanceamento, a compra de heróis em sequência, os ganchos de retenção, os p
 sistema inovador.
 
 ## ❓ Perguntas em aberto (para o Théo)
-1. **O que o contrato com a DC diz?** Na prática: quais heróis e vilões podem entrar no jogo; se a DC precisa ver e
-   aprovar os modelos, a thumbnail e a página **antes** de publicar (isso mexe no prazo de quinta); e se ela proíbe
-   algo, como vender heróis por Robux ou ovos pagos.
-2. **Temas dos mundos** (ex.: Metrópolis e Gotham)?
-3. **A Dungeon entra no lançamento (26/11) ou no Update 1?** E usa os mesmos inimigos das etapas ou vilões próprios?
-4. **Sistema inovador:** a discutir.
-5. **Nome no Roblox:** "+1 Justice League Evolution" para entrar na busca do gênero, ou só "Justice League Evolution"?
-6. **Faixa etária** (o gênero é 9+; a DC pode exigir outra).
+1. **Temas dos mundos:** a definir (ex.: Metrópolis e Gotham).
+2. **Dungeon:** usa os mesmos inimigos das etapas ou vilões próprios?
+3. **Sistema inovador:** a definir.
 
 ## 🎯 Checklist do vault aplicado ao projeto
 - [ ] **Fantasia no nome e na thumbnail** (Tap #01): herói da DC + número subindo. A licença é o diferencial que nenhum

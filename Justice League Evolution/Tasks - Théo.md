@@ -72,7 +72,6 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 - [ ] **T12 · Monetização** — P1 · ~2h
   - Passes (2x Vitórias, 2x Força, Auto-treino, +slot de pet, Estação VIP) e produtos (poções, revive, pacotes de
     Força, starter pack 72 h). `ProcessReceipt` à prova de duplicação. **Criar no Roblox só com o OK do Théo.**
-  - ❓ Conferir no contrato da DC o que pode ser vendido.
 - [ ] **T13 · Funil de analytics** — P1 · ~1h
   - entrou → 1º treino → 1ª etapa → 1ª vitória → 1º herói → 1º rebirth → Mundo 2 (Jaymeal #09).
 - [ ] **T14 · Playtest geral + build dos testers** — P0 · ~3h (junto com o Pedro)
@@ -94,7 +93,7 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 - [ ] **T18 · Implementar o sistema inovador** — P0 · entra no lançamento. As horas saem depois que o desenho fechar
   (anotar aqui e no [[Cronograma - Testers 25-11 e Lançamento 26-11]]).
 
-## Dungeon (estilo Abismo) — ❓ lançamento ou Update 1
+## Dungeon (estilo Abismo) — ✅ no lançamento · terça à noite + quarta de manhã
 Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado]].
 - [ ] **T20 · Sistema da Dungeon** — P0 · ~7h
   - Portal com requisito, party de 1–4 (amigos ou fila), servidor/instância por grupo, andares → câmaras → ondas,

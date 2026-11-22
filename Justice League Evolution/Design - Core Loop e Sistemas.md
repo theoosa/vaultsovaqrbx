@@ -74,7 +74,7 @@ O rebirth:
 - Comprados com **Vitórias**. O jogador **joga como eles** (troca de avatar).
 - Cada um dá um **multiplicador de Força** no treino.
 - 💡 Compra **em sequência** (precisa ter o anterior), como no Avengers: deixa claro qual é o próximo objetivo.
-- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. A lista depende do contrato com a DC ❓. Exemplo de
+- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. A licença cobre os heróis; a lista final é do Théo ❓. Exemplo de
   ordem por fantasia de poder: Mundo 1 — Aqualad/Kid Flash → Arqueiro Verde → Aquaman → Flash → Mulher-Maravilha →
   Batman; Mundo 2 — Ciborgue → Lanterna Verde → Caçador de Marte → Shazam → Supergirl → **Superman**.
 - 💡 Habilidade própria (E/R) **não** entra na v1 (Théo escolheu só o multiplicador). Fica como update, e combina com o
@@ -84,7 +84,7 @@ O rebirth:
 - Comprados com **Vitórias** (ovos). Dão bônus de Força.
 - 💡 1 ovo por mundo, 5 raridades (Comum 60% · Incomum 25% · Raro 10% · Épico 4% · Lendário 1%), abertura com
   suspense (tremer → rachar → revelar, Tap #02). 1 slot no início, +1 nos rebirths 2 e 5.
-- 💡 Pets com tema DC (Krypto, Ace, Streaky...) se o contrato permitir ❓.
+- 💡 Pets com tema DC (Krypto, Ace, Streaky...): a licença cobre.
 
 ## 7. Sistema inovador ❓ (do Théo)
 ✅ **Vai ser implementado; o desenho ainda será discutido** (22/11). O gênero está saturado (#11), e a licença da DC é o
@@ -111,11 +111,11 @@ Em ordem de prioridade (#11, Jay #07, Jaymeal #09):
 - **Produtos baratos e recompráveis:** poção 2x Força (15 min) · poção 2x Vitórias · revive · pacotes de Força (tempo
   de treino pulado) · ovo premium.
 - **Starter pack de 72 h**, com preço casado com os pacotes de Robux (Tap #02).
-- ❓ O contrato com a DC limita gacha/ovos pagos ou a venda de heróis por Robux?
+- ✅ A licença não limita a monetização (22/11).
 
 ## 10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado
 ✅ (22/11) Um **modo Dungeon** separado das etapas, que **dá para jogar em grupo, mas não é obrigatório** (dá para ir
-sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ❓ Entra no lançamento (26/11) ou no Update 1?
+sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ✅ **Entra no lançamento (26/11).**
 
 💡 Como o Abismo funciona e como adaptar:
 | Abismo (Genshin) | Dungeon da Liga 💡 |
