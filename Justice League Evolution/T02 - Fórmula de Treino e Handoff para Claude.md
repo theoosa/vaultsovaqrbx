@@ -134,9 +134,9 @@ então a Força **ainda não é salva**. Não foi criado nenhum save paralelo.
 | `Workspace.Mundos.Mundo1/2.Lobby.Estacoes.Estacao01..07` | **Zonas placeholder** para teste. O lobby de verdade é do Pedro (regras no [[Contrato de Integração - Back x Front]]) |
 
 ### Config usado
-`BaseStrengthPerSecond = 1.5` · `ClickEquivalentSeconds = 0.25` · `MaxAcceptedClicksPerSecond = 4` ·
+`BaseStrengthPerSecond = 2.5` (era 1.5; subido em 22/11, ver "Ritmo") · `ClickEquivalentSeconds = 0.25` · `MaxAcceptedClicksPerSecond = 4` ·
 `WorldMultipliers = {1.0, 2.5}` · `RebirthMultiplier = 1 + rebirths` · estações 1/2/4/10/20/35/50 com rebirth mínimo
-0/—/1/2/3/5/7 · `Station02`: `RequiresGroup = true`, `GroupId = 0` (bloqueada) · estações de 100×/250× não existem
+0/—/1/2/3/5/7 · `Station02`: `RequiresGroup = true`, `GroupId = 777088137` (grupo dono do jogo) · estações de 100×/250× não existem
 no Config (ficam para a monetização).
 
 ### Como funciona agora
@@ -171,32 +171,35 @@ grupo. Ele não existe no jogo publicado.
 | 3 | Spam de 20 pedidos/s por 10 s na estação | ≤ 4/s | **3,90 aceitos/s**, 150 limitados | ✅ |
 | 4 | Payload forjado (`1e9, "Station07", 999`) por 5 s | só o passivo | **+7,499** (passivo = 7,50); 19 rejeitados, **0 aceitos** | ✅ |
 | 5 | Fora da zona: parado + spam 20/s por 5 s | +0, sem varredura ilimitada | **+0**; 75 limitados, 20 inválidos; **9 varreduras/s** (5 periódicas + no máx. 4 por pedidos) | ✅ |
-| 6 | Estação de grupo | 2× só para membro | `GroupId = 0` → **bloqueada**; membro **SIMULADO** → 3,0/s; não membro → bloqueada | ⚠️ |
+| 6 | Estação de grupo | 2× só para membro | `GroupId = 0` → **bloqueada**. Com `GroupId = 777088137`: a conta do Théo foi verificada **de verdade** pelo `IsInGroupAsync` (membro = true) → estação liberada a **5,0/s** (2,5 × 2) | ✅ |
 | 7 | 1 rebirth, estação 4×, Mundo 1 | 12/s | **12,000/s** (+60,02 em 5 s); com 0 rebirth → bloqueada | ✅ |
 | 8 | Mundo 2, estação 4×, 1 rebirth | 30/s | **30,000/s**; trocou para Mundo 2 dentro de zona do Mundo 1 → **parou na hora** | ✅ |
 | 9 | Troca de estação / saída da zona / morte / respawn | treino para | troca → 7,5/s (M2, 1×, 1 rebirth); saída → **+0 em 2 s**; morte → **+0 em 2 s**; respawn → sem estação | ✅ |
 | 9b | Saída do servidor | estado e conexões liberados | coberto por código (`PlayerRemoving` → `Removed` → desliga); não dá para simular no Play solo | ⚠️ |
 | 10 | Sair e voltar preserva a Força | — | **bloqueado: a T01 não existe** | ⏳ |
+| 11 | Celular no **Device Emulator (iPhone 17 Pro)**: segurar o botão TREINAR 4 s | ~3/s de clique + passivo | Botão aparece só na estação, acima do pulo e sem sobrepor nada. Toque segurado: **18 aceitos, 0 limitados, +23,4 em 4,9 s**; **0 pedidos depois de soltar**. Toques fora do botão **não treinaram** | ✅ |
+| 12 | 2,5/s parado 10 s (config nova) | +25 | **+25,009** | ✅ |
 
-- ⚠️ **Grupo:** o caso de membro é simulação do Studio. Só vira verificação real com o `GroupId` preenchido e uma
-  conta membro.
-- ⚠️ **Toque real:** o botão do celular não foi testado com toque de verdade (o Studio daqui só manda mouse e teclado).
-  Testar no Device Emulator ou num celular.
+- **Grupo:** o caso "membro" foi verificado com uma conta real. O caso "não membro" com conta real ainda não foi
+  testado (precisa de uma conta fora do grupo, como a de um tester); a lógica é a mesma, só muda o retorno do Roblox.
+- **Toque:** verificado no Device Emulator do Studio. Um teste rápido num celular de verdade, depois de publicar para
+  os testers, fecha a dúvida de vez.
 - O cliente forjou `Forca = 1e9`, `Rebirths = 99` e `Mundo = 2` nos próprios atributos: o servidor não mudou.
 
 ## Ritmo
-- Medição automática do Claude, **com a config antiga do "clicar"** (pedidos repetidos no limite), registrada antes do
-  pedido para o Théo anotar pessoalmente: 100 de Força em 32,9 s; 1.000 em 332,9 s (5 min 33 s).
-  **A medição oficial é a do Théo:** _(Théo registra aqui)_
-- Só parado: 100 em 66,7 s (1ª vitória ~85 s com 18 s de luta) e 1.000 em 11 min 6 s. **A meta só é atingida
-  segurando o botão.**
+**Config atual (2,5/s, decidido pelo Claude em 22/11 com o OK do Théo para ajustar):**
+- Parado: 100 de Força em **40,0 s medidos** (previsto 40 s). Com ~18 s de luta, a 1ª vitória sai em ~58 s **sem
+  precisar segurar**. Segurando: 100 em 20 s.
+- Parado: 1.000 em ~6 min 40 s (projeção da taxa medida de 2,5/s, dentro da janela de 5–8 min). Segurando: ~3 min 20 s.
+- **A medição oficial até 1.000 é do Théo:** _(Théo registra aqui, com a config de 2,5/s)_
 
-### Decisões pendentes do Théo (não aplicadas)
-1. **Subir `BaseStrengthPerSecond` para 2,5?** Parado: 100 em 40 s e 1.000 em 6 min 40 s, sem exigir segurar. Mudar
-   invalida a medição de 1.000 atual.
-2. **Mundo 2 a 2,5× vs. curva das etapas:** o Design usa Força recomendada ×3 por etapa. Enquanto a T05 não fechar a
-   curva, o balanceamento entre mundos **não está validado**.
+Histórico (config antiga, 1,5/s): medição automática do Claude, pedidos no limite: 100 em 32,9 s e 1.000 em 332,9 s
+(5 min 33 s). **Não vale mais para a config atual.**
+
+### Pendente (fora da T02)
+- **Mundo 2 a 2,5× vs. curva das etapas:** o Design usa Força recomendada ×3 por etapa. Enquanto a T05 não fechar a
+  curva, o equilíbrio entre mundos **não está validado**.
 
 ## Estado da tarefa
-**T02: implementada e verificada, PENDENTE da T01.** Para fechar faltam: o save oficial da T01 (verificação 10), a
-medição oficial do Théo, o `GroupId` real e o teste de toque real.
+**T02: implementada e verificada, PENDENTE da T01.** Para fechar faltam o save oficial da T01 (verificação 10) e a
+medição oficial do Théo até 1.000 com a config de 2,5/s.
