@@ -30,6 +30,12 @@ os heróis da Liga da Justiça.
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
 | [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] | Estudo dos jogos de referência: loop, ganchos, monetização, mercado |
 
+## Como usar os quadros de trabalho
+
+- Abra [[Tasks - Théo]] ou [[Tasks - Pedro]] conforme o responsável. Os IDs Txx/Pxx são os sistemas; cada subtarefa numerada é uma entrega concreta.
+- Marque cada caixa apenas quando o critério **Pronto quando** daquele sistema estiver atendido. Anote bloqueio e dependência na própria tarefa.
+- Théo escreve prompts e especificações de geração (T17); Pedro usa esses pacotes para produzir UI, mapas e modelos. IDs/nome de ativos seguem o Contrato.
+- Use o [[Cronograma - Testers 25-11 e Lançamento 26-11]] para sequência e marcos. Ele não substitui os checklists nem remove escopo.
 ## ✅ Decidido (pelo Théo, 22/11)
 - Nome: **Justice League Evolution**, com **licença da DC já comprada**. A DC **não precisa aprovar** assets, thumbnail
   nem página, e não há restrição de monetização (22/11).
@@ -76,3 +82,5 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 - [ ] **Vídeo de gameplay na página + 10 thumbs testadas com ads**, objetivo "Plays" (Tap #01, skum #08).
 - [ ] **Funil no AnalyticsService** (Jaymeal #09).
 - [ ] **Plano de updates semanal + admin abuse** (#11). Natal chegando: um update com tema de fim de ano (Tap #04).
+
+

@@ -78,3 +78,11 @@ O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao bala
 `HUD` (Força, Vitórias, Rebirth, Mult) · `LojaHerois` · `LojaPets` + `AberturaOvo` · `Rebirth` · `Presentes` ·
 `Codigos` · `BarraChefe` · `Notificacoes`. Cada tela tem um `ModuleScript` com `abrir()`/`fechar()`/`atualizar(dados)`,
 que o código do Théo chama.
+
+## Fluxo de trabalho e lacunas
+
+- A decomposição de trabalho fica em [[Tasks - Théo]] (T01–T17) e [[Tasks - Pedro]] (P01–P16); a ordem por dia fica no [[Cronograma - Testers 25-11 e Lançamento 26-11]]. Cada subtarefa tem critério de pronto no respectivo quadro.
+- Théo é responsável por prompts e especificações de geração (T17); Pedro produz UI, mapas e modelos com esses pacotes (P05, P06, P10). IDs e nomes de saída devem coincidir com Config e este contrato.
+- T01.4/T01.5 inclui campos persistentes ainda não enumerados no esquema original: inventário de pets e heróis, pets equipados, códigos/presentes resgatados e progresso/recompensas do Abismo. Definir tipos e migração junto ao Config antes de conectar os sistemas.
+- O contrato original não enumera remotes/campos para ataque, compra de pets, códigos, grupo/fila/estado/resultado do Abismo e eventos de analytics. Théo deve especificar as assinaturas e validações do servidor em T01.3/T08/T09/T10/T12 antes de Pedro conectar as telas correspondentes. Atualizar este contrato com os nomes escolhidos, evitando implementações paralelas incompatíveis.
+- Passagem: produtor declara tarefa pronta com IDs/nomes finais; consumidor integra usando o contrato e registra qualquer divergência como bloqueio, sem inventar nomes silenciosamente.
