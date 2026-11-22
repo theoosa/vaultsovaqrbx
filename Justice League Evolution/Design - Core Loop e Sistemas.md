@@ -1,0 +1,137 @@
+---
+tipo: design-de-jogo
+projeto: Justice League Evolution
+definido_por: Théo
+atualizado_em: 2026-11-22
+tags: [roblox, justice-league-evolution, core-loop, progressao, rebirth, etapas, sistema-solar/lua, orbita/p2]
+orbita: lua
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 4 - Monetização]]"]
+---
+
+# Design — Core Loop e Sistemas
+
+Hub: [[Projeto - Justice League Evolution]] · Referência de gênero: [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]
+
+> ✅ = **decidido pelo Théo** (22/11). 💡 = **proposta do Claude**, só vale depois que o Théo aprovar. ❓ = em aberto.
+
+## Core loop ✅
+**Em uma frase (< 10 s, Jay #07):** *"Treine, derrote vilões nas etapas, ganhe vitórias e desbloqueie os heróis da Liga."*
+
+1. **Treinar** numa mini estação → ganha **Força**.
+2. **Etapas:** com mais Força, vence etapas mais altas → ganha **Vitórias**.
+3. **Gastar Vitórias** em **personagens da DC** (jogar como eles) e **pets**.
+4. **Rebirth** → mais multiplicador de treino → recomeça mais rápido.
+
+Lançamento com **2 mundos de 15 etapas cada**. Na v1, as Vitórias compram só **personagens e pets**. Outras mecânicas
+ficam para updates.
+
+## 1. Treino e Força ✅
+- O jogador treina em **mini estações**. As estações melhores são liberadas pelo **número de rebirths**.
+- Treinar dá **Força** (o nome pode mudar, mas o conceito inicial é Força).
+- 💡 Como nos três jogos de referência: ganho passivo por tick parado na estação **+ clique na tela** somando ao ganho.
+  Ganho por tick = `base da estação × multiplicador de rebirth × herói × pets × boosts`.
+- 💡 Estações por mundo: 1x (inicial) · 2x (entrar no grupo do Roblox) · 4x · 10x · 20x · 35x · 50x (por rebirth) · e
+  1–2 estações só com Robux (100x / 250x). O Mundo 2 traz estações com base mais alta.
+
+## 2. Etapas ✅
+- **Cada etapa começa num muro opaco** que mostra **o número da etapa e a Força recomendada**.
+- Dentro da etapa nascem **4 inimigos em 2 waves**, cada um com uma vida definida.
+  ❓ São 4 no total (2 + 2) ou 4 em cada wave?
+- **Chefes nas etapas 5, 10 e 15:** sem waves e sem capangas, **só o chefe**.
+- A Força recomendada **não bloqueia** a entrada: o jogador pode arriscar (é assim nos jogos de referência e gera os
+  momentos de "quase").
+- 💡 Dano por golpe = Força do jogador × multiplicador do golpe. A vida do inimigo é tabelada por etapa (ver Balanceamento).
+  Uma etapa com a Força exatamente igual à recomendada deve levar **~15–20 s**. Com 10x a recomendada, os inimigos
+  morrem num golpe só.
+- 💡 Chefes: 2–3 ataques **telegrafados** (círculo e cone no chão), barra de vida grande e intro curta. É espetáculo,
+  não parede (#11).
+- 💡 Entre as etapas, um obstáculo leve de travessia (voo, salto, plataforma) para a pista parecer aventura. Fica para o
+  Mundo 2 ou para um update se faltar tempo.
+
+## 3. Vitórias ✅ ("só vale a maior")
+- Cada etapa dá mais vitórias que a anterior.
+- **Não acumulam entre as etapas:** se o jogador limpa as etapas 1 e 2, recebe **só as vitórias da etapa 2** (ex.: 3),
+  e não 1 + 3.
+- 💡 Como funciona na prática (igual aos jogos de referência): ao limpar uma etapa, aparece um **pad "Pegar X
+  vitórias"**. Pisar nele **entrega as vitórias daquela etapa e leva de volta ao lobby**. Se o jogador seguir para o
+  próximo muro, arrisca por uma recompensa maior. Se morrer, volta ao lobby **sem nada daquela corrida**.
+  - ❓ Morrer perde tudo da corrida, ou entrega a última etapa limpa? (A referência perde; é o que dá tensão.)
+  - 💡 Revive grátis vem das recompensas por tempo de jogo; revive pago é um produto barato.
+
+## 4. Rebirth ✅
+O rebirth:
+- **zera a Força** (Vitórias, personagens e pets ficam);
+- **aumenta o multiplicador de treino** de forma permanente;
+- **libera estações novas**;
+- **libera o Mundo 2** (junto com vencer o chefe da etapa 15, 💡).
+- 💡 Requisito de Força para o rebirth: cresce por rebirth (ex.: `1.000 × 4^n`). Multiplicador: `1 + n` (1x, 2x, 3x...,
+  igual ao Avengers). +1 slot de pet nos rebirths 2 e 5.
+
+## 5. Personagens da DC ✅
+- Comprados com **Vitórias**. O jogador **joga como eles** (troca de avatar).
+- Cada um dá um **multiplicador de Força** no treino.
+- 💡 Compra **em sequência** (precisa ter o anterior), como no Avengers: deixa claro qual é o próximo objetivo.
+- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. A lista depende do contrato com a DC ❓. Exemplo de
+  ordem por fantasia de poder: Mundo 1 — Aqualad/Kid Flash → Arqueiro Verde → Aquaman → Flash → Mulher-Maravilha →
+  Batman; Mundo 2 — Ciborgue → Lanterna Verde → Caçador de Marte → Shazam → Supergirl → **Superman**.
+- 💡 Habilidade própria (E/R) **não** entra na v1 (Théo escolheu só o multiplicador). Fica como update, e combina com o
+  sistema inovador.
+
+## 6. Pets ✅
+- Comprados com **Vitórias** (ovos). Dão bônus de Força.
+- 💡 1 ovo por mundo, 5 raridades (Comum 60% · Incomum 25% · Raro 10% · Épico 4% · Lendário 1%), abertura com
+  suspense (tremer → rachar → revelar, Tap #02). 1 slot no início, +1 nos rebirths 2 e 5.
+- 💡 Pets com tema DC (Krypto, Ace, Streaky...) se o contrato permitir ❓.
+
+## 7. Sistema inovador ❓ (do Théo)
+O gênero está saturado (#11), e a licença da DC é o diferencial na thumbnail. Falta um diferencial **no gameplay**. É a
+parte criativa do Théo. Três ideias para ele escolher, combinar ou descartar 💡:
+1. **Chamado da Liga:** a cada 10 min, um vilão gigante invade o lobby (Darkseid, Apocalypse...). Todos os jogadores
+   lutam juntos e cada um ganha vitórias pelo dano que causou. Junta o FOMO do Akaza do Slayer com cooperação, e é ótimo
+   para clipes.
+2. **Fusão de heróis:** dois heróis comprados viram uma forma combinada com multiplicador maior (ex.: Batman + Superman
+   → "World's Finest").
+3. **Evolução do traje:** cada herói tem 3 estágios visuais (traje básico → clássico → lendário), liberados por rebirth.
+   Traz a fantasia "Evolution" do Venom (o avatar muda) para os heróis.
+
+## 8. Ganchos de retenção 💡 (escopo do lançamento)
+Em ordem de prioridade (#11, Jay #07, Jaymeal #09):
+1. **Like + favorito + grupo** → boost grande de Força no primeiro minuto.
+2. **Presente por tempo de jogo** (5, 10, 20, 30, 45, 60 min): 2x vitórias por 15 min, revive, ovo.
+3. **Códigos** (lançamento, "JUSTICE", 1k likes...).
+4. **Recompensa diária** (7 dias).
+5. **Ranking** de Força e de Vitórias no lobby.
+6. Depois do lançamento: missões em cadeia, ganho offline, bônus de amigos, índice de heróis.
+
+## 9. Monetização 💡 (Planeta 4)
+- **Passes:** 2x Vitórias · 2x Força · Auto-treino · +1 slot de pet · Estação VIP (100x).
+- **Produtos baratos e recompráveis:** poção 2x Força (15 min) · poção 2x Vitórias · revive · pacotes de Força (tempo
+  de treino pulado) · ovo premium.
+- **Starter pack de 72 h**, com preço casado com os pacotes de Robux (Tap #02).
+- ❓ O contrato com a DC limita gacha/ovos pagos ou a venda de heróis por Robux?
+
+## Balanceamento 💡 (v0, para ajustar no playtest de quarta)
+Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomendada `R(n) = 100 × 3^(n−1)`, Vitórias
+`V(n) = 2,2^(n−1)` arredondado. Todo número fica no módulo de Config, nunca espalhado no código.
+
+| Etapa | Força rec. | Vitórias | | Etapa | Força rec. | Vitórias |
+|---:|---:|---:|---|---:|---:|---:|
+| 1 | 100 | 1 | | 16 | 1,43B | 137k |
+| 2 | 300 | 2 | | 17 | 4,3B | 301k |
+| 3 | 900 | 5 | | 18 | 12,9B | 663k |
+| 4 | 2,7k | 11 | | 19 | 38,7B | 1,46M |
+| **5 👑** | 8,1k | 23 | | **20 👑** | 116B | 3,21M |
+| 6 | 24,3k | 52 | | 21 | 349B | 7,05M |
+| 7 | 72,9k | 113 | | 22 | 1,05T | 15,5M |
+| 8 | 219k | 249 | | 23 | 3,14T | 34,1M |
+| 9 | 656k | 549 | | 24 | 9,41T | 75,1M |
+| **10 👑** | 1,97M | 1,21k | | **25 👑** | 28,2T | 165M |
+| 11 | 5,9M | 2,66k | | 26 | 84,7T | 364M |
+| 12 | 17,7M | 5,84k | | 27 | 254T | 800M |
+| 13 | 53,1M | 12,9k | | 28 | 763T | 1,76B |
+| 14 | 159M | 28,3k | | 29 | 2,29Q | 3,87B |
+| **15 👑** | 478M | 62,2k | | **30 👑** | 6,86Q | 8,52B |
+
+Metas de tempo (Jay #07): **1ª vitória em < 60 s**, 1º herói em ~3 min, 1º rebirth em ~5–8 min, fim do Mundo 1 em
+~45–60 min de sessão, e o Mundo 2 como "motivo para voltar amanhã". Os preços dos heróis e dos ovos saem dessa curva
+depois do playtest.

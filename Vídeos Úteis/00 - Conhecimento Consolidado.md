@@ -1,8 +1,8 @@
 ---
 tipo: conhecimento-consolidado
 projeto: Fight a Goblin (SOVAQ Studios)
-atualizado_em: 2026-11-21
-fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]", "[[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]", "[[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]", "[[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]", "[[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]", "[[09 - TikTok - Jaymeal - Bounce rate e playtime]]", "[[10 - TikTok - Vários - UI, 3D, animação e live ops]]"]
+atualizado_em: 2026-11-22
+fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]", "[[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]", "[[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]", "[[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]", "[[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]", "[[09 - TikTok - Jaymeal - Bounce rate e playtime]]", "[[10 - TikTok - Vários - UI, 3D, animação e live ops]]", "[[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]"]
 orbita: sol
 tags: [sistema-solar/sol]
 ---
@@ -34,6 +34,12 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - **FOMO:** o jogador tem que sentir que perde algo se sair (eventos com hora marcada, itens limitados). (Jaymeal #09,
   admin panel/live events do @trixoitdev #10)
 - **Competição visível** (leaderboards, raridades exibidas) funciona em qualquer gênero multiplayer. (Jaymeal #09)
+- **Sempre um presente a minutos de distância:** recompensa por tempo de jogo, missão em cadeia, chefe no lobby com hora
+  marcada, recompensa diária e ganho offline. É a escada do Jay #07 aplicada no gênero "+1 Evolution". (#11)
+- **"Pegar agora ou arriscar":** depois de cada etapa, o jogador escolhe entre embolsar a recompensa ou tentar a
+  próxima. Com o **valor recomendado escrito na porta**, isso gera suspense sem precisar de dificuldade real. (#11)
+- **Alternar o gargalo:** no Venom Evolution, subir de nível é rápido e as vitórias faltam; no Mundo 2 se inverte. O
+  jogador nunca fica parado esperando uma coisa só. (#11)
 
 ## 3. Game feel (o que faz o jogo "parecer bom")
 - **Feedback visual** em todo acerto, progresso e drop raro (texto grande, VFX, números). (Tap #02)
@@ -58,6 +64,10 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - **Conversion rate** pesa no algoritmo: dev products baratos e recompráveis (~9 R$) + **starter pack de tempo limitado** (~27 R$ / 72h). (Tap #02)
 - **Preços casados com os pacotes de Robux**, sem deixar troco "inútil". (Tap #02)
 - **Profundidade e rejogabilidade sem pay-to-win:** builds únicas, vários slots/caminhos, risco (ex.: perma-death) e cosméticos/revives/customização. *Bloodlines* fatura no Top Earning com ~6k CCU assim. (Tap #04)
+- **Gênero saturado = diferencial visível ou morte:** há mais de 20 jogos "+1 X Evolution" ativos, e o +1 Superhero
+  Evolution caiu para ~275 CCU em 4 meses sem update. Os que vivem lançam **um mundo novo a cada 1–2 semanas** com
+  admin abuse. Monetização típica: estações de treino pagas, 2x vitórias, slots extras e muitos produtos baratos
+  (Venom: 5 passes, 36 produtos, Top Earning #91). (#11)
 - **Loja estilo cardápio de fast food / loja mobile:** pouca escolha, hierarquia clara, cada item mostra o que faz, o
   preço e por que vale. (@momentumcash #05)
 
