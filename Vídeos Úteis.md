@@ -22,6 +22,7 @@ https://youtu.be/Apjn_rwLpZc
 
 Videos tik tok (todos estudados em 2026-11-21):
 
+<<<<<<< HEAD
 https://vt.tiktok.com/ZSpEPPhcv/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
 https://vt.tiktok.com/ZSpEPxJcP/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
 https://vt.tiktok.com/ZSpEPpfhT/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
@@ -58,3 +59,39 @@ https://vt.tiktok.com/ZSpE5DxTw/ ✅ [[10 - TikTok - Vários - UI, 3D, animaçã
 
 
 pedro homossexual
+=======
+https://vt.tiktok.com/ZSpEPPhcv/
+https://vt.tiktok.com/ZSpEPxJcP/
+https://vt.tiktok.com/ZSpEPpfhT/
+https://vt.tiktok.com/ZSpEPWgC3/
+https://vt.tiktok.com/ZSpEPQ3tX/
+https://vt.tiktok.com/ZSpEP5ydL/
+https://vt.tiktok.com/ZSpEPga9w/
+https://vt.tiktok.com/ZSpEPGRvq/
+https://vt.tiktok.com/ZSpEPyQ4E/
+https://vt.tiktok.com/ZSpEPCdsd/
+https://vt.tiktok.com/ZSpEPGXrX/
+https://vt.tiktok.com/ZSpEP39rb/
+https://vt.tiktok.com/ZSpE5dR5K/
+https://vt.tiktok.com/ZSpE5JbXY/
+https://vt.tiktok.com/ZSpEP3DGR/
+https://vt.tiktok.com/ZSpE5Jsun/
+https://vt.tiktok.com/ZSpE5krRn/
+https://vt.tiktok.com/ZSpE5NYnP/
+https://vt.tiktok.com/ZSpE5dcqa/
+https://vt.tiktok.com/ZSpE5M41u/
+https://vt.tiktok.com/ZSpEPvvk4/
+https://vt.tiktok.com/ZSpE5LFFk/
+https://vt.tiktok.com/ZSpEPTaE1/
+https://vt.tiktok.com/ZSpEPofm1/
+https://vt.tiktok.com/ZSpE5NFr2/
+https://vt.tiktok.com/ZSpE5NL6y/
+https://vt.tiktok.com/ZSpE5LHg5/
+https://vt.tiktok.com/ZSpE5koB6/
+https://vt.tiktok.com/ZSpE5Bjq2/
+https://vt.tiktok.com/ZSpE5FkMR/
+https://vt.tiktok.com/ZSpEPvVKj/
+https://vt.tiktok.com/ZSpE5UDFH/
+https://vt.tiktok.com/ZSpE5DxTw/
+111111
+>>>>>>> origin/main
