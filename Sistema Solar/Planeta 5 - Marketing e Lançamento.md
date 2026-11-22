@@ -20,6 +20,9 @@ Princípios: [[00 - Conhecimento Consolidado#5. Marketing e página do jogo]] ·
 ## 🌙 Luas — Fight a Goblin
 - [[Visão geral - Mundos e Armas]]: calendário (lançamento previsto para 22/11; Update de Neve no mesmo dia ou no seguinte).
 
+## 🌙 Luas — Justice League Evolution
+- [[Cronograma - Testers 25-11 e Lançamento 26-11]]: testers 25/11, lançamento 26/11, plano de updates semanal.
+
 ## ☄️ Cometas
 - [[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]: objetivo "Plays", 4–5 thumbs por anúncio, meta de CTR ≥ 5%.
 - [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]: adaptar thumbs vencedoras do nicho; testar ~7 por 1 dia.

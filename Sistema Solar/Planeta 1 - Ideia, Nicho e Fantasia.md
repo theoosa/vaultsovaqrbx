@@ -23,6 +23,10 @@ Princípios: [[00 - Conhecimento Consolidado#1. Ideia, nicho e fantasia]] · Sol
 - Checklist do projeto (fantasia no nome/thumbnail, público-alvo, timing de Natal): seção *Aplicação direta* do
   [[00 - Conhecimento Consolidado]]. São **sugestões**, não decisões.
 
+## 🌙 Luas — Justice League Evolution
+- [[Projeto - Justice League Evolution]]: licença oficial da DC como diferencial num gênero saturado (+20 jogos "+1 Evolution").
+- [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] (órbita principal: Planeta 2): mercado do gênero, saturação e ciclo de vida.
+
 ## ☄️ Cometas
 - [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]: sequestrar trends antes de estourarem; ideias a partir de profissões incomuns.
 

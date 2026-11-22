@@ -23,6 +23,10 @@ Princípios: [[00 - Conhecimento Consolidado#4. Progressão e monetização]] ·
 - Propostas **não aprovadas**: poção de "+chance de Nuke" (seção *Propostas do Claude* em [[Mecânica - Nuke]]) e os
   itens de monetização da checklist *Aplicação direta* do [[00 - Conhecimento Consolidado]].
 
+## 🌙 Luas — Justice League Evolution
+- [[Design - Core Loop e Sistemas]] (seção 9): passes e produtos **propostos** (não aprovados).
+- [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]: estações pagas, 2x vitórias, 5 passes e 36 produtos no Venom.
+
 ## ☄️ Cometas
 - [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]: loja no estilo cardápio de fast food / loja mobile; debate de 3 agentes sobre monetização.
 

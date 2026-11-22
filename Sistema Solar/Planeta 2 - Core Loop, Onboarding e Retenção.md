@@ -24,6 +24,10 @@ Princípios: [[00 - Conhecimento Consolidado#2. Core loop e primeiros minutos]] 
 - [[Balanceamento - Chefes Mundo 1]]: HP oficial W1-1.0 e duração de cada luta.
 - [[Balanceamento - Dano das Armas Mundo 1]]: dano por raridade W1-1.0, 0,40 s entre golpes, golpes por chefe.
 
+## 🌙 Luas — Justice League Evolution
+- [[Design - Core Loop e Sistemas]]: treino → Força → etapas → Vitórias (só vale a maior) → heróis/pets → rebirth.
+- [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]: loop do gênero, "pegar agora ou arriscar", ganchos de retenção.
+
 ## ☄️ Cometas
 - [[09 - TikTok - Jaymeal - Bounce rate e playtime]]: tutorial por ação, funis, FOMO, competição entre jogadores.
 

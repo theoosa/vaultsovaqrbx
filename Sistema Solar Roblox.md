@@ -1,7 +1,7 @@
 ---
 tipo: mapa
 orbita: mapa
-atualizado_em: 2026-11-21
+atualizado_em: 2026-11-22
 tags: [roblox, sistema-solar/mapa]
 ---
 
@@ -58,9 +58,13 @@ Os anéis são desenhados pelo `Sistema Solar/Órbitas.svg`.
 Critérios da ordem: relevância pra Roblox em geral, utilidade em vários projetos, impacto em design, qualidade e
 lançamento, e quanto é prático e atual.
 
-## 🛰️ Projeto atual
-**[[Projeto - Fight a Goblin]]**: o que já foi decidido, o que já está implementado e o que ainda é proposta. As notas
-do projeto são luas dos planetas acima.
+## 🛰️ Projetos atuais
+Dois jogos separados. Nenhuma decisão de um vale para o outro.
+- **[[Projeto - Fight a Goblin]]**: o que já foi decidido, o que já está implementado e o que ainda é proposta.
+- **[[Projeto - Justice League Evolution]]** (desde 22/11): incremental simulator com os heróis da DC; testers em
+  25/11 e lançamento em 26/11.
+
+As notas de cada projeto são luas dos planetas acima.
 
 ## ☄️ Cometas
 Fila de entrada: [[Vídeos Úteis]]. Um cometa vira lua quando outra fonte confirma, ou quando traz números e casos reais.

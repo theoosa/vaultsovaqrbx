@@ -27,6 +27,10 @@ arte com IA, UI, performance) · Sol: [[Sol - Fundamentos Roblox]]
   [[World03_Gacha_Weapons_Notes]] · [[World04_Gacha_Weapons_Notes]]
 - 🪨 Asteroide: [[GoblinLord_AssetNotes]] (v1 realista, substituído pelo v3).
 
+## 🌙 Luas — Justice League Evolution
+- [[Contrato de Integração - Back x Front]]: atributos, remotes, pastas do mapa e telas.
+- [[Tasks - Théo]] · [[Tasks - Pedro]].
+
 ## ☄️ Cometas
 - [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]: inimigos com pacote completo de animações; deixar o Claude fazer perguntas.
 - [[10 - TikTok - Vários - UI, 3D, animação e live ops]]: spec numérica antes do modelo; UI no Figma; pedestais de gacha; cutscenes.

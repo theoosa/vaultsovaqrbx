@@ -15,6 +15,12 @@ https://youtu.be/hB9L0aZJDNo?is=RHGvBaF95p1u6euD
 https://youtu.be/Apjn_rwLpZc
 ✅ Estudado → [[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]
 
+Gênero "+1 Evolution" (2026-11-22, para o Justice League Evolution):
+https://www.youtube.com/watch?v=U6ubuKMAGlA (+1 Venom Evolution)
+https://www.youtube.com/watch?v=yqj3hO1nv1w (+1 Avengers Evolution)
+https://www.youtube.com/watch?v=y5wP36RV49s (+1 Slayer Evolution)
+✅ Estudado → [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]
+
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
 ⚙️ Processo: [[_Como estudo os vídeos]]

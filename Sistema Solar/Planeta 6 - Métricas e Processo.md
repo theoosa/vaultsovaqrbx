@@ -21,6 +21,10 @@ Princípios: [[00 - Conhecimento Consolidado#6. Métricas e processo]] · Sol: [
 ## 🌙 Luas — Fight a Goblin
 - [[Mecânica - Nuke]]: a seção *Técnico (Roblox)* cita um funil no `AnalyticsService` (entrou → 1º golpe → 1º Nuke → 1º kill).
 
+## 🌙 Luas — Justice League Evolution
+- [[Tasks - Théo]] · [[Tasks - Pedro]]: divisão 50/50 em tasks por dia.
+- [[Cronograma - Testers 25-11 e Lançamento 26-11]]: pontos de corte de escopo.
+
 ## ☄️ Cometas
 - [[09 - TikTok - Jaymeal - Bounce rate e playtime]]: funis pra ver onde o jogador desiste.
 - [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]: logs viram regras de uma linha; estudar vídeos em escala.
