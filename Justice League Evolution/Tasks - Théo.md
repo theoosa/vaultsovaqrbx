@@ -61,8 +61,8 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
     morte dos inimigos, intro e 2–3 ataques telegrafados por chefe.
   - Lição do Fight a Goblin: **verificar no avatar real em Play**, não só no boneco de preview.
 - [ ] **T21 · Versões evoluídas do Mundo 2** — P0 · ~3h · terça
-  - Green Arrow (traje blindado do Dawn of DC), **Flash Wally West**, Mulher-Maravilha (armadura da Águia Dourada),
-    Superman com o traje preto de regeneração e **Batman de *The Dark Knight* (TDK)**. Gerar com IA a partir dos prompts e ajustar no estilo dos modelos do Pedro. Conferir o canon
+  - Green Arrow (traje blindado do Dawn of DC), **Flash Wally West na Cadeira de Mobius**, Mulher-Maravilha (armadura da Águia Dourada),
+    Superman com o traje preto de regeneração e **Batman The Darkest Knight** (visual de terror suavizado para todas as idades). Gerar com IA a partir dos prompts e ajustar no estilo dos modelos do Pedro. Conferir o canon
     (wiki + arte oficial) e anotar as fontes.
 - [ ] **T09 · Heróis** — P0 · ~2h · depende dos modelos do Pedro (P06) e do T21
   - Compra em sequência com Vitórias, troca de avatar, multiplicador, `HeroiAtual`.

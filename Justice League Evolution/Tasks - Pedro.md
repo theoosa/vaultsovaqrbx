@@ -44,7 +44,7 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
 - [ ] **P06 · Modelos dos heróis** — P0 · ~9h · usa os prompts do Théo (T02)
   - Lista ✅ no [[Design - Core Loop e Sistemas#5. Personagens da DC ✅|Design, seção 5]]: **19 personagens distintos**
     (os 12 de Gotham + os 7 primeiros de Metrópolis). As 5 versões evoluídas do Mundo 2 (Green Arrow, Flash,
-    Mulher-Maravilha, Superman de regeneração e Batman TDK; o Flash do Mundo 2 é o Wally West) ficam com o Théo (T21), para equilibrar as horas.
+    Mulher-Maravilha, Superman de regeneração e The Darkest Knight; o Flash do Mundo 2 é o Wally West na Cadeira de Mobius) ficam com o Théo (T21), para equilibrar as horas.
   - Ordem: os 12 de Gotham primeiro (o Mundo 1 tem que estar jogável na terça). **Fiéis ao canon** (wiki + arte oficial).
   - Rig R15 padrão, nome igual ao do Config.
 - [ ] **P07 · Inimigos e chefes** — P0 · ~4h

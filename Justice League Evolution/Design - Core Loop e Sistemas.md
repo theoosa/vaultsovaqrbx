@@ -100,24 +100,27 @@ O rebirth:
 | 6 | Catwoman — Selina Kyle (anti-heroína) | Martian Manhunter — J'onn J'onzz |
 | 7 | Harley Quinn (versão anti-heroína) | Canário Negro — Dinah Lance |
 | 8 | Green Arrow — Oliver Queen | Green Arrow — traje blindado do Dawn of DC |
-| 9 | Flash — Barry Allen | **Flash — Wally West** |
+| 9 | Flash — Barry Allen | **Flash — Wally West na Cadeira de Mobius** |
 | 10 | Mulher-Maravilha — Diana | Mulher-Maravilha — armadura da Águia Dourada |
 | 11 | Superman — traje clássico | Superman — traje preto de regeneração (quadrinhos) |
-| 12 | **Batman — Bruce Wayne, traje clássico** | **Batman — traje de *The Dark Knight* (TDK)** |
+| 12 | **Batman — Bruce Wayne, traje clássico** | **Batman — The Darkest Knight** |
 
   - Os 5 últimos de cada mundo são os **mesmos heróis** (no Flash, o manto passa de Barry para **Wally West**): no
     Mundo 2 voltam numa **versão evoluída**. Isso é a fantasia
     "Evolution" do gênero (o avatar muda de visual, #11) aplicada aos heróis.
   - **Fiéis ao canon:** conferir cada traje em wiki e arte
     oficial, principalmente o **traje preto de regeneração** do Superman (fase "Reign of the Supermen") e a
-    **traje TDK** do Batman.
+    **The Darkest Knight**.
   - ✅ **Versões do Mundo 2 (aprovadas pelo Théo em 22/11).** Mulher-Maravilha e Green Arrow como o Claude sugeriu; o
-    Théo trocou o Flash por **Wally West** e o Batman Hellbat pelo **Batman de *The Dark Knight* (TDK)**.
+    Théo trocou o Flash por **Wally West na Cadeira de Mobius** e o Batman Hellbat pelo **The Darkest Knight**.
     | Herói | Traje sugerido | Origem | O que muda no visual |
     |---|---|---|---|
     | Mulher-Maravilha | **Armadura da Águia Dourada** | *Kingdom Come* (Waid e Alex Ross, 1996); entra na continuidade em *Wonder Woman* vol. 2 #144; volta no filme *Mulher-Maravilha 1984* | Armadura dourada completa, elmo de águia e **asas**. É o maior salto visual dos três |
-    | Flash | **Wally West** (escolha do Théo) | O segundo Flash, sucessor do Barry | 💡 Traje padrão: o clássico do Wally (o da série animada *Liga da Justiça*). Conferir na hora de modelar |
-    | Batman | **TDK** (escolha do Théo) | Filme *The Dark Knight* (2008) | Traje tático escuro e segmentado, capuz rígido |
+    | Flash | **Wally West na Cadeira de Mobius** (escolha do Théo) | *Flash Forward* #6 (2020) | A versão cósmica do Wally, ligada ao conhecimento e aos poderes da cadeira. A cadeira pode virar parte do modelo ou um efeito |
+    | Batman | **The Darkest Knight** (escolha do Théo) | *Dark Nights: Death Metal* (2020): a forma mais poderosa do Batman Who Laughs, vinda do Multiverso Sombrio, com poderes cósmicos | ✅ É um vilão, e o Théo aprovou mesmo assim (22/11). Para **todas as idades**, só suavizar o terror (sem sorriso macabro nem sangue) |
+    Fontes das duas: [DC — Multiverso Sombrio](https://www.dc.com/blog/2017/06/16/dc-hints-at-evil-versions-of-batman-for-dark-nights-metal-one-shots) ·
+    [DC — Darkest Knight](https://www.dc.com/blog/2020/08/13/dark-nights-death-metal-lobo-tomizes-november-with-a-multiversal-last-stand) ·
+    [DC — final de Flash Forward](https://www.dc.com/blog/2020/02/05/dc-reveals-epic-game-changing-plans-for-free-comic-book-day-2020).
     | Green Arrow | **Traje blindado do Dawn of DC** | *Green Arrow* (Joshua Williamson, 2023); o #7 explica a mudança | Partes blindadas cinza, capuz e capa maiores, arco e flechas tecnológicos |
     Fontes: [DC — as armaduras da Mulher-Maravilha](https://www.dc.com/blog/2020/07/27/going-for-the-gold-inside-wonder-woman-1984s-iconic-winged-armor) ·
     [Den of Geek — Águia Dourada](https://www.denofgeek.com/movies/wonder-woman-costume-golden-eagle-armor-explained/) ·
