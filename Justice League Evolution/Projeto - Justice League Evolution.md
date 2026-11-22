@@ -28,6 +28,7 @@ os heróis da Liga da Justiça.
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
 | [[Tasks - Pedro]] | Interface, mapa, modelos de personagem |
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
+| [[Descrição da Página do Jogo]] | Texto da página Roblox em inglês e português, com versão curta e referências |
 | [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] | Estudo dos jogos de referência: loop, ganchos, monetização, mercado |
 
 ## Como usar os quadros de trabalho
@@ -82,5 +83,7 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 - [ ] **Vídeo de gameplay na página + 10 thumbs testadas com ads**, objetivo "Plays" (Tap #01, skum #08).
 - [ ] **Funil no AnalyticsService** (Jaymeal #09).
 - [ ] **Plano de updates semanal + admin abuse** (#11). Natal chegando: um update com tema de fim de ano (Tap #04).
+
+
 
 

@@ -22,7 +22,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 ## Domingo 22/11 — fundação e preparação
 
 ### T01 · Fundação, configuração e persistência
-- [ ] T01.1 Criar o place do jogo e as pastas compartilhadas conforme o Contrato.
+- [x] T01.1 Criar o place do jogo e as pastas compartilhadas conforme o Contrato.
 - [ ] T01.2 Criar `ReplicatedStorage.Shared.Config` para valores de treino, rebirth, etapas, heróis, pets, preços e recompensas.
 - [ ] T01.3 Criar os serviços/módulos de servidor e remotes com nomes do Contrato.
 - [ ] T01.4 Definir esquema de dados versionado: Força, Vitórias, Rebirths, EtapaMax, mundo, inventários, pets equipados, presentes/códigos resgatados e progresso do Abismo.
