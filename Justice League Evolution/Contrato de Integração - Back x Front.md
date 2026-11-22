@@ -56,7 +56,7 @@ replicados).
 Workspace.Mundos.Mundo1
 ├── Lobby
 │   ├── Spawn                       (SpawnLocation)
-│   ├── Estacoes.Estacao01..07      (Model; Part "Zona" com Attribute Mult e RebirthMin)
+│   ├── Estacoes.Estacao01..07      (Model; Part "Zona" — ver "Zonas de treino (T02)" abaixo)
 │   ├── LojaHerois / LojaPets       (Part "Prompt")
 │   └── PortalMundo2                (Part "Toque")
 └── Etapas.Etapa01..Etapa15         (Model)
@@ -67,6 +67,18 @@ Workspace.Mundos.Mundo1
     └── PadVitorias (Part; aparece quando a etapa é limpa)
 ```
 O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao balanceamento).
+
+### Zonas de treino (T02, implementado em 22/11)
+- A `Zona` de cada estação é uma **Part invisível** (`Anchored`, `CanCollide = false`) que cobre a área onde o jogador
+  fica para treinar. Precisa ter:
+  - a **tag `TrainingZone`** (CollectionService);
+  - o Attribute **`StationId`** (`"Station01"` … `"Station07"`, igual ao Config);
+  - o Attribute **`Mundo`** (`1` ou `2`).
+- O multiplicador e o requisito de rebirth **vêm só do Config**, nunca de atributo do mapa.
+- Hoje existem zonas **placeholder** (caixas cinza/azuis em `Workspace.Mundos.Mundo1/2.Lobby.Estacoes`, com o Attribute
+  `Placeholder = true`). Quando o Pedro montar o lobby de verdade, basta manter `Zona` com a tag e os dois atributos.
+- Atributos extras que o servidor publica no `Player`: **`EstacaoAtual`** (string; `""` fora de estação válida) e
+  **`ForcaPorSegundo`** (number). A `Forca` é publicada com fração; **a UI arredonda na exibição**.
 
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 - `Herois.<HeroiId>`: modelo R15 (ou HumanoidDescription) com o mesmo nome do Config.

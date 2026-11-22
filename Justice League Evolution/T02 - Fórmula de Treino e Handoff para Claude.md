@@ -118,6 +118,47 @@ Com a proposta experimental externa à T02: etapa 1 recomendada em 100 Força e 
 
 > Implemente **somente a task T02 — Treino** do Justice League Evolution, seguindo esta nota. Coloque os valores em `ReplicatedStorage.Shared.Config`; use ganho passivo de 1.5 Força/s na estação 1× do Mundo 1 e clique aceito valendo 0.25 s do ganho atual, com limite server-side de 4 cliques/s. Fórmula: `BasePerSecond × World × Station × Rebirth × Hero × Pets × Boost`; defaults dos bônus ainda não implementados são 1.0; rebirth usa `1 + totalRebirths`. Use multiplicadores de estação e requisitos da tabela, M2 = 2.5×. Treino só ocorre na zona válida. Servidor valida zona, mundo, rebirth, associação ao grupo, frequência e calcula o ganho; cliente nunca envia quantidade nem multiplicador. Preserve frações no servidor. Não implemente T03/T07/T09 nem monetização; deixe suas entradas neutras/configuráveis. Teste os oito casos listados acima em Studio, reporte Força inicial/final, ganho passivo, ganho por clique, ganho com rebirth/estação e tempo medido até 100 e 1.000 Força. Ajuste `BaseStrengthPerSecond` somente se a primeira vitória projetada fugir da meta de <60 s ou o primeiro rebirth fugir da janela de 5–8 min; explique cada mudança com os tempos observados.
 
+## Implementação (Claude, 22/11/2026)
+
+Place: `11222026_1` (placeId 119550478220837, grupo 777088137). O place estava vazio, então a T02 foi feita sem a
+T01: o progresso **ainda não é salvo**. O módulo `PlayerState` é o ponto onde a T01 vai ligar o save.
+
+| Onde | O que é |
+|---|---|
+| `ReplicatedStorage.Shared.Config` | `Config.Training` com todos os valores desta nota (`GroupId = 0` = estação de grupo bloqueada) |
+| `ReplicatedStorage.Shared.TrainingFormula` | Fórmula pura: `ratePerSecond` e `clickGain` |
+| `ServerScriptService.Server.PlayerState` | Estado no servidor (força com fração, rebirths, mundo, mult. de herói/pets/boost = 1). Os atributos do `Player` são só cópia para a UI |
+| `ServerScriptService.Server.TrainingServer` | Confere a zona a cada 0,2 s, soma `taxa × dt`, recebe `Remotes.Treinar` com limite de 4 aceitos/s (token bucket) e ignora qualquer argumento do cliente |
+| `StarterPlayerScripts.TrainingClient` | Clique/toque → `Treinar:FireServer()` sem dados, só quando `EstacaoAtual` não está vazia |
+| `Workspace.Mundos.Mundo1/2.Lobby.Estacoes.Estacao01..07` | **Zonas placeholder** para teste (o mapa de verdade é do Pedro). Regras da zona no [[Contrato de Integração - Back x Front]] |
+
+O `TrainingDebug` (BindableFunction, só no Studio) serve para os testes: lê o estado e simula rebirth, mundo e
+grupo. Ele não existe no jogo publicado.
+
+## Resultados medidos no Studio (22/11/2026)
+
+| # | Teste | Esperado | Medido | OK |
+|---|---|---|---|---|
+| 1 | Estação 1×, parado 10 s | +15 | **+15,003** (1,500/s) | ✅ |
+| 2 | Estação 1×, clicando 10 s | ~+30 | **+29,63** | ✅ |
+| 3 | Spam de ~20 cliques/s com valores forjados | ≤ 4 aceitos/s | **3,90 aceitos/s**, 150 rejeitados, argumentos ignorados | ✅ |
+| 4 | Fora da zona, 3 s | +0 | **+0** | ✅ |
+| 5 | Estação de grupo | bloqueada sem membro | `GroupId = 0` → **bloqueada**; membro verificado (simulado) → **3,0/s** | ✅* |
+| 6 | 1 rebirth, estação 4× | 12/s | **12,000/s** (+60,05 em 5 s); com 0 rebirth a 4× fica **bloqueada** | ✅ |
+| 7 | Mundo 2, estação 4×, 1 rebirth | 30/s | **30,000/s**; jogador do Mundo 2 numa zona do Mundo 1 → bloqueado | ✅ |
+| 8 | Cliente forja `Forca = 1e9` e `Rebirths = 99` | servidor não muda | servidor seguiu com **49,49 de Força e 0 rebirths** | ✅ |
+
+\* O teste 5 com membro foi simulado: não dá para verificar um grupo real enquanto o `GroupId` for 0. Preencher o ID
+no Config e testar com uma conta do grupo.
+
+**Ritmo (clicando no limite, estação 1×, sem bônus):**
+- 100 de Força em **32,9 s** (previsto 33,3 s). Somado a um clear de ~18 s, a 1ª vitória fica em ~51 s: **dentro
+  da meta de < 60 s**.
+- 1.000 de Força: _medindo_.
+
+`BaseStrengthPerSecond` **não foi ajustado**.
+
 ## Estado da tarefa
 
-**Pronta para implementação e playtest do Claude; ainda não marcar T02 como concluída.** Fechar T02 quando os critérios de segurança, valores e ritmo forem verificados no Studio e os tempos observados forem anotados.
+**Implementada e testada no Studio.** Falta só fechar a medição até 1.000 de Força. A T02 só fica 100% fechada
+quando a T01 (save) existir; antes disso, a Força zera ao sair do jogo.
