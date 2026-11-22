@@ -12,7 +12,8 @@ planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 4 - M
 
 Hub: [[Projeto - Justice League Evolution]] · Referência de gênero: [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]
 
-> ✅ = **decidido pelo Théo** (22/11). 💡 = **proposta do Claude**, só vale depois que o Théo aprovar. ❓ = em aberto.
+> ✅ = **decidido pelo Théo** (22/11). 💡 = **padrão adotado**: a IA de cada um implementa assim e ajusta no playtest,
+> sem precisar de aprovação (o Théo pode mudar quando quiser). ❓ = em aberto.
 
 ## Core loop ✅
 **Em uma frase (< 10 s, Jay #07):** *"Treine, derrote vilões nas etapas, ganhe vitórias e desbloqueie os heróis da Liga."*

@@ -11,35 +11,33 @@ planeta: ["[[Planeta 5 - Marketing e Lançamento]]", "[[Planeta 6 - Métricas e 
 
 Hub: [[Projeto - Justice League Evolution]] · [[Tasks - Théo]] · [[Tasks - Pedro]]
 
-Divisão **50/50** (~53 h cada, com o Abismo e os 24 personagens). O Théo puxa back-end, mecânicas, animação, prompts e o sistema inovador. O Pedro puxa
-interface, mapa e modelos de personagem.
+Divisão **50/50 por área**. Tudo é feito pela IA de cada um, e cada um cuida só da própria parte:
+- **Théo:** back-end, mecânicas, animação e sistema inovador.
+- **Pedro:** interface, mapa e modelos.
 
-| Dia                | Théo                                                                         | Pedro                                                                                   | Marco do dia                           |
-| ------------------ | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------- |
-| **Dom 22** (noite) | T01 contrato · T02 prompts · T03 base + save                                 | P01 contrato · P02 guia de estilo                                                       | Nomes fechados, prompts entregues      |
-| **Seg 23**         | T04 treino · T05 rebirth · T06 combate · **T17 discutir o sistema inovador** | P03 lobby M1 · P04 HUD · P05 etapa 1 → pista M1                                         | **Treinar → Força → rebirth funciona** |
-| **Ter 24**         | T07 etapas · T08 animações · T21 heróis evoluídos · T09 heróis · (noite) T20 Abismo                 | P05 fim da pista M1 · P06 heróis (19) · P07 inimigos/chefes · P08 lojas · (noite) P15 Abismo | **Mundo 1 jogável do começo ao fim**   |
-| **Qua 25** manhã   | T20 fim do Abismo · T10 pets · T11 ganchos · T12 monetização · T13 funil     | P15 fim do Abismo · P09 Mundo 2 · P11 telas de presentes/códigos                        | Os 2 mundos + Abismo dentro            |
-| **Qua 25** tarde   | T14 playtest · **build para os testers**                                     | P12 playtest                                                                            | 🧪 **Testers jogando** (ex.: 17h)      |
-| **Qua 25** noite   | Correções · T19 thumbnails                                                   | Correções                                                                               | Lista de bugs fechada                  |
-| **Qui 26**         | T15 correções + publicar · T16 admin abuse                                   | P13 página do jogo · P14 correções                                                      | 🚀 **Lançamento**                      |
+| Dia | Théo | Pedro | Marco do dia |
+|---|---|---|---|
+| **Dom 22** | T01 base + Config + save | P01 estilo visual | Projeto criado e salvando |
+| **Seg 23** | T02 treino · T03 rebirth · T04 combate | P02 lobby de Gotham · P03 pista de Gotham · P04 HUD | **Treinar → Força → rebirth funciona** |
+| **Ter 24** | T05 etapas · T06 animações · T07 heróis · T08 Abismo | P05 24 personagens · P06 inimigos e chefes · P07 lojas · P08 Abismo | **Gotham jogável do começo ao fim** |
+| **Qua 25** manhã | T09 pets · T10 ganchos · T11 monetização · T12 funil | P09 Metrópolis · P10 pets · P11 telas de presentes | Os 2 mundos + Abismo dentro |
+| **Qua 25** tarde | T13 playtest · **build para os testers** | P12 playtest | 🧪 **Testers jogando** |
+| **Qui 26** | T14 correções + publicar · T15 admin abuse | P13 página do jogo · P14 correções | 🚀 **Lançamento** |
+
+O sistema inovador (T16) entra no lançamento; ele vai para a agenda quando o desenho fechar.
 
 ## Pontos de checagem (sem cortes: escopo completo ✅ 22/11)
-O Théo decidiu **não cortar nada**: o lançamento sai completo. Os pontos de checagem servem para os dois se ajudarem,
-não para tirar feature.
-- **Segunda à noite:** treino + rebirth funcionando e lobby do Mundo 1 montado. Quem estiver adiantado puxa uma task
-  do outro.
-- **Terça à noite:** Mundo 1 jogável do começo ao fim.
-- **Quarta, antes dos testers:** build completo; depois disso, só correção.
-- **Sistema inovador:** entra na agenda quando for fechado (T17/T18). Anotar as horas aqui.
+- **Segunda à noite:** treino + rebirth funcionando e o lobby de Gotham montado.
+- **Terça à noite:** Gotham jogável do começo ao fim.
+- **Quarta, antes dos testers:** build completo. Depois disso, só correção.
 
 ## Riscos
-1. **Prazo curto com escopo completo:** a saída é paralelizar bem. O [[Contrato de Integração - Back x Front]] evita
-   que um espere o outro, e os prompts do Théo (T02) aceleram os modelos do Pedro.
-2. **Save de dados:** é a única coisa que não se corrige depois do lançamento sem perder progresso dos jogadores.
+1. **Save de dados:** é a única coisa que não se corrige depois do lançamento sem perder o progresso dos jogadores.
    Testar sair e voltar, e dois servidores ao mesmo tempo, antes dos testers.
+2. **Encaixe das partes:** as duas IAs precisam usar os nomes do [[Contrato de Integração - Back x Front]]. É ele que
+   faz o mapa e a UI do Pedro conversarem com os sistemas do Théo.
 
 ## Depois do lançamento (o gênero morre sem update, #11)
 - **Update 1 (~1 semana):** novo ciclo do Abismo com modificador + novidades + tag no nome ("[UPD🦇] +1 Justice League Evolution").
 - **Update 2 (~2 semanas):** Mundo 3 + admin abuse no dia.
-- Medir todo dia: PTR, sessão média (referência: 15,8 min no Venom), D1, conversão e o funil do T13 (Jay #03).
+- Medir todo dia: PTR, sessão média (referência: 15,8 min no Venom), D1, conversão e o funil do T12 (Jay #03).

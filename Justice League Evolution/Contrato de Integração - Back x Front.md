@@ -2,7 +2,7 @@
 tipo: documentacao-tecnica
 projeto: Justice League Evolution
 atualizado_em: 2026-11-22
-status: proposta
+status: adotado
 tags: [roblox, justice-league-evolution, integracao, codigo, ui, mapa, sistema-solar/lua, orbita/p7]
 orbita: lua
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
@@ -12,9 +12,9 @@ planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
 
 Hub: [[Projeto - Justice League Evolution]] · Tasks: [[Tasks - Théo]] · [[Tasks - Pedro]]
 
-> 💡 Proposta do Claude para os dois trabalharem **em paralelo sem um esperar o outro**. O Pedro monta mapa e UI usando
-> estes nomes; o Théo faz os sistemas lerem e escreverem neles. **Combinem e fechem os nomes no domingo (22/11).**
-> Mudou um nome? Atualize esta nota antes de mudar no Studio.
+> **Referência para a IA de cada um.** A do Pedro monta mapa e UI usando estes nomes; a do Théo faz os sistemas lerem e
+> escreverem neles. Assim as duas partes se encaixam sem ninguém precisar combinar nada. Se a IA precisar mudar um nome,
+> ela atualiza esta nota antes de mudar no Studio.
 
 ## Regras
 1. **O servidor manda em tudo** (força, vitórias, compras, dano). A UI só **mostra** e **pede**.
@@ -66,7 +66,7 @@ Workspace.Mundos.Mundo1
     ├── SpawnChefe  (só nas etapas 05, 10, 15)
     └── PadVitorias (Part; aparece quando a etapa é limpa)
 ```
-O Mundo 2 é igual, com `Etapa16..Etapa30` **ou** `Etapa01..15` + Attribute `Mundo = 2` (fechar no domingo ❓).
+O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao balanceamento).
 
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 - `Herois.<HeroiId>`: modelo R15 (ou HumanoidDescription) com o mesmo nome do Config.

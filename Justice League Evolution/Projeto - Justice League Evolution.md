@@ -25,7 +25,7 @@ os heróis da Liga da Justiça.
 |---|---|
 | [[Design - Core Loop e Sistemas]] | Core loop, treino, etapas, vitórias, rebirth, heróis, pets, ganchos, monetização, balanceamento v0 |
 | [[Contrato de Integração - Back x Front]] | Nomes de atributos, remotes, pastas do mapa e telas, para os dois trabalharem em paralelo |
-| [[Tasks - Théo]] | Back-end, mecânicas, animação, prompts, sistema inovador |
+| [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
 | [[Tasks - Pedro]] | Interface, mapa, modelos de personagem |
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
 | [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] | Estudo dos jogos de referência: loop, ganchos, monetização, mercado |
@@ -57,10 +57,10 @@ os heróis da Liga da Justiça.
 - **Personagens da DC** comprados com vitórias, com **multiplicador de Força**. **Pets** comprados com vitórias.
 - **Testers na quarta 25/11, lançamento na quinta 26/11.** Divisão 50/50: Théo no back, Pedro no front.
 
-## 💡 Propostas do Claude (não aprovadas)
+## 💡 Padrões adotados (a IA aplica, ajusta no playtest)
 Tudo que está marcado com 💡 no [[Design - Core Loop e Sistemas]]: o pad "pegar agora ou arriscar", as fórmulas de
-balanceamento, a compra de heróis em sequência, os ganchos de retenção, os passes e produtos, e as três ideias de
-sistema inovador.
+balanceamento, a compra de heróis em sequência, os ganchos de retenção, os passes e produtos, os pets, o Abismo e o
+Contrato de Integração. As ideias de sistema inovador continuam só como ideias (o desenho é do Théo).
 
 ## ❓ Perguntas em aberto (para o Théo)
 1. **Sistema inovador:** a definir.
