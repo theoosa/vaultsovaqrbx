@@ -79,6 +79,14 @@ O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao bala
   `Placeholder = true`). Quando o Pedro montar o lobby de verdade, basta manter `Zona` com a tag e os dois atributos.
 - Atributos extras que o servidor publica no `Player`: **`EstacaoAtual`** (string; `""` fora de estação válida) e
   **`ForcaPorSegundo`** (number). A `Forca` é publicada com fração; **a UI arredonda na exibição**.
+- Botão de treino no celular: se existir `StarterGui.HUD.BotaoTreinar` (GuiButton), o treino usa ele. Senão, aparece
+  um botão placeholder "TREINAR".
+- `Remotes.Treinar` (C → S) **não leva nenhum argumento**; pedido com argumento é rejeitado.
+
+### Save (T01) — interface que a T02 espera
+`ServerScriptService.Server.DataService` (ModuleScript) com `DataService.waitForProfile(player)`, que devolve a
+**tabela de dados do perfil** já carregada, ou `nil` se falhar. A T02 lê e escreve `Forca`, `Rebirths` e `Mundo` direto
+nessa tabela; o save da T01 grava. Até a T01 existir, o jogador tem o atributo `SemSave = true`.
 
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 - `Herois.<HeroiId>`: modelo R15 (ou HumanoidDescription) com o mesmo nome do Config.

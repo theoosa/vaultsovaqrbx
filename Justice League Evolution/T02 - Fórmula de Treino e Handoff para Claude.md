@@ -118,48 +118,85 @@ Com a proposta experimental externa à T02: etapa 1 recomendada em 100 Força e 
 
 > Implemente **somente a task T02 — Treino** do Justice League Evolution, seguindo esta nota. Coloque os valores em `ReplicatedStorage.Shared.Config`; use ganho passivo de 1.5 Força/s na estação 1× do Mundo 1 e clique aceito valendo 0.25 s do ganho atual, com limite server-side de 4 cliques/s. Fórmula: `BasePerSecond × World × Station × Rebirth × Hero × Pets × Boost`; defaults dos bônus ainda não implementados são 1.0; rebirth usa `1 + totalRebirths`. Use multiplicadores de estação e requisitos da tabela, M2 = 2.5×. Treino só ocorre na zona válida. Servidor valida zona, mundo, rebirth, associação ao grupo, frequência e calcula o ganho; cliente nunca envia quantidade nem multiplicador. Preserve frações no servidor. Não implemente T03/T07/T09 nem monetização; deixe suas entradas neutras/configuráveis. Teste os oito casos listados acima em Studio, reporte Força inicial/final, ganho passivo, ganho por clique, ganho com rebirth/estação e tempo medido até 100 e 1.000 Força. Ajuste `BaseStrengthPerSecond` somente se a primeira vitória projetada fugir da meta de <60 s ou o primeiro rebirth fugir da janela de 5–8 min; explique cada mudança com os tempos observados.
 
-## Implementação (Claude, 22/11/2026)
+## Implementação (Claude, 22/11/2026 — revisão corretiva)
 
-Place: `11222026_1` (placeId 119550478220837, grupo 777088137). O place estava vazio, então a T02 foi feita sem a
-T01: o progresso **ainda não é salvo**. O módulo `PlayerState` é o ponto onde a T01 vai ligar o save.
+Place: `11222026_1` (placeId 119550478220837, grupo 777088137). O place estava vazio: a T02 foi feita **sem a T01**,
+então a Força **ainda não é salva**. Não foi criado nenhum save paralelo.
 
+### Arquivos no Studio
 | Onde | O que é |
 |---|---|
-| `ReplicatedStorage.Shared.Config` | `Config.Training` com todos os valores desta nota (`GroupId = 0` = estação de grupo bloqueada) |
+| `ReplicatedStorage.Shared.Config` | `Config.Training` (valores abaixo) |
 | `ReplicatedStorage.Shared.TrainingFormula` | Fórmula pura: `ratePerSecond` e `clickGain` |
-| `ServerScriptService.Server.PlayerState` | Estado no servidor (força com fração, rebirths, mundo, mult. de herói/pets/boost = 1). Os atributos do `Player` são só cópia para a UI |
-| `ServerScriptService.Server.TrainingServer` | Confere a zona a cada 0,2 s, soma `taxa × dt`, recebe `Remotes.Treinar` com limite de 4 aceitos/s (token bucket) e ignora qualquer argumento do cliente |
-| `StarterPlayerScripts.TrainingClient` | Clique/toque → `Treinar:FireServer()` sem dados, só quando `EstacaoAtual` não está vazia |
-| `Workspace.Mundos.Mundo1/2.Lobby.Estacoes.Estacao01..07` | **Zonas placeholder** para teste (o mapa de verdade é do Pedro). Regras da zona no [[Contrato de Integração - Back x Front]] |
+| `ServerScriptService.Server.PlayerState` | Estado do jogador no servidor. **Espera o perfil da T01** antes de existir (ver "Integração com a T01") |
+| `ServerScriptService.Server.TrainingServer` | Serviço central de treino (um único Heartbeat), limite de pedidos e validações |
+| `StarterPlayerScripts.TrainingClient` | Segurar para treinar (mouse) e botão "TREINAR" no celular |
+| `Workspace.Mundos.Mundo1/2.Lobby.Estacoes.Estacao01..07` | **Zonas placeholder** para teste. O lobby de verdade é do Pedro (regras no [[Contrato de Integração - Back x Front]]) |
+
+### Config usado
+`BaseStrengthPerSecond = 1.5` · `ClickEquivalentSeconds = 0.25` · `MaxAcceptedClicksPerSecond = 4` ·
+`WorldMultipliers = {1.0, 2.5}` · `RebirthMultiplier = 1 + rebirths` · estações 1/2/4/10/20/35/50 com rebirth mínimo
+0/—/1/2/3/5/7 · `Station02`: `RequiresGroup = true`, `GroupId = 0` (bloqueada) · estações de 100×/250× não existem
+no Config (ficam para a monetização).
+
+### Como funciona agora
+- **Limite de pedidos:** janela móvel de 1 s, no máximo 4 pedidos processados em qualquer intervalo de 1 s. O slot é
+  gasto **antes** de olhar a zona: pedidos fora da estação também contam, e o excesso é descartado sem varrer as zonas.
+- **Payload:** o pedido legítimo não tem argumentos. Pedido com qualquer argumento é **rejeitado** (não dá Força).
+- **Zona:** quem está treinando é conferido **todo frame** (só a própria zona). Quem não está é varrido a cada 0,2 s.
+  Sair da zona, morrer, respawnar, trocar de estação, mudar de mundo ou perder o requisito para o ganho na hora.
+- **Grupo:** `Player:IsInGroupAsync` dentro de `pcall`, pelo `GroupId` da estação de grupo. Com `GroupId = 0`, bloqueada.
+- **Cliente:** segurar o botão esquerdo do mouse no mundo manda um pedido a cada 0,25 s; clique em UI não conta. No
+  celular, só o botão "TREINAR" (placeholder; se o Pedro criar `StarterGui.HUD.BotaoTreinar`, ele é usado). Para ao
+  soltar, sair da estação, morrer, respawnar ou a janela perder o foco.
+
+### Integração com a T01 (pronta, falta a T01 existir)
+- Se existir `ServerScriptService.Server.DataService` (ModuleScript da T01) com
+  `DataService.waitForProfile(player) -> tabela de dados do perfil | nil`, o `PlayerState` **espera o perfil carregar**
+  e passa a ler e escrever `Forca`, `Rebirths` e `Mundo` **direto nessa tabela**. O ciclo de save da T01 grava o que
+  estiver lá. Ele só preenche campos ausentes, nunca sobrescreve dados carregados.
+- Antes do perfil carregar, o jogador **não treina** e nada é publicado. Se o carregamento falhar, também não treina.
+- Sem a T01, o jogador recebe uma tabela só em memória e o atributo `SemSave = true`. Nada é gravado.
 
 O `TrainingDebug` (BindableFunction, só no Studio) serve para os testes: lê o estado e simula rebirth, mundo e
 grupo. Ele não existe no jogo publicado.
 
-## Resultados medidos no Studio (22/11/2026)
+## Verificações no Studio (revisão corretiva, 22/11/2026)
 
-| # | Teste | Esperado | Medido | OK |
+| # | Procedimento | Esperado | Observado | OK |
 |---|---|---|---|---|
-| 1 | Estação 1×, parado 10 s | +15 | **+15,003** (1,500/s) | ✅ |
-| 2 | Estação 1×, clicando 10 s | ~+30 | **+29,63** | ✅ |
-| 3 | Spam de ~20 cliques/s com valores forjados | ≤ 4 aceitos/s | **3,90 aceitos/s**, 150 rejeitados, argumentos ignorados | ✅ |
-| 4 | Fora da zona, 3 s | +0 | **+0** | ✅ |
-| 5 | Estação de grupo | bloqueada sem membro | `GroupId = 0` → **bloqueada**; membro verificado (simulado) → **3,0/s** | ✅* |
-| 6 | 1 rebirth, estação 4× | 12/s | **12,000/s** (+60,05 em 5 s); com 0 rebirth a 4× fica **bloqueada** | ✅ |
-| 7 | Mundo 2, estação 4×, 1 rebirth | 30/s | **30,000/s**; jogador do Mundo 2 numa zona do Mundo 1 → bloqueado | ✅ |
-| 8 | Cliente forja `Forca = 1e9` e `Rebirths = 99` | servidor não muda | servidor seguiu com **49,49 de Força e 0 rebirths** | ✅ |
+| 1 | Estação 1×, parado 10 s | +15 | **+15,007** (1,500/s) | ✅ |
+| 2 | Estação 1×, pedidos a 4/s (ritmo do "segurar") por 10 s | ~+30 | **+30,002**, 4,00 aceitos/s, 0 limitados | ✅ |
+| 2b | **Mouse real** segurado ~5 s (entrada do Studio) | ~3/s | **+16,8 em 5,7 s**, 22 aceitos, 0 limitados; **0 pedidos depois de soltar** | ✅ |
+| 3 | Spam de 20 pedidos/s por 10 s na estação | ≤ 4/s | **3,90 aceitos/s**, 150 limitados | ✅ |
+| 4 | Payload forjado (`1e9, "Station07", 999`) por 5 s | só o passivo | **+7,499** (passivo = 7,50); 19 rejeitados, **0 aceitos** | ✅ |
+| 5 | Fora da zona: parado + spam 20/s por 5 s | +0, sem varredura ilimitada | **+0**; 75 limitados, 20 inválidos; **9 varreduras/s** (5 periódicas + no máx. 4 por pedidos) | ✅ |
+| 6 | Estação de grupo | 2× só para membro | `GroupId = 0` → **bloqueada**; membro **SIMULADO** → 3,0/s; não membro → bloqueada | ⚠️ |
+| 7 | 1 rebirth, estação 4×, Mundo 1 | 12/s | **12,000/s** (+60,02 em 5 s); com 0 rebirth → bloqueada | ✅ |
+| 8 | Mundo 2, estação 4×, 1 rebirth | 30/s | **30,000/s**; trocou para Mundo 2 dentro de zona do Mundo 1 → **parou na hora** | ✅ |
+| 9 | Troca de estação / saída da zona / morte / respawn | treino para | troca → 7,5/s (M2, 1×, 1 rebirth); saída → **+0 em 2 s**; morte → **+0 em 2 s**; respawn → sem estação | ✅ |
+| 9b | Saída do servidor | estado e conexões liberados | coberto por código (`PlayerRemoving` → `Removed` → desliga); não dá para simular no Play solo | ⚠️ |
+| 10 | Sair e voltar preserva a Força | — | **bloqueado: a T01 não existe** | ⏳ |
 
-\* O teste 5 com membro foi simulado: não dá para verificar um grupo real enquanto o `GroupId` for 0. Preencher o ID
-no Config e testar com uma conta do grupo.
+- ⚠️ **Grupo:** o caso de membro é simulação do Studio. Só vira verificação real com o `GroupId` preenchido e uma
+  conta membro.
+- ⚠️ **Toque real:** o botão do celular não foi testado com toque de verdade (o Studio daqui só manda mouse e teclado).
+  Testar no Device Emulator ou num celular.
+- O cliente forjou `Forca = 1e9`, `Rebirths = 99` e `Mundo = 2` nos próprios atributos: o servidor não mudou.
 
-**Ritmo (clicando no limite, estação 1×, sem bônus):**
-- 100 de Força em **32,9 s** (previsto 33,3 s). Somado a um clear de ~18 s, a 1ª vitória fica em ~51 s: **dentro
-  da meta de < 60 s**.
-- 1.000 de Força em **332,9 s (5 min 33 s)** (previsto 5 min 33 s): **dentro da janela de 5–8 min** para o
-  1º rebirth. Só parado, sem clicar, levaria o dobro (~11 min 6 s), calculado a partir da taxa medida de 1,5/s.
+## Ritmo
+- Medição automática do Claude, **com a config antiga do "clicar"** (pedidos repetidos no limite), registrada antes do
+  pedido para o Théo anotar pessoalmente: 100 de Força em 32,9 s; 1.000 em 332,9 s (5 min 33 s).
+  **A medição oficial é a do Théo:** _(Théo registra aqui)_
+- Só parado: 100 em 66,7 s (1ª vitória ~85 s com 18 s de luta) e 1.000 em 11 min 6 s. **A meta só é atingida
+  segurando o botão.**
 
-`BaseStrengthPerSecond` **não foi ajustado**.
+### Decisões pendentes do Théo (não aplicadas)
+1. **Subir `BaseStrengthPerSecond` para 2,5?** Parado: 100 em 40 s e 1.000 em 6 min 40 s, sem exigir segurar. Mudar
+   invalida a medição de 1.000 atual.
+2. **Mundo 2 a 2,5× vs. curva das etapas:** o Design usa Força recomendada ×3 por etapa. Enquanto a T05 não fechar a
+   curva, o balanceamento entre mundos **não está validado**.
 
 ## Estado da tarefa
-
-**Implementada e testada no Studio: 8 testes e as duas medições de ritmo OK.** A T02 só fica 100% fechada quando a
-T01 (save) existir; antes disso, a Força zera ao sair do jogo.
+**T02: implementada e verificada, PENDENTE da T01.** Para fechar faltam: o save oficial da T01 (verificação 10), a
+medição oficial do Théo, o `GroupId` real e o teste de toque real.
