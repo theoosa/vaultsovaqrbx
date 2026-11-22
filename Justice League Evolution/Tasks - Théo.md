@@ -24,7 +24,8 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 - [ ] **T02 · Prompts para o Pedro** — P0 · ~2h · *destrava o Pedro na segunda*
   - Seguir o pipeline do vault: **spec numérica antes do modelo** (hero shot, turnaround, medidas, hex, o que brilha)
     e o Claude fazendo ~10 perguntas antes de gerar (lihfolk #06, #05).
-  - Prompts: 12 heróis (fiéis ao canon), inimigos (gangues de Gotham; LexCorp, robô e alienígena de Metrópolis),
+  - Prompts: 12 heróis (fiéis ao canon; **a lista de personagens ainda vai ser definida** e precisa sair até segunda
+    à noite), inimigos (gangues de Gotham; LexCorp, robô e alienígena de Metrópolis),
     6 chefes (Pinguim, Charada, Coringa, Lex Luthor com armadura, Metallo, Brainiac), 10 pets, conceito do lobby
     e da pista de Gotham e de Metrópolis, e 10+ thumbnails.
   - Pronto quando: os prompts estiverem em `Justice League Evolution/Prompts/` e o Pedro tiver começado.

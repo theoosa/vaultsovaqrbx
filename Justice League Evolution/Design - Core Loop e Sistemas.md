@@ -88,7 +88,7 @@ O rebirth:
 - Comprados com **Vitórias**. O jogador **joga como eles** (troca de avatar).
 - Cada um dá um **multiplicador de Força** no treino.
 - 💡 Compra **em sequência** (precisa ter o anterior), como no Avengers: deixa claro qual é o próximo objetivo.
-- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. A licença cobre os heróis; a lista final é do Théo ❓. Sugestão casada com os
+- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. ❓ **Os personagens jogáveis ainda não foram definidos pelo Théo** (os vilões já estão, na seção 0). Sugestão casada com os
   mundos: **Gotham** — Robin → Batgirl → Asa Noturna → Arqueiro Verde → Flash → **Batman**; **Metrópolis** — Ciborgue
   → Aquaman → Lanterna Verde → Mulher-Maravilha → Supergirl → **Superman**. O ícone de cada cidade fecha o mundo.
 - 💡 Habilidade própria (E/R) **não** entra na v1 (Théo escolheu só o multiplicador). Fica como update, e combina com o

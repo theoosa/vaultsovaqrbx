@@ -62,7 +62,8 @@ sistema inovador.
 
 ## ❓ Perguntas em aberto (para o Théo)
 1. **Sistema inovador:** a definir.
-2. **Lista final dos 12 heróis** (há uma sugestão casada com os mundos no Design, seção 5).
+2. **Heróis/personagens jogáveis:** ainda não definidos. A lista de **vilões** de cada mundo está fechada. Os modelos
+   dos heróis (P06) começam na terça, então a lista precisa sair até segunda à noite. Há uma sugestão no Design, seção 5.
 
 ## 🎯 Checklist do vault aplicado ao projeto
 - [ ] **Fantasia no nome e na thumbnail** (Tap #01): herói da DC + número subindo. A licença é o diferencial que nenhum

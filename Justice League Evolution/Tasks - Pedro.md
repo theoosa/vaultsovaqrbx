@@ -41,7 +41,7 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
   - Entregar a etapa 1 **primeiro** (segunda à tarde) para o Théo testar o sistema.
 
 ## Terça 24/11
-- [ ] **P06 · Modelos dos heróis** — P0 · ~6h · usa os prompts do Théo (T02)
+- [ ] **P06 · Modelos dos heróis** — P0 · ~6h · usa os prompts do Théo (T02) · ⚠️ **aguarda a lista de personagens do Théo**
   - 6 do Mundo 1 primeiro, depois 6 do Mundo 2. **Fiéis ao canon e ao guia da DC** (conferir em wiki/arte oficial).
   - Rig R15 padrão, nome igual ao do Config.
 - [ ] **P07 · Inimigos e chefes** — P0 · ~4h
