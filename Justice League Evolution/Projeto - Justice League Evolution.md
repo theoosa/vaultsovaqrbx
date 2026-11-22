@@ -27,15 +27,20 @@ os heróis da Liga da Justiça.
 | [[Contrato de Integração - Back x Front]] | Nomes de atributos, remotes, pastas do mapa e telas, para os dois trabalharem em paralelo |
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, prompts, sistema inovador |
 | [[Tasks - Pedro]] | Interface, mapa, modelos de personagem |
-| [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de corte de escopo, riscos, plano de updates |
+| [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
 | [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] | Estudo dos jogos de referência: loop, ganchos, monetização, mercado |
 
 ## ✅ Decidido (pelo Théo, 22/11)
 - Nome: **Justice League Evolution**, com licença da DC.
 - **2 mundos** no lançamento, **15 etapas** cada.
 - Treino em **mini estações** liberadas por **rebirth**. O treino dá **Força**.
-- Cada etapa começa num **muro opaco com o número e a Força recomendada**. Dentro: **4 inimigos em 2 waves**.
-  **Chefes sozinhos nas etapas 5, 10 e 15.**
+- Cada etapa começa num **muro opaco com o número e a Força recomendada**. Dentro: **2 waves de 4 inimigos (8 por
+  etapa)**. **Chefes sozinhos nas etapas 5, 10 e 15.**
+- **Etapas individuais:** os seus inimigos só aparecem para você.
+- **Morrer não tira nada e não dá nada:** volta ao lobby como estava.
+- **Modo Dungeon** cooperativo opcional, inspirado no **Abismo Espiral do Genshin Impact**.
+- **Sistema inovador:** vai ser implementado; o desenho ainda será discutido.
+- **Sem cortes de escopo:** o lançamento sai completo, mesmo com o prazo curto.
 - **Vitórias: só vale a maior etapa** (não acumulam entre as etapas).
 - **Rebirth:** zera a Força, multiplicador de treino, libera estações e o Mundo 2.
 - **Personagens da DC** comprados com vitórias, com **multiplicador de Força**. **Pets** comprados com vitórias.
@@ -47,15 +52,14 @@ balanceamento, a compra de heróis em sequência, os ganchos de retenção, os p
 sistema inovador.
 
 ## ❓ Perguntas em aberto (para o Théo)
-1. **4 inimigos no total (2 + 2) ou 4 por wave?**
-2. **Morrer numa etapa** perde a recompensa da corrida ou entrega a última etapa limpa?
-3. **Etapas por jogador ou compartilhadas** com o servidor todo?
-4. **Quais heróis, vilões e pets o contrato libera**, e a DC precisa aprovar os assets, a thumbnail e a página antes
-   de publicar? Há limite para gacha ou venda por Robux?
-5. **Temas dos mundos** (ex.: Metrópolis e Gotham)?
-6. **Qual é o sistema inovador?** (prazo: segunda 23/11)
-7. **Nome no Roblox:** "+1 Justice League Evolution" para entrar na busca do gênero, ou só "Justice League Evolution"?
-8. **Faixa etária** (o gênero é 9+; a DC pode exigir outra).
+1. **O que o contrato com a DC diz?** Na prática: quais heróis e vilões podem entrar no jogo; se a DC precisa ver e
+   aprovar os modelos, a thumbnail e a página **antes** de publicar (isso mexe no prazo de quinta); e se ela proíbe
+   algo, como vender heróis por Robux ou ovos pagos.
+2. **Temas dos mundos** (ex.: Metrópolis e Gotham)?
+3. **A Dungeon entra no lançamento (26/11) ou no Update 1?** E usa os mesmos inimigos das etapas ou vilões próprios?
+4. **Sistema inovador:** a discutir.
+5. **Nome no Roblox:** "+1 Justice League Evolution" para entrar na busca do gênero, ou só "Justice League Evolution"?
+6. **Faixa etária** (o gênero é 9+; a DC pode exigir outra).
 
 ## 🎯 Checklist do vault aplicado ao projeto
 - [ ] **Fantasia no nome e na thumbnail** (Tap #01): herói da DC + número subindo. A licença é o diferencial que nenhum

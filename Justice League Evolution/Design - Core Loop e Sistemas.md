@@ -35,8 +35,10 @@ ficam para updates.
 
 ## 2. Etapas ✅
 - **Cada etapa começa num muro opaco** que mostra **o número da etapa e a Força recomendada**.
-- Dentro da etapa nascem **4 inimigos em 2 waves**, cada um com uma vida definida.
-  ❓ São 4 no total (2 + 2) ou 4 em cada wave?
+- Dentro da etapa nascem **2 waves de 4 inimigos = 8 inimigos por etapa**, cada um com uma vida definida (✅ 22/11).
+- **Etapas individuais** ✅: cada jogador tem a própria corrida, e **os seus inimigos só aparecem para você**. Outros
+  jogadores podem estar na mesma pista, mas não veem nem acertam os seus inimigos. O multiplayer fica no
+  [[#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado|modo Dungeon]].
 - **Chefes nas etapas 5, 10 e 15:** sem waves e sem capangas, **só o chefe**.
 - A Força recomendada **não bloqueia** a entrada: o jogador pode arriscar (é assim nos jogos de referência e gera os
   momentos de "quase").
@@ -55,7 +57,8 @@ ficam para updates.
 - 💡 Como funciona na prática (igual aos jogos de referência): ao limpar uma etapa, aparece um **pad "Pegar X
   vitórias"**. Pisar nele **entrega as vitórias daquela etapa e leva de volta ao lobby**. Se o jogador seguir para o
   próximo muro, arrisca por uma recompensa maior. Se morrer, volta ao lobby **sem nada daquela corrida**.
-  - ❓ Morrer perde tudo da corrida, ou entrega a última etapa limpa? (A referência perde; é o que dá tensão.)
+  - ✅ **Morrer não tira nada e não dá nada:** o jogador volta ao lobby com a Força e as Vitórias que já tinha, e
+    a corrida em que morreu não paga (22/11).
   - 💡 Revive grátis vem das recompensas por tempo de jogo; revive pago é um produto barato.
 
 ## 4. Rebirth ✅
@@ -84,8 +87,8 @@ O rebirth:
 - 💡 Pets com tema DC (Krypto, Ace, Streaky...) se o contrato permitir ❓.
 
 ## 7. Sistema inovador ❓ (do Théo)
-O gênero está saturado (#11), e a licença da DC é o diferencial na thumbnail. Falta um diferencial **no gameplay**. É a
-parte criativa do Théo. Três ideias para ele escolher, combinar ou descartar 💡:
+✅ **Vai ser implementado; o desenho ainda será discutido** (22/11). O gênero está saturado (#11), e a licença da DC é o
+diferencial na thumbnail. Falta um diferencial **no gameplay**. É a parte criativa do Théo. Ideias para a discussão 💡:
 1. **Chamado da Liga:** a cada 10 min, um vilão gigante invade o lobby (Darkseid, Apocalypse...). Todos os jogadores
    lutam juntos e cada um ganha vitórias pelo dano que causou. Junta o FOMO do Akaza do Slayer com cooperação, e é ótimo
    para clipes.
@@ -109,6 +112,25 @@ Em ordem de prioridade (#11, Jay #07, Jaymeal #09):
   de treino pulado) · ovo premium.
 - **Starter pack de 72 h**, com preço casado com os pacotes de Robux (Tap #02).
 - ❓ O contrato com a DC limita gacha/ovos pagos ou a venda de heróis por Robux?
+
+## 10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado
+✅ (22/11) Um **modo Dungeon** separado das etapas, que **dá para jogar em grupo, mas não é obrigatório** (dá para ir
+sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ❓ Entra no lançamento (26/11) ou no Update 1?
+
+💡 Como o Abismo funciona e como adaptar:
+| Abismo (Genshin) | Dungeon da Liga 💡 |
+|---|---|
+| Andares com várias câmaras, cada uma com ondas de inimigos | **Andares** (ex.: 12), cada um com 3 câmaras de ondas e um chefe no último andar de cada bloco |
+| **Cronômetro** por câmara; as estrelas (1–3) dependem do tempo que sobra | Cronômetro por câmara; **1–3 estrelas** pelo tempo. As estrelas dão a recompensa |
+| Reseta a cada ciclo (≈ 2 semanas a 1 mês), com **bênção/modificador** diferente | **Ciclo semanal** com um **modificador** que muda (ex.: "Kryptonita: −50% de vida", "Speed Force: +30% de velocidade de ataque") |
+| Recompensa só na primeira vez de cada estrela no ciclo | Estrelas dão **Vitórias + moeda exclusiva da Dungeon** (gasta em cosméticos, auras ou um herói exclusivo) |
+| Solo | **1 a 4 jogadores** (party ou fila); a vida dos inimigos escala com o tamanho do grupo |
+| — | **Ranking semanal** do andar mais alto com o menor tempo (competição visível, Jaymeal #09) |
+
+- Acesso por um **portal no lobby** com requisito mínimo (ex.: ter vencido a etapa 10 ou 1 rebirth).
+- É o principal **motivo para voltar toda semana** (reset + modificador novo) e para **jogar com amigos** (convites
+  trazem jogadores, #11).
+- ❓ Os andares usam os mesmos inimigos/chefes das etapas ou vilões próprios (ex.: Legião do Mal)?
 
 ## Balanceamento 💡 (v0, para ajustar no playtest de quarta)
 Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomendada `R(n) = 100 × 3^(n−1)`, Vitórias

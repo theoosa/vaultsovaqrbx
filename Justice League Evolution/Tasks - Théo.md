@@ -46,10 +46,14 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 
 ## Terça 24/11
 - [ ] **T07 · Etapas** — P0 · ~6h · depende de T06 e do mapa do Pedro (P03)
-  - Toque na `Entrada` → fecha o muro → 2 waves (Spawns S1–S4) → chefe sozinho nas etapas 5/10/15 → `PadVitorias`.
+  - Toque na `Entrada` → fecha o muro → **2 waves de 4 inimigos** (Spawns S1–S4) → chefe sozinho nas etapas 5/10/15 →
+    `PadVitorias`.
   - Regra ✅ **só vale a maior**: o pad entrega as vitórias **daquela** etapa e leva ao lobby. Seguir em frente arrisca.
-    Morrer → lobby sem a recompensa (❓ confirmar).
-  - Instâncias por jogador ou por grupo (❓ decidir: a referência coloca todo mundo na mesma pista).
+    ✅ Morrer → volta ao lobby **sem perder e sem ganhar nada** daquela corrida.
+  - ✅ **Etapas individuais:** os inimigos de cada jogador **só existem para ele**. Sugestão técnica 💡: o servidor
+    guarda o estado (vida, wave, etapa) por jogador e valida cada golpe; o cliente desenha os inimigos só para o
+    próprio jogador (ou o servidor os cria numa pasta por jogador e esconde dos outros). Ninguém vê, acerta ou rouba o
+    inimigo do outro.
   - Pronto quando: as etapas 1–15 do Mundo 1 forem jogáveis de ponta a ponta.
 - [ ] **T08 · Animações** — P0/P1 · ~5h
   - Combo de ataque genérico para todos os heróis (3 golpes), loop de treino por tipo de estação, reação a golpe e
@@ -84,8 +88,16 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
     duas cenas ou o número evoluindo (lihfolk #06). Entregar ao Pedro (P13), que escolhe e ajusta.
 
 ## Sistema inovador (o diferencial)
-- [ ] **T17 · Escolher o sistema inovador** — P0 · decidir até **segunda 23/11**
-  - Opções em [[Design - Core Loop e Sistemas#7. Sistema inovador ❓ (do Théo)]] (Chamado da Liga, Fusão de heróis,
-    Evolução do traje) ou outra ideia sua.
-- [ ] **T18 · Implementar o sistema inovador** — P2 · se não couber até terça à noite, vira o **Update 1** (anunciado
-  no dia do lançamento).
+- [ ] **T17 · Discutir e fechar o sistema inovador** — P0 · com o Pedro, o quanto antes (ele precisa saber o que
+  desenhar)
+  - Ideias para a discussão em [[Design - Core Loop e Sistemas#7. Sistema inovador ❓ (do Théo)]].
+- [ ] **T18 · Implementar o sistema inovador** — P0 · entra no lançamento. As horas saem depois que o desenho fechar
+  (anotar aqui e no [[Cronograma - Testers 25-11 e Lançamento 26-11]]).
+
+## Dungeon (estilo Abismo) — ❓ lançamento ou Update 1
+Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado]].
+- [ ] **T20 · Sistema da Dungeon** — P0 · ~7h
+  - Portal com requisito, party de 1–4 (amigos ou fila), servidor/instância por grupo, andares → câmaras → ondas,
+    cronômetro, 1–3 estrelas, vida escalando com o grupo, modificador semanal, recompensas (Vitórias + moeda da
+    Dungeon, só na primeira vez de cada estrela no ciclo), ranking semanal e reset.
+  - Pronto quando: 2 jogadores entrarem juntos, limparem um andar, ganharem as estrelas e o reset semanal limpar tudo.

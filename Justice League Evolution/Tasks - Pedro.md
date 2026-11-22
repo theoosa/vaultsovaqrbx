@@ -60,6 +60,13 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
     jogador (#11).
 - [ ] **P12 · Playtest geral com o Théo** — P0 · ~3h · celular + PC.
 
+## Dungeon (estilo Abismo) — ❓ lançamento ou Update 1
+Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado]].
+- [ ] **P15 · Mapa e UI da Dungeon** — P0 · ~7h
+  - Portal no lobby (com cara de "lugar perigoso"), andares e câmaras com tema próprio, arena de chefe.
+  - UI: criar/entrar em party, fila, cronômetro grande, estrelas ao fim da câmara, modificador da semana, ranking
+    semanal e loja da moeda da Dungeon.
+
 ## Quinta 26/11 — lançamento
 - [ ] **P13 · Página do jogo** — P0 · ~3h
   - O Théo gera as **10+ thumbnails** com IA (T19). O Pedro escolhe as melhores, ajusta para o estilo do jogo, faz o
