@@ -154,11 +154,12 @@ no Config e testar com uma conta do grupo.
 **Ritmo (clicando no limite, estação 1×, sem bônus):**
 - 100 de Força em **32,9 s** (previsto 33,3 s). Somado a um clear de ~18 s, a 1ª vitória fica em ~51 s: **dentro
   da meta de < 60 s**.
-- 1.000 de Força: _medindo_.
+- 1.000 de Força em **332,9 s (5 min 33 s)** (previsto 5 min 33 s): **dentro da janela de 5–8 min** para o
+  1º rebirth. Só parado, sem clicar, levaria o dobro (~11 min 6 s), calculado a partir da taxa medida de 1,5/s.
 
 `BaseStrengthPerSecond` **não foi ajustado**.
 
 ## Estado da tarefa
 
-**Implementada e testada no Studio.** Falta só fechar a medição até 1.000 de Força. A T02 só fica 100% fechada
-quando a T01 (save) existir; antes disso, a Força zera ao sair do jogo.
+**Implementada e testada no Studio: 8 testes e as duas medições de ritmo OK.** A T02 só fica 100% fechada quando a
+T01 (save) existir; antes disso, a Força zera ao sair do jogo.
