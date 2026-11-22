@@ -185,6 +185,8 @@ sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ✅ **Entra 
   mais vida, combinações novas e o modificador da semana. Não precisa de modelo novo.
 
 ## Balanceamento 💡 (v0, para ajustar no playtest de quarta)
+
+> Desenvolvimento da fórmula e diagnóstico de curva: [[Economia e Fórmulas - Config v0]]. Esta tabela é hipótese inicial, não balanceamento fechado.
 Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomendada `R(n) = 100 × 3^(n−1)`, Vitórias
 `V(n) = 2,2^(n−1)` arredondado. Todo número fica no módulo de Config, nunca espalhado no código.
 
@@ -209,3 +211,5 @@ Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomenda
 Metas de tempo (Jay #07): **1ª vitória em < 60 s**, 1º herói em ~3 min, 1º rebirth em ~5–8 min, fim do Mundo 1 em
 ~45–60 min de sessão, e o Mundo 2 como "motivo para voltar amanhã". Os preços dos heróis e dos ovos saem dessa curva
 depois do playtest.
+
+
