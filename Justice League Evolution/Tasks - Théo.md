@@ -24,8 +24,9 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 - [ ] **T02 · Prompts para o Pedro** — P0 · ~2h · *destrava o Pedro na segunda*
   - Seguir o pipeline do vault: **spec numérica antes do modelo** (hero shot, turnaround, medidas, hex, o que brilha)
     e o Claude fazendo ~10 perguntas antes de gerar (lihfolk #06, #05).
-  - Prompts: 12 heróis (fiéis ao canon e ao guia da DC), 2 capangas por mundo, 6 chefes, 10 pets, conceito do lobby
-    e da pista de cada mundo, e 10+ thumbnails.
+  - Prompts: 12 heróis (fiéis ao canon), inimigos (gangues de Gotham; LexCorp, robô e alienígena de Metrópolis),
+    6 chefes (Pinguim, Charada, Coringa, Lex Luthor com armadura, Metallo, Brainiac), 10 pets, conceito do lobby
+    e da pista de Gotham e de Metrópolis, e 10+ thumbnails.
   - Pronto quando: os prompts estiverem em `Justice League Evolution/Prompts/` e o Pedro tiver começado.
 - [ ] **T03 · Projeto base + Config + Save** — P0 · ~3h
   - Place novo, estrutura do contrato, `Shared.Config` com a tabela de balanceamento v0, save de dados (Força,
@@ -93,10 +94,10 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Ped
 - [ ] **T18 · Implementar o sistema inovador** — P0 · entra no lançamento. As horas saem depois que o desenho fechar
   (anotar aqui e no [[Cronograma - Testers 25-11 e Lançamento 26-11]]).
 
-## Dungeon (estilo Abismo) — ✅ no lançamento · terça à noite + quarta de manhã
-Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado]].
-- [ ] **T20 · Sistema da Dungeon** — P0 · ~7h
+## Abismo (modo cooperativo, estilo Genshin) — ✅ no lançamento · terça à noite + quarta de manhã
+Spec: [[Design - Core Loop e Sistemas#10. Abismo — modo cooperativo (estilo Genshin) ✅ lançamento]].
+- [ ] **T20 · Sistema do Abismo** — P0 · ~7h
   - Portal com requisito, party de 1–4 (amigos ou fila), servidor/instância por grupo, andares → câmaras → ondas,
-    cronômetro, 1–3 estrelas, vida escalando com o grupo, modificador semanal, recompensas (Vitórias + moeda da
-    Dungeon, só na primeira vez de cada estrela no ciclo), ranking semanal e reset.
+    cronômetro, 1–3 estrelas, vida escalando com o grupo, modificador semanal, recompensas (Vitórias + moeda do
+    Abismo, só na primeira vez de cada estrela no ciclo), ranking semanal e reset.
   - Pronto quando: 2 jogadores entrarem juntos, limparem um andar, ganharem as estrelas e o reset semanal limpar tudo.

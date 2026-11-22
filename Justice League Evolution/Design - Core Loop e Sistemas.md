@@ -25,6 +25,20 @@ Hub: [[Projeto - Justice League Evolution]] · Referência de gênero: [[11 - Yo
 Lançamento com **2 mundos de 15 etapas cada**. Na v1, as Vitórias compram só **personagens e pets**. Outras mecânicas
 ficam para updates.
 
+## 0. Mundos ✅ (22/11)
+| | **Mundo 1 — Gotham City** (Batman) | **Mundo 2 — Metrópolis** (Superman) |
+|---|---|---|
+| Clima | Cidade **noturna**: becos, telhados, docas e o **Asilo Arkham** ao fundo | Cidade **clara e moderna**: arranha-céus, avenidas, o prédio da **LexCorp** e tecnologia alienígena |
+| Inimigos comuns | **Capangas e gangues** (ameaças "pé no chão") | Evoluem de **capangas da LexCorp** para **robôs** e **ameaças alienígenas** |
+| Chefe etapa 5 / 20 | **Pinguim** | **Lex Luthor** com armadura |
+| Chefe etapa 10 / 25 | **Charada** | **Metallo** |
+| Chefe etapa 15 / 30 | **Coringa** | **Brainiac** |
+| Por que nessa ordem | Gotham é crime urbano: um primeiro desafio mais humano | Metrópolis atrai supervilões poderosos: combina com a subida de poder depois de Gotham |
+
+Fontes: [DC — Batman](https://www.dc.com/characters/batman) · [DC — as cidades do universo DC](https://www.dc.com/blog/2023/01/30/a-super-place-to-live-rating-the-cities-of-the-dc-universe) ·
+[DC — Lex Luthor](https://www.dc.com/characters/lex-luthor) · [DC — Brainiac](https://www.dc.com/characters/brainiac).
+O Abismo recicla os inimigos e chefes dos dois mundos.
+
 ## 1. Treino e Força ✅
 - O jogador treina em **mini estações**. As estações melhores são liberadas pelo **número de rebirths**.
 - Treinar dá **Força** (o nome pode mudar, mas o conceito inicial é Força).
@@ -38,7 +52,7 @@ ficam para updates.
 - Dentro da etapa nascem **2 waves de 4 inimigos = 8 inimigos por etapa**, cada um com uma vida definida (✅ 22/11).
 - **Etapas individuais** ✅: cada jogador tem a própria corrida, e **os seus inimigos só aparecem para você**. Outros
   jogadores podem estar na mesma pista, mas não veem nem acertam os seus inimigos. O multiplayer fica no
-  [[#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado|modo Dungeon]].
+  [[#10. Abismo — modo cooperativo (estilo Genshin) ✅ lançamento|Abismo]].
 - **Chefes nas etapas 5, 10 e 15:** sem waves e sem capangas, **só o chefe**.
 - A Força recomendada **não bloqueia** a entrada: o jogador pode arriscar (é assim nos jogos de referência e gera os
   momentos de "quase").
@@ -74,9 +88,9 @@ O rebirth:
 - Comprados com **Vitórias**. O jogador **joga como eles** (troca de avatar).
 - Cada um dá um **multiplicador de Força** no treino.
 - 💡 Compra **em sequência** (precisa ter o anterior), como no Avengers: deixa claro qual é o próximo objetivo.
-- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. A licença cobre os heróis; a lista final é do Théo ❓. Exemplo de
-  ordem por fantasia de poder: Mundo 1 — Aqualad/Kid Flash → Arqueiro Verde → Aquaman → Flash → Mulher-Maravilha →
-  Batman; Mundo 2 — Ciborgue → Lanterna Verde → Caçador de Marte → Shazam → Supergirl → **Superman**.
+- 💡 6 heróis por mundo (12 no lançamento), do mais fraco ao ícone. A licença cobre os heróis; a lista final é do Théo ❓. Sugestão casada com os
+  mundos: **Gotham** — Robin → Batgirl → Asa Noturna → Arqueiro Verde → Flash → **Batman**; **Metrópolis** — Ciborgue
+  → Aquaman → Lanterna Verde → Mulher-Maravilha → Supergirl → **Superman**. O ícone de cada cidade fecha o mundo.
 - 💡 Habilidade própria (E/R) **não** entra na v1 (Théo escolheu só o multiplicador). Fica como update, e combina com o
   sistema inovador.
 
@@ -113,24 +127,25 @@ Em ordem de prioridade (#11, Jay #07, Jaymeal #09):
 - **Starter pack de 72 h**, com preço casado com os pacotes de Robux (Tap #02).
 - ✅ A licença não limita a monetização (22/11).
 
-## 10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado
-✅ (22/11) Um **modo Dungeon** separado das etapas, que **dá para jogar em grupo, mas não é obrigatório** (dá para ir
+## 10. Abismo — modo cooperativo (estilo Genshin) ✅ lançamento
+✅ (22/11) Um modo chamado **Abismo**, separado das etapas, que **dá para jogar em grupo, mas não é obrigatório** (dá para ir
 sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ✅ **Entra no lançamento (26/11).**
 
 💡 Como o Abismo funciona e como adaptar:
-| Abismo (Genshin) | Dungeon da Liga 💡 |
+| Abismo (Genshin) | Abismo da Liga 💡 |
 |---|---|
-| Andares com várias câmaras, cada uma com ondas de inimigos | **Andares** (ex.: 12), cada um com 3 câmaras de ondas e um chefe no último andar de cada bloco |
+| Andares com várias câmaras, cada uma com ondas de inimigos **já vistos no mundo aberto** | **Andares** (ex.: 12), cada um com 3 câmaras de ondas de **inimigos reciclados das etapas** e um chefe das etapas no último andar de cada bloco |
 | **Cronômetro** por câmara; as estrelas (1–3) dependem do tempo que sobra | Cronômetro por câmara; **1–3 estrelas** pelo tempo. As estrelas dão a recompensa |
 | Reseta a cada ciclo (≈ 2 semanas a 1 mês), com **bênção/modificador** diferente | **Ciclo semanal** com um **modificador** que muda (ex.: "Kryptonita: −50% de vida", "Speed Force: +30% de velocidade de ataque") |
-| Recompensa só na primeira vez de cada estrela no ciclo | Estrelas dão **Vitórias + moeda exclusiva da Dungeon** (gasta em cosméticos, auras ou um herói exclusivo) |
+| Recompensa só na primeira vez de cada estrela no ciclo | Estrelas dão **Vitórias + moeda exclusiva do Abismo** (gasta em cosméticos, auras ou um herói exclusivo) |
 | Solo | **1 a 4 jogadores** (party ou fila); a vida dos inimigos escala com o tamanho do grupo |
 | — | **Ranking semanal** do andar mais alto com o menor tempo (competição visível, Jaymeal #09) |
 
 - Acesso por um **portal no lobby** com requisito mínimo (ex.: ter vencido a etapa 10 ou 1 rebirth).
 - É o principal **motivo para voltar toda semana** (reset + modificador novo) e para **jogar com amigos** (convites
   trazem jogadores, #11).
-- ❓ Os andares usam os mesmos inimigos/chefes das etapas ou vilões próprios (ex.: Legião do Mal)?
+- ✅ **Recicla os inimigos e os chefes das etapas**, como o Abismo do Genshin faz: os mesmos modelos e animações, com
+  mais vida, combinações novas e o modificador da semana. Não precisa de modelo novo.
 
 ## Balanceamento 💡 (v0, para ajustar no playtest de quarta)
 Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomendada `R(n) = 100 × 3^(n−1)`, Vitórias

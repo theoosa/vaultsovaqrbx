@@ -39,10 +39,13 @@ os heróis da Liga da Justiça.
   etapa)**. **Chefes sozinhos nas etapas 5, 10 e 15.**
 - **Etapas individuais:** os seus inimigos só aparecem para você.
 - **Morrer não tira nada e não dá nada:** volta ao lobby como estava.
-- **Modo Dungeon** cooperativo opcional, inspirado no **Abismo Espiral do Genshin Impact**.
+- **Abismo:** modo cooperativo opcional, inspirado no **Abismo Espiral do Genshin Impact**. **Recicla os inimigos e
+  chefes das etapas.**
 - **Sistema inovador:** vai ser implementado; o desenho ainda será discutido.
 - **Sem cortes de escopo:** o lançamento sai completo, mesmo com o prazo curto.
-- **A Dungeon entra no lançamento** (26/11).
+- **O Abismo entra no lançamento** (26/11).
+- **Mundos:** 1 = **Gotham City** (capangas e gangues; chefes Pinguim, Charada e Coringa). 2 = **Metrópolis** (LexCorp,
+  robôs e alienígenas; chefes Lex Luthor com armadura, Metallo e Brainiac). Detalhes no Design, seção 0.
 - **Nome no Roblox: "+1 Justice League Evolution"** (entra na busca do gênero). A tag de update vai na frente, ex.:
   "[UPD🦇] +1 Justice League Evolution".
 - **Faixa etária: todas as idades.** Combate cartunesco: sem sangue, e o inimigo some com efeito ao morrer. O rótulo
@@ -58,9 +61,8 @@ balanceamento, a compra de heróis em sequência, os ganchos de retenção, os p
 sistema inovador.
 
 ## ❓ Perguntas em aberto (para o Théo)
-1. **Temas dos mundos:** a definir (ex.: Metrópolis e Gotham).
-2. **Dungeon:** usa os mesmos inimigos das etapas ou vilões próprios?
-3. **Sistema inovador:** a definir.
+1. **Sistema inovador:** a definir.
+2. **Lista final dos 12 heróis** (há uma sugestão casada com os mundos no Design, seção 5).
 
 ## 🎯 Checklist do vault aplicado ao projeto
 - [ ] **Fantasia no nome e na thumbnail** (Tap #01): herói da DC + número subindo. A licença é o diferencial que nenhum

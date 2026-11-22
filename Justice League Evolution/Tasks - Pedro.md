@@ -30,7 +30,8 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
 - [ ] **P03 · Lobby do Mundo 1** — P0 · ~5h
   - Spawn, **7 estações de treino com visual por tier** (a estação melhor tem que *parecer* melhor), loja de heróis,
     loja de pets, ranking, portal do Mundo 2 (fechado), placas de "Grupo 2x" e "VIP".
-  - Tema ❓ (ex.: Metrópolis no Mundo 1, Gotham no Mundo 2).
+  - ✅ **Gotham City:** noturna, becos, telhados, docas, **Asilo Arkham ao fundo**. Estações de treino com cara de
+    Gotham (ex.: ringue no beco, telhado com o Bat-sinal nos tiers altos).
 - [ ] **P04 · HUD + notificações + barra de chefe** — P0 · ~3h
   - Força, Vitórias, Rebirth e Mult sempre visíveis; toast grande em vitória, etapa limpa e herói novo; **botões com
     hover, clique e partículas** (@phoxik #10). **Pensar no celular primeiro.**
@@ -44,7 +45,9 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
   - 6 do Mundo 1 primeiro, depois 6 do Mundo 2. **Fiéis ao canon e ao guia da DC** (conferir em wiki/arte oficial).
   - Rig R15 padrão, nome igual ao do Config.
 - [ ] **P07 · Inimigos e chefes** — P0 · ~4h
-  - 2 capangas por mundo + 3 chefes por mundo (etapas 5/10/15). Rig R15 com Humanoid para as animações do Théo.
+  - **Gotham:** capangas e gangues (2 tipos) + **Pinguim, Charada e Coringa** (etapas 5/10/15).
+  - **Metrópolis:** capanga da LexCorp, robô e alienígena + **Lex Luthor com armadura, Metallo e Brainiac** (etapas 20/25/30).
+  - Rig R15 com Humanoid para as animações do Théo. Os mesmos modelos voltam no Abismo.
 - [ ] **P08 · Lojas + Rebirth + abertura de ovo** — P0 · ~5h
   - Loja de heróis em sequência (o próximo herói em destaque, os bloqueados com cadeado e o preço); loja de pets;
     **abertura de ovo com suspense** (tremer → rachar → revelar, efeito especial nos raros, Tap #02); tela de rebirth
@@ -53,19 +56,21 @@ Contrato: [[Contrato de Integração - Back x Front]] · Parceiro: [[Tasks - Th�
 
 ## Quarta 25/11 (manhã → testers à tarde)
 - [ ] **P09 · Mundo 2 (lobby + 15 etapas)** — P0 · ~5h
-  - Reaproveitar o layout do Mundo 1 com outro tema e estações mais fortes.
+  - ✅ **Metrópolis:** clara e moderna, arranha-céus, avenidas, **prédio da LexCorp** e tecnologia alienígena.
+    Reaproveitar o layout de Gotham com o tema novo e estações mais fortes.
 - ~~P10 · Pets~~ → passou para o Théo (T10), para equilibrar as horas. Os modelos saem por IA a partir dos prompts dele.
 - [ ] **P11 · Telas de presentes, códigos, diária e loja de Robux** — P1 · ~3h
   - O presente por tempo **mostra o contador** do próximo ("Próximo presente em 2:14"): é o gancho que segura o
     jogador (#11).
 - [ ] **P12 · Playtest geral com o Théo** — P0 · ~3h · celular + PC.
 
-## Dungeon (estilo Abismo) — ✅ no lançamento · terça à noite + quarta de manhã
-Spec: [[Design - Core Loop e Sistemas#10. Dungeon — modo cooperativo (estilo Abismo) ✅ planejado]].
-- [ ] **P15 · Mapa e UI da Dungeon** — P0 · ~7h
+## Abismo (modo cooperativo, estilo Genshin) — ✅ no lançamento · terça à noite + quarta de manhã
+Spec: [[Design - Core Loop e Sistemas#10. Abismo — modo cooperativo (estilo Genshin) ✅ lançamento]].
+- [ ] **P15 · Mapa e UI do Abismo** — P0 · ~7h
   - Portal no lobby (com cara de "lugar perigoso"), andares e câmaras com tema próprio, arena de chefe.
+  - **Sem modelos novos:** os inimigos e chefes são os mesmos das etapas (P07).
   - UI: criar/entrar em party, fila, cronômetro grande, estrelas ao fim da câmara, modificador da semana, ranking
-    semanal e loja da moeda da Dungeon.
+    semanal e loja da moeda do Abismo.
 
 ## Quinta 26/11 — lançamento
 - [ ] **P13 · Página do jogo** — P0 · ~3h
