@@ -41,12 +41,13 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 ## Segunda 23/11 — progressão e combate
 
 ### T02 · Treino e Força
-- [ ] T02.1 Configurar estações com multiplicador e requisito mínimo de rebirth.
+- [ ] T02.1 Configurar estações com multiplicador e requisito mínimo de rebirth (valores/teste: [[T02 - Fórmula de Treino e Handoff para Claude]]).
 - [ ] T02.2 Implementar treino por clique validado e limitado pelo servidor.
 - [ ] T02.3 Implementar ganho contínuo/parado previsto no Design, validado no servidor.
 - [ ] T02.4 Calcular ganho com base, rebirth, herói, pets e boosts definidos no Config.
 - [ ] T02.5 Atualizar atributo `Forca` e informar a UI quando o valor mudar.
-**Pronto quando:** clicar/treinar na estação concede o valor configurado sem permitir ganho remoto arbitrário.
+- [ ] T02.6 Testar taxa passiva, clique, limites, rebirth/estação e tempo até marcos no Studio; registrar resultados na nota T02.
+**Pronto quando:** oito verificações do [[T02 - Fórmula de Treino e Handoff para Claude]] passam no Studio, sem ganho forjado ou fora da estação, e os tempos de progressão ficam dentro das metas ou têm ajuste justificado.
 
 ### T03 · Rebirth
 - [ ] T03.1 Validar requisito e pedido no servidor.
@@ -169,3 +170,5 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T16.3 Implementar módulo e integração de servidor.
 - [ ] T16.4 Integrar a representação visual do Pedro e validar o ciclo completo.
 **Pronto quando:** proposta aprovada pelo Théo está jogável, integrada e coberta por critérios de aceitação antes do lançamento.
+
+

@@ -27,6 +27,7 @@ os heróis da Liga da Justiça.
 | [[Economia e Fórmulas - Config v0]] | Pesquisa dos concorrentes, diagnóstico das curvas e proposta de fórmulas para Config |
 | [[Contrato de Integração - Back x Front]] | Nomes de atributos, remotes, pastas do mapa e telas, para os dois trabalharem em paralelo |
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
+| [[T02 - Fórmula de Treino e Handoff para Claude]] | Fórmula e handoff testável para a task T02 — Treino |
 | [[Tasks - Pedro]] | Interface, mapa, modelos de personagem |
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
 | [[Descrição da Página do Jogo]] | Texto da página Roblox em inglês e português, com versão curta e referências |
@@ -84,6 +85,7 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 - [ ] **Vídeo de gameplay na página + 10 thumbs testadas com ads**, objetivo "Plays" (Tap #01, skum #08).
 - [ ] **Funil no AnalyticsService** (Jaymeal #09).
 - [ ] **Plano de updates semanal + admin abuse** (#11). Natal chegando: um update com tema de fim de ano (Tap #04).
+
 
 
 
