@@ -205,6 +205,20 @@ Histórico (config antiga, 1,5/s): medição automática do Claude, pedidos no l
 > **1 rebirth na estação 4× = 30/s** e **Mundo 2 = 75/s**. O 1º rebirth agora exige 110 de Força (**44 s** parado).
 > A medição do Théo "até 1.000" perdeu o sentido como marco do 1º rebirth; vale medir o tempo até o 1º rebirth (110).
 
+## Como testar o treino no Studio (HUD provisório, 23/11)
+Enquanto o HUD do Pedro (P04) e a animação de treino (T06) não existem, há um **HUD de teste que só aparece no Studio**
+(`StarterPlayerScripts.DevHUD_Provisorio`). Ele **não aparece no jogo publicado**.
+1. Aperte **Play**. Na frente do spawn há uma fileira de **caixas azuis** com placas ("M1 · Estação 1 · 1× · livre"…).
+2. Entre na **Estação 1** (livre) ou na **Estação 2** (grupo). As outras pedem rebirth, que ainda não existe (T03).
+3. Fique parado, ou **segure o clique** no mundo para treinar mais rápido.
+4. Painel no topo: **Força**, ganho por segundo, estação, Vitórias e Rebirths. Sobre a cabeça sobe **"+X"** com o ganho, e o
+   personagem dá um **soco no ar** a cada clique (alternando os braços).
+Para conferir os valores crus: Explorer → Players → seu nome → Properties → Attributes (`Forca`, `ForcaPorSegundo`,
+`EstacaoAtual`).
+
+> Nota técnica para a T06: nesse avatar as juntas são `AnimationConstraint` (as juntas novas do Roblox), não
+> `Motor6D`. O `C0` não pode ser alterado; o soco provisório usa `Transform` a cada frame (`RunService.Stepped`).
+
 ## Estado da tarefa
 **T02: implementada e verificada.** A integração com o save oficial da T01 foi feita em 23/11: a Força do treino é a
 mesma do perfil (7,18 = 7,18) e vai para o save; sair e voltar mantém a Força (testado com DataStore simulado; ver
