@@ -48,12 +48,14 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 ## Segunda 23/11 — progressão e combate
 
 ### T02 · Treino e Força
-- [ ] T02.1 Configurar estações com multiplicador e requisito mínimo de rebirth (valores/teste: [[T02 - Fórmula de Treino e Handoff para Claude]]).
-- [ ] T02.2 Implementar treino por clique validado e limitado pelo servidor.
-- [ ] T02.3 Implementar ganho contínuo/parado previsto no Design, validado no servidor.
-- [ ] T02.4 Calcular ganho com base, rebirth, herói, pets e boosts definidos no Config.
-- [ ] T02.5 Atualizar atributo `Forca` e informar a UI quando o valor mudar.
-- [ ] T02.6 Testar taxa passiva, clique, limites, rebirth/estação e tempo até marcos no Studio; registrar resultados na nota T02.
+- [x] T02.1 Configurar estações com multiplicador e requisito mínimo de rebirth (valores/teste: [[T02 - Fórmula de Treino e Handoff para Claude]]).
+- [x] T02.2 Implementar treino por clique validado e limitado pelo servidor.
+- [x] T02.3 Implementar ganho contínuo/parado previsto no Design, validado no servidor.
+- [x] T02.4 Calcular ganho com base, rebirth, herói, pets e boosts definidos no Config.
+- [x] T02.5 Atualizar atributo `Forca` e informar a UI quando o valor mudar.
+- [x] T02.6 Testar taxa passiva, clique, limites, rebirth/estação e tempo até marcos no Studio; registrar resultados na nota T02.
+✅ 22/11 (Claude): implementado e verificado no Studio, place salvo (versão 8). Base 2,5/s; 100 de Força parado em 40,0 s; grupo verificado com conta real; botão de celular testado no emulador. Detalhes na nota T02.
+⏳ Fechamento final da T02 aguarda **T01.3–T01.6 (save)** e a **medição manual do Théo até 1.000**.
 **Pronto quando:** oito verificações do [[T02 - Fórmula de Treino e Handoff para Claude]] passam no Studio, sem ganho forjado ou fora da estação, e os tempos de progressão ficam dentro das metas ou têm ajuste justificado.
 
 ### T03 · Rebirth
