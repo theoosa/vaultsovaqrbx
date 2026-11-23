@@ -26,7 +26,6 @@ os heróis da Liga da Justiça.
 | [[Design - Core Loop e Sistemas]] | Core loop, treino, etapas, vitórias, rebirth, heróis, pets, ganchos, monetização, balanceamento v0 |
 | [[Economia e Fórmulas - Config v0]] | Pesquisa dos concorrentes, diagnóstico das curvas e proposta de fórmulas para Config |
 | [[T01.2 - Config v0 e Handoff para Claude]] | Config implementado no Studio, valores v0, tabelas e instruções de verificação |
-| [[T01.3-6 - DataService, Esquema e Save - Handoff Claude]] | Prompt de implementação para módulos, schema versionado, sessão exclusiva e inicialização do jogador |
 | [[Contrato de Integração - Back x Front]] | Nomes de atributos, remotes, pastas do mapa e telas, para os dois trabalharem em paralelo |
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
 | [[T02 - Fórmula de Treino e Handoff para Claude]] | Fórmula e handoff testável para a task T02 — Treino |
@@ -87,6 +86,7 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 - [ ] **Vídeo de gameplay na página + 10 thumbs testadas com ads**, objetivo "Plays" (Tap #01, skum #08).
 - [ ] **Funil no AnalyticsService** (Jaymeal #09).
 - [ ] **Plano de updates semanal + admin abuse** (#11). Natal chegando: um update com tema de fim de ano (Tap #04).
+
 
 
 
