@@ -1,3 +1,8 @@
+---
+orbita: cometa
+tags: [sistema-solar/cometa]
+---
+
 https://youtu.be/KoGT6LokHBE?is=yqydzWghxltPQlK_
 ✅ Estudado → [[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]
 
@@ -10,12 +15,57 @@ https://youtu.be/hB9L0aZJDNo?is=RHGvBaF95p1u6euD
 https://youtu.be/Apjn_rwLpZc
 ✅ Estudado → [[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]
 
+Gênero "+1 Evolution" (2026-11-22, para o Justice League Evolution):
+https://www.youtube.com/watch?v=U6ubuKMAGlA (+1 Venom Evolution)
+https://www.youtube.com/watch?v=yqj3hO1nv1w (+1 Avengers Evolution)
+https://www.youtube.com/watch?v=y5wP36RV49s (+1 Slayer Evolution)
+✅ Estudado → [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]
+
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
-⚙️ Processo: [[_Como estudo os vídeos[]
+⚙️ Processo: [[_Como estudo os vídeos]]
+🌌 Mapa do vault: [[Sistema Solar Roblox]]
 
-Videos tik tok:
+Videos tik tok (todos estudados em 2026-11-21):
 
+<<<<<<< HEAD
+https://vt.tiktok.com/ZSpEPPhcv/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpEPxJcP/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPpfhT/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpEPWgC3/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPQ3tX/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEP5ydL/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPga9w/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPGRvq/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPyQ4E/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPCdsd/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEPGXrX/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEP39rb/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5dR5K/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5JbXY/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpEP3DGR/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5Jsun/ ✅ [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]
+https://vt.tiktok.com/ZSpE5krRn/ ✅ [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]
+https://vt.tiktok.com/ZSpE5NYnP/ ✅ [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]
+https://vt.tiktok.com/ZSpE5dcqa/ ✅ [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]
+https://vt.tiktok.com/ZSpE5M41u/ ✅ [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]
+https://vt.tiktok.com/ZSpEPvvk4/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpE5LFFk/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpEPTaE1/ ✅ [[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]
+https://vt.tiktok.com/ZSpEPofm1/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5NFr2/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5NL6y/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5LHg5/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5koB6/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5Bjq2/ ✅ [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]
+https://vt.tiktok.com/ZSpE5FkMR/ ✅ [[09 - TikTok - Jaymeal - Bounce rate e playtime]]
+https://vt.tiktok.com/ZSpEPvVKj/ ✅ [[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]
+https://vt.tiktok.com/ZSpE5UDFH/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+https://vt.tiktok.com/ZSpE5DxTw/ ✅ [[10 - TikTok - Vários - UI, 3D, animação e live ops]]
+
+
+pedro homossexual
+=======
 https://vt.tiktok.com/ZSpEPPhcv/
 https://vt.tiktok.com/ZSpEPxJcP/
 https://vt.tiktok.com/ZSpEPpfhT/
@@ -49,3 +99,8 @@ https://vt.tiktok.com/ZSpE5FkMR/
 https://vt.tiktok.com/ZSpEPvVKj/
 https://vt.tiktok.com/ZSpE5UDFH/
 https://vt.tiktok.com/ZSpE5DxTw/
+<<<<<<< HEAD
+=======
+111111
+>>>>>>> origin/main
+>>>>>>> origin/main

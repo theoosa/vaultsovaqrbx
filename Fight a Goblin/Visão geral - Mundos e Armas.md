@@ -3,7 +3,9 @@ tipo: design-de-jogo
 projeto: Fight a Goblin (SOVAQ Studios)
 definido_por: Théo
 atualizado_em: 2026-11-17
-tags: [roblox, mundos, armas, progressao, crafting, multiplayer]
+tags: [roblox, mundos, armas, progressao, crafting, multiplayer, sistema-solar/lua, orbita/p2]
+orbita: lua
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]"]
 ---
 
 # Visão geral: Mundos e Armas

@@ -1,0 +1,96 @@
+{
+  "filters": {
+    "doShowOrphans": true,
+    "doShowAttachments": false
+  },
+  "groups": {
+    "groups": [
+      {
+        "query": "tag:#sistema-solar/lua",
+        "color": "#c8d3e0"
+      },
+      {
+        "query": "tag:#orbita/p1",
+        "color": "#f0cea8"
+      },
+      {
+        "query": "tag:#orbita/p2",
+        "color": "#f0afa8"
+      },
+      {
+        "query": "tag:#orbita/p3",
+        "color": "#f0a8c0"
+      },
+      {
+        "query": "tag:#orbita/p4",
+        "color": "#f0a8e1"
+      },
+      {
+        "query": "tag:#orbita/p5",
+        "color": "#dda8f0"
+      },
+      {
+        "query": "tag:#orbita/p6",
+        "color": "#bba8f0"
+      },
+      {
+        "query": "tag:#orbita/p7",
+        "color": "#a8b9f0"
+      },
+      {
+        "query": "tag:#sistema-solar/cometa",
+        "color": "#cff8ff"
+      },
+      {
+        "query": "tag:#sistema-solar/asteroide",
+        "color": "#9a8c7c"
+      },
+      {
+        "query": "tag:#sistema-solar/projeto",
+        "color": "#ffffff"
+      },
+      {
+        "query": "Sistema Solar/Planeta 1",
+        "color": "#f3a449"
+      },
+      {
+        "query": "Sistema Solar/Planeta 2",
+        "color": "#f35a49"
+      },
+      {
+        "query": "Sistema Solar/Planeta 3",
+        "color": "#f34982"
+      },
+      {
+        "query": "Sistema Solar/Planeta 4",
+        "color": "#f349d1"
+      },
+      {
+        "query": "Sistema Solar/Planeta 5",
+        "color": "#c649f3"
+      },
+      {
+        "query": "Sistema Solar/Planeta 6",
+        "color": "#7649f3"
+      },
+      {
+        "query": "Sistema Solar/Planeta 7",
+        "color": "#4971f3"
+      },
+      {
+        "query": "tag:#sistema-solar/mapa",
+        "color": "#ffe9a8"
+      },
+      {
+        "query": "tag:#sistema-solar/sol",
+        "color": "#ffd15c"
+      }
+    ]
+  },
+  "display": {
+    "nodeSize": 5,
+    "linkThickness": 2,
+    "particleSize": 4,
+    "particleCount": 2
+  }
+}

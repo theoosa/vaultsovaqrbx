@@ -1,0 +1,215 @@
+---
+tipo: design-de-jogo
+projeto: Justice League Evolution
+definido_por: Théo
+atualizado_em: 2026-11-22
+tags: [roblox, justice-league-evolution, core-loop, progressao, rebirth, etapas, sistema-solar/lua, orbita/p2]
+orbita: lua
+planeta: ["[[Planeta 2 - Core Loop, Onboarding e Retenção]]", "[[Planeta 4 - Monetização]]"]
+---
+
+# Design — Core Loop e Sistemas
+
+Hub: [[Projeto - Justice League Evolution]] · Referência de gênero: [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]
+
+> ✅ = **decidido pelo Théo** (22/11). 💡 = **padrão adotado**: a IA de cada um implementa assim e ajusta no playtest,
+> sem precisar de aprovação (o Théo pode mudar quando quiser). ❓ = em aberto.
+
+## Core loop ✅
+**Em uma frase (< 10 s, Jay #07):** *"Treine, derrote vilões nas etapas, ganhe vitórias e desbloqueie os heróis da Liga."*
+
+1. **Treinar** numa mini estação → ganha **Força**.
+2. **Etapas:** com mais Força, vence etapas mais altas → ganha **Vitórias**.
+3. **Gastar Vitórias** em **personagens da DC** (jogar como eles) e **pets**.
+4. **Rebirth** → mais multiplicador de treino → recomeça mais rápido.
+
+Lançamento com **2 mundos de 15 etapas cada**. Na v1, as Vitórias compram só **personagens e pets**. Outras mecânicas
+ficam para updates.
+
+## 0. Mundos ✅ (22/11)
+| | **Mundo 1 — Gotham City** (Batman) | **Mundo 2 — Metrópolis** (Superman) |
+|---|---|---|
+| Clima | Cidade **noturna**: becos, telhados, docas e o **Asilo Arkham** ao fundo | Cidade **clara e moderna**: arranha-céus, avenidas, o prédio da **LexCorp** e tecnologia alienígena |
+| Inimigos comuns | **Capangas e gangues** (ameaças "pé no chão") | Evoluem de **capangas da LexCorp** para **robôs** e **ameaças alienígenas** |
+| Chefe etapa 5 / 20 | **Pinguim** | **Lex Luthor** com armadura |
+| Chefe etapa 10 / 25 | **Charada** | **Metallo** |
+| Chefe etapa 15 / 30 | **Coringa** | **Brainiac** |
+| Por que nessa ordem | Gotham é crime urbano: um primeiro desafio mais humano | Metrópolis atrai supervilões poderosos: combina com a subida de poder depois de Gotham |
+
+Fontes: [DC — Batman](https://www.dc.com/characters/batman) · [DC — as cidades do universo DC](https://www.dc.com/blog/2023/01/30/a-super-place-to-live-rating-the-cities-of-the-dc-universe) ·
+[DC — Lex Luthor](https://www.dc.com/characters/lex-luthor) · [DC — Brainiac](https://www.dc.com/characters/brainiac).
+O Abismo recicla os inimigos e chefes dos dois mundos.
+
+## 1. Treino e Força ✅
+- O jogador treina em **mini estações**. As estações melhores são liberadas pelo **número de rebirths**.
+- Treinar dá **Força** (o nome pode mudar, mas o conceito inicial é Força).
+- 💡 Como nos três jogos de referência: ganho passivo por tick parado na estação **+ clique na tela** somando ao ganho.
+  Ganho por tick = `base da estação × multiplicador de rebirth × herói × pets × boosts`.
+- 💡 Estações por mundo: 1x (inicial) · 2x (entrar no grupo do Roblox) · 4x · 10x · 20x · 35x · 50x (por rebirth) · e
+  1–2 estações só com Robux (100x / 250x). O Mundo 2 traz estações com base mais alta.
+
+## 2. Etapas ✅
+- **Cada etapa começa num muro opaco** que mostra **o número da etapa e a Força recomendada**.
+- Dentro da etapa nascem **2 waves de 4 inimigos = 8 inimigos por etapa**, cada um com uma vida definida (✅ 22/11).
+- **Etapas individuais** ✅: cada jogador tem a própria corrida, e **os seus inimigos só aparecem para você**. Outros
+  jogadores podem estar na mesma pista, mas não veem nem acertam os seus inimigos. O multiplayer fica no
+  [[#10. Abismo — modo cooperativo (estilo Genshin) ✅ lançamento|Abismo]].
+- **Chefes nas etapas 5, 10 e 15:** sem waves e sem capangas, **só o chefe**.
+- A Força recomendada **não bloqueia** a entrada: o jogador pode arriscar (é assim nos jogos de referência e gera os
+  momentos de "quase").
+- 💡 Dano por golpe = Força do jogador × multiplicador do golpe. A vida do inimigo é tabelada por etapa (ver Balanceamento).
+  Uma etapa com a Força exatamente igual à recomendada deve levar **~15–20 s**. Com 10x a recomendada, os inimigos
+  morrem num golpe só.
+- 💡 Chefes: 2–3 ataques **telegrafados** (círculo e cone no chão), barra de vida grande e intro curta. É espetáculo,
+  não parede (#11).
+- 💡 Entre as etapas, um obstáculo leve de travessia (voo, salto, plataforma) para a pista parecer aventura. Fica para o
+  Mundo 2 ou para um update se faltar tempo.
+
+## 3. Vitórias ✅ ("só vale a maior")
+- Cada etapa dá mais vitórias que a anterior.
+- **Não acumulam entre as etapas:** se o jogador limpa as etapas 1 e 2, recebe **só as vitórias da etapa 2** (ex.: 3),
+  e não 1 + 3.
+- 💡 Como funciona na prática (igual aos jogos de referência): ao limpar uma etapa, aparece um **pad "Pegar X
+  vitórias"**. Pisar nele **entrega as vitórias daquela etapa e leva de volta ao lobby**. Se o jogador seguir para o
+  próximo muro, arrisca por uma recompensa maior. Se morrer, volta ao lobby **sem nada daquela corrida**.
+  - ✅ **Morrer não tira nada e não dá nada:** o jogador volta ao lobby com a Força e as Vitórias que já tinha, e
+    a corrida em que morreu não paga (22/11).
+  - 💡 Revive grátis vem das recompensas por tempo de jogo; revive pago é um produto barato.
+
+## 4. Rebirth ✅
+O rebirth:
+- **zera a Força** (Vitórias, personagens e pets ficam);
+- **aumenta o multiplicador de treino** de forma permanente;
+- **libera estações novas**;
+- **libera o Mundo 2** (junto com vencer o chefe da etapa 15, 💡).
+- 💡 Requisito de Força para o rebirth: cresce por rebirth (ex.: `1.000 × 4^n`). Multiplicador: `1 + n` (1x, 2x, 3x...,
+  igual ao Avengers). +1 slot de pet nos rebirths 2 e 5.
+
+## 5. Personagens da DC ✅
+- Comprados com **Vitórias**. O jogador **joga como eles** (troca de avatar).
+- Cada um dá um **multiplicador de Força** no treino.
+- 💡 Compra **em sequência** (precisa ter o anterior), como no Avengers: deixa claro qual é o próximo objetivo.
+- ✅ **12 personagens por mundo, 24 no lançamento** (22/11), em ordem de compra (do mais fraco ao mais forte):
+
+| # | Mundo 1 — Gotham | Mundo 2 — Metrópolis |
+|---:|---|---|
+| 1 | Robin — Damian Wayne | Supergirl — Kara Zor-El |
+| 2 | Batgirl — Barbara Gordon | Shazam — Billy Batson |
+| 3 | Nightwing — Dick Grayson | Lanterna Verde — Hal Jordan |
+| 4 | Batwoman — Kate Kane | Aquaman — Arthur Curry |
+| 5 | Red Hood — Jason Todd (anti-herói) | Cyborg — Victor Stone |
+| 6 | Catwoman — Selina Kyle (anti-heroína) | Martian Manhunter — J'onn J'onzz |
+| 7 | Harley Quinn (versão anti-heroína) | Canário Negro — Dinah Lance |
+| 8 | Green Arrow — Oliver Queen | Green Arrow — traje blindado do Dawn of DC |
+| 9 | Flash — Barry Allen | **Flash — Wally West na Cadeira de Mobius** |
+| 10 | Mulher-Maravilha — Diana | Mulher-Maravilha — armadura da Águia Dourada |
+| 11 | Superman — traje clássico | Superman — traje preto de regeneração (quadrinhos) |
+| 12 | **Batman — Bruce Wayne, traje clássico** | **Batman — The Darkest Knight** |
+
+  - Os 5 últimos de cada mundo são os **mesmos heróis** (no Flash, o manto passa de Barry para **Wally West**): no
+    Mundo 2 voltam numa **versão evoluída**. Isso é a fantasia
+    "Evolution" do gênero (o avatar muda de visual, #11) aplicada aos heróis.
+  - **Fiéis ao canon:** conferir cada traje em wiki e arte
+    oficial, principalmente o **traje preto de regeneração** do Superman (fase "Reign of the Supermen") e a
+    **The Darkest Knight**.
+  - ✅ **Versões do Mundo 2 (aprovadas pelo Théo em 22/11).** Mulher-Maravilha e Green Arrow como o Claude sugeriu; o
+    Théo trocou o Flash por **Wally West na Cadeira de Mobius** e o Batman Hellbat pelo **The Darkest Knight**.
+    | Herói | Traje sugerido | Origem | O que muda no visual |
+    |---|---|---|---|
+    | Mulher-Maravilha | **Armadura da Águia Dourada** | *Kingdom Come* (Waid e Alex Ross, 1996); entra na continuidade em *Wonder Woman* vol. 2 #144; volta no filme *Mulher-Maravilha 1984* | Armadura dourada completa, elmo de águia e **asas**. É o maior salto visual dos três |
+    | Flash | **Wally West na Cadeira de Mobius** (escolha do Théo) | *Flash Forward* #6 (2020) | A versão cósmica do Wally, ligada ao conhecimento e aos poderes da cadeira. A cadeira pode virar parte do modelo ou um efeito |
+    | Batman | **The Darkest Knight** (escolha do Théo) | *Dark Nights: Death Metal* (2020): a forma mais poderosa do Batman Who Laughs, vinda do Multiverso Sombrio, com poderes cósmicos | ✅ É um vilão, e o Théo aprovou mesmo assim (22/11). Para **todas as idades**, só suavizar o terror (sem sorriso macabro nem sangue) |
+    Fontes das duas: [DC — Multiverso Sombrio](https://www.dc.com/blog/2017/06/16/dc-hints-at-evil-versions-of-batman-for-dark-nights-metal-one-shots) ·
+    [DC — Darkest Knight](https://www.dc.com/blog/2020/08/13/dark-nights-death-metal-lobo-tomizes-november-with-a-multiversal-last-stand) ·
+    [DC — final de Flash Forward](https://www.dc.com/blog/2020/02/05/dc-reveals-epic-game-changing-plans-for-free-comic-book-day-2020).
+    | Green Arrow | **Traje blindado do Dawn of DC** | *Green Arrow* (Joshua Williamson, 2023); o #7 explica a mudança | Partes blindadas cinza, capuz e capa maiores, arco e flechas tecnológicos |
+    Fontes: [DC — as armaduras da Mulher-Maravilha](https://www.dc.com/blog/2020/07/27/going-for-the-gold-inside-wonder-woman-1984s-iconic-winged-armor) ·
+    [Den of Geek — Águia Dourada](https://www.denofgeek.com/movies/wonder-woman-costume-golden-eagle-armor-explained/) ·
+    [ComicBook — traje novo do Green Arrow](https://comicbook.com/comics/news/dc-green-arrow-new-costume-2023-joshua-williamson/) ·
+    [ComicBook — Green Arrow #7](https://comicbook.com/comics/news/green-arrow-7-new-costume-arrowcar-dc-spoilers).
+    Antes de modelar, conferir a arte oficial das edições citadas (regra de fidelidade).
+- 💡 Habilidade própria (E/R) **não** entra na v1 (Théo escolheu só o multiplicador). Fica como update, e combina com o
+  sistema inovador.
+
+## 6. Pets ✅
+- Comprados com **Vitórias** (ovos). Dão bônus de Força.
+- 💡 1 ovo por mundo, 5 raridades (Comum 60% · Incomum 25% · Raro 10% · Épico 4% · Lendário 1%), abertura com
+  suspense (tremer → rachar → revelar, Tap #02). 1 slot no início, +1 nos rebirths 2 e 5.
+- 💡 Pets com tema DC (Krypto, Ace, Streaky...): a licença cobre.
+
+## 7. Sistema inovador ❓ (do Théo)
+✅ **Vai ser implementado; o desenho ainda será discutido** (22/11). O gênero está saturado (#11), e a licença da DC é o
+diferencial na thumbnail. Falta um diferencial **no gameplay**. É a parte criativa do Théo. Ideias para a discussão 💡:
+1. **Chamado da Liga:** a cada 10 min, um vilão gigante invade o lobby (Darkseid, Apocalypse...). Todos os jogadores
+   lutam juntos e cada um ganha vitórias pelo dano que causou. Junta o FOMO do Akaza do Slayer com cooperação, e é ótimo
+   para clipes.
+2. **Fusão de heróis:** dois heróis comprados viram uma forma combinada com multiplicador maior (ex.: Batman + Superman
+   → "World's Finest").
+3. **Evolução do traje:** cada herói tem 3 estágios visuais (traje básico → clássico → lendário), liberados por rebirth.
+   Traz a fantasia "Evolution" do Venom (o avatar muda) para os heróis.
+
+## 8. Ganchos de retenção 💡 (escopo do lançamento)
+Em ordem de prioridade (#11, Jay #07, Jaymeal #09):
+1. **Like + favorito + grupo** → boost grande de Força no primeiro minuto.
+2. **Presente por tempo de jogo** (5, 10, 20, 30, 45, 60 min): 2x vitórias por 15 min, revive, ovo.
+3. **Códigos** (lançamento, "JUSTICE", 1k likes...).
+4. **Recompensa diária** (7 dias).
+5. **Ranking** de Força e de Vitórias no lobby.
+6. Depois do lançamento: missões em cadeia, ganho offline, bônus de amigos, índice de heróis.
+
+## 9. Monetização 💡 (Planeta 4)
+- **Passes:** 2x Vitórias · 2x Força · Auto-treino · +1 slot de pet · Estação VIP (100x).
+- **Produtos baratos e recompráveis:** poção 2x Força (15 min) · poção 2x Vitórias · revive · pacotes de Força (tempo
+  de treino pulado) · ovo premium.
+- **Starter pack de 72 h**, com preço casado com os pacotes de Robux (Tap #02).
+- ✅ A licença não limita a monetização (22/11).
+
+## 10. Abismo — modo cooperativo (estilo Genshin) ✅ lançamento
+✅ (22/11) Um modo chamado **Abismo**, separado das etapas, que **dá para jogar em grupo, mas não é obrigatório** (dá para ir
+sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ✅ **Entra no lançamento (26/11).**
+
+💡 Como o Abismo funciona e como adaptar:
+| Abismo (Genshin) | Abismo da Liga 💡 |
+|---|---|
+| Andares com várias câmaras, cada uma com ondas de inimigos **já vistos no mundo aberto** | **Andares** (ex.: 12), cada um com 3 câmaras de ondas de **inimigos reciclados das etapas** e um chefe das etapas no último andar de cada bloco |
+| **Cronômetro** por câmara; as estrelas (1–3) dependem do tempo que sobra | Cronômetro por câmara; **1–3 estrelas** pelo tempo. As estrelas dão a recompensa |
+| Reseta a cada ciclo (≈ 2 semanas a 1 mês), com **bênção/modificador** diferente | **Ciclo semanal** com um **modificador** que muda (ex.: "Kryptonita: −50% de vida", "Speed Force: +30% de velocidade de ataque") |
+| Recompensa só na primeira vez de cada estrela no ciclo | Estrelas dão **Vitórias + moeda exclusiva do Abismo** (gasta em cosméticos, auras ou um herói exclusivo) |
+| Solo | **1 a 4 jogadores** (party ou fila); a vida dos inimigos escala com o tamanho do grupo |
+| — | **Ranking semanal** do andar mais alto com o menor tempo (competição visível, Jaymeal #09) |
+
+- Acesso por um **portal no lobby** com requisito mínimo (ex.: ter vencido a etapa 10 ou 1 rebirth).
+- É o principal **motivo para voltar toda semana** (reset + modificador novo) e para **jogar com amigos** (convites
+  trazem jogadores, #11).
+- ✅ **Recicla os inimigos e os chefes das etapas**, como o Abismo do Genshin faz: os mesmos modelos e animações, com
+  mais vida, combinações novas e o modificador da semana. Não precisa de modelo novo.
+
+## Balanceamento 💡 (v0, para ajustar no playtest de quarta)
+
+> Desenvolvimento da fórmula e diagnóstico de curva: [[Economia e Fórmulas - Config v0]]. Esta tabela é hipótese inicial, não balanceamento fechado.
+Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomendada `R(n) = 100 × 3^(n−1)`, Vitórias
+`V(n) = 2,2^(n−1)` arredondado. Todo número fica no módulo de Config, nunca espalhado no código.
+
+| Etapa | Força rec. | Vitórias | | Etapa | Força rec. | Vitórias |
+|---:|---:|---:|---|---:|---:|---:|
+| 1 | 100 | 1 | | 16 | 1,43B | 137k |
+| 2 | 300 | 2 | | 17 | 4,3B | 301k |
+| 3 | 900 | 5 | | 18 | 12,9B | 663k |
+| 4 | 2,7k | 11 | | 19 | 38,7B | 1,46M |
+| **5 👑** | 8,1k | 23 | | **20 👑** | 116B | 3,21M |
+| 6 | 24,3k | 52 | | 21 | 349B | 7,05M |
+| 7 | 72,9k | 113 | | 22 | 1,05T | 15,5M |
+| 8 | 219k | 249 | | 23 | 3,14T | 34,1M |
+| 9 | 656k | 549 | | 24 | 9,41T | 75,1M |
+| **10 👑** | 1,97M | 1,21k | | **25 👑** | 28,2T | 165M |
+| 11 | 5,9M | 2,66k | | 26 | 84,7T | 364M |
+| 12 | 17,7M | 5,84k | | 27 | 254T | 800M |
+| 13 | 53,1M | 12,9k | | 28 | 763T | 1,76B |
+| 14 | 159M | 28,3k | | 29 | 2,29Q | 3,87B |
+| **15 👑** | 478M | 62,2k | | **30 👑** | 6,86Q | 8,52B |
+
+Metas de tempo (Jay #07): **1ª vitória em < 60 s**, 1º herói em ~3 min, 1º rebirth em ~5–8 min, fim do Mundo 1 em
+~45–60 min de sessão, e o Mundo 2 como "motivo para voltar amanhã". Os preços dos heróis e dos ovos saem dessa curva
+depois do playtest.
+
+

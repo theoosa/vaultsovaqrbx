@@ -1,3 +1,13 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+status: revisar
+tags: [sistema-solar/lua, status/revisar, orbita/p7]
+---
+
+> [!warning] Precisa de revisão (desatualizada)
+> O status do topo ("prévia para aprovação, ainda não exportado") contradiz a seção "v3 aprovada e integrada no Studio (17/11/2026)" mais abaixo. **Sugestão:** atualizar a linha de status do topo.
+
 # WORLD_01_GACHA_WEAPONS — Notas (Sovaq Studios · Mundo 1, Reino Goblin)
 
 Seis armas de gacha (7 objetos) modeladas a partir de `reference/World01_Gacha_Weapons_Concept.png`.

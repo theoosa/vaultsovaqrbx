@@ -1,3 +1,12 @@
+---
+orbita: asteroide
+status: revisar
+tags: [sistema-solar/asteroide, status/revisar]
+---
+
+> [!warning] Asteroide — precisa de revisão
+> Cronograma da semana de 17/11 (Pedro e Théo), sem data no próprio arquivo e sem links. **Sugestão:** arquivar como histórico ou atualizar com o cronograma atual.
+
 Terça: Pedro - Mapa primeiro mundo
       Theo - Modelagem das armas primeiro e segundo mundo (gacha), Animação de todas
       

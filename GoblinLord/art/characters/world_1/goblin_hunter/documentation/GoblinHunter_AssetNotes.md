@@ -1,3 +1,9 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+tags: [sistema-solar/lua, orbita/p7]
+---
+
 # GoblinHunter — Asset Notes (Sovaq Studios · World 1 — segundo chefe)
 
 Caçador goblin: atento, observador e desconfiado.

@@ -1,3 +1,9 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+tags: [sistema-solar/lua, orbita/p7]
+---
+
 # WORLD_03_GACHA_WEAPONS — Notas (Sovaq Studios · Mundo 3, armas de anime)
 
 Seis armas de gacha (8 malhas: os dois pares de espadas duplas têm duas espadas cada). Diferente dos Mundos 1 e 2,

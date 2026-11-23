@@ -1,3 +1,9 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+tags: [sistema-solar/lua, orbita/p7]
+---
+
 # GoblinLord v3 — Asset Notes (Sovaq Studios)
 
 Remake do primeiro chefe (o Goblin Lord realista de `GoblinLord_AssetNotes.md`) na identidade definitiva da Sovaq:

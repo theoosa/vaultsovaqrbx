@@ -1,3 +1,9 @@
+---
+orbita: lua
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+tags: [sistema-solar/lua, orbita/p7]
+---
+
 # GoblinThief — Asset Notes (Sovaq Studios · World 1 — Goblin Kingdom)
 
 Primeiro goblin oficial do jogo: um ladrão medieval esperto, ganancioso, desconfiado e meio irritado.

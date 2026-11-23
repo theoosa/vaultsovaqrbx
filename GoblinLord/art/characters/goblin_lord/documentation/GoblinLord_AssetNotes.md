@@ -1,3 +1,13 @@
+---
+orbita: asteroide
+planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
+status: revisar
+tags: [sistema-solar/asteroide, status/revisar]
+---
+
+> [!warning] Asteroide — precisa de revisão
+> Versão realista (v1) do Goblin Lord, substituída pela identidade blocky em [[GoblinLord_v3_AssetNotes]]. **Sugestão:** manter como histórico, marcada como versão antiga.
+
 # GoblinLord — Asset Notes (Sovaq Studios)
 
 Boss NPC original da Sovaq Studios, construído a partir do concept `reference/GoblinLord_Concept.png`.
