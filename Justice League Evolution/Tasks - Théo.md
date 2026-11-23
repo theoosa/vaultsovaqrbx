@@ -35,6 +35,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T01.4 Definir esquema de dados versionado: Força, Vitórias, Rebirths, EtapaMax, mundo, inventários, pets equipados, presentes/códigos resgatados e progresso do Abismo.
 - [ ] T01.5 Implementar carregamento, sessão exclusiva, tratamento de falha, autosave e salvamento no encerramento.
 - [ ] T01.6 Inicializar atributos replicados e inventários para jogador novo e dados antigos.
+  Handoff para implementar T01.3–T01.6: [[T01.3-6 - DataService, Esquema e Save - Handoff Claude]].
 **Pronto quando:** entrar, alterar progresso, sair e voltar mantém os dados; dois servidores não sobrescrevem a mesma sessão.
 
 ### T17 · Pacotes de prompts e especificações para produção do Pedro
@@ -179,6 +180,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T16.3 Implementar módulo e integração de servidor.
 - [ ] T16.4 Integrar a representação visual do Pedro e validar o ciclo completo.
 **Pronto quando:** proposta aprovada pelo Théo está jogável, integrada e coberta por critérios de aceitação antes do lançamento.
+
 
 
 
