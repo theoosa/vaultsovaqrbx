@@ -7,7 +7,7 @@ tags: [roblox, justice-league-evolution, config, economia, balanceamento]
 
 # Economia e fórmulas — preparação do Config v0
 
-> **Estado:** proposta de trabalho. As fórmulas e valores abaixo não são aprovados; comparar com o loop real e ajustar em playtest. Não copiar nomes, personagens ou conteúdo protegido dos concorrentes. A referência desta nota é o desenho de progressão.
+> **Estado:** Config v0 implementado no Studio e documentado em [[T01.2 - Config v0 e Handoff para Claude]]. A curva ×2,5 pareada foi escolhida para o primeiro playtest. Todos os valores de economia ainda são hipóteses; a pesquisa dos concorrentes não comprova tabelas ou fórmulas internas. Não copiar conteúdo protegido dos concorrentes.
 
 ## Pesquisa: o que os jogos ensinam
 
@@ -31,7 +31,7 @@ O jogo atual da Fluxzi descreve clique para Power, 17 etapas, 15 personagens com
 
 ## Diagnóstico do balanceamento escrito no Design
 
-O Design atual propõe `ForcaRecomendada(n) = 100 × 3^(n−1)` e `Vitorias(n) = arredondar(2.2^(n−1))`. Isso faz a exigência de Força crescer mais rápido que o pagamento: a relação recompensa/requisito é multiplicada por `2.2/3 = 0.733` a cada etapa. Ou seja, em relação ao próximo requisito, cada etapa paga cerca de **26,7% menos** que a anterior. Em 15 etapas, isso pode virar uma sensação de grind crescente forte, salvo compensação por estação, rebirth, heróis, pets ou ganho de múltiplas recompensas.
+Antes do T01.2, o Design propunha crescimento ×3 de Força e ×2,2 de Vitórias. Isso faria a recompensa crescer mais devagar que a exigência e reduziria a relação entre pagamento e requisito em cada etapa. O Config v0 agora usa ×2,5 para ambas as curvas; a curva pareada mantém essa relação constante matematicamente, mas ainda precisa de playtest para confirmar o ritmo.
 
 Também consta `RebirthReq(n) = 1.000 × 4^n` com multiplicador `1+n`. O requisito quadruplica a cada rebirth e o multiplicador só cresce linearmente; isolado, isso tende a alongar o tempo entre rebirths. A progressão de estações desbloqueadas por rebirth pode compensar, mas precisamos modelar o efeito combinado antes de declarar a curva pronta.
 
@@ -155,13 +155,11 @@ Cada sistema lê daqui; fórmulas puras ficam em módulos separados e o servidor
 
 Registrar por conta nova: segundos até primeira vitória, cada herói, primeiro rebirth, cada boss e fim de mundo; número de tentativas; tempo por clear; Força e Vitórias ao entrar/sair; estação e multiplicadores usados. Testar jogador que treina muito e jogador que avança cedo. Alvos atuais do Design: 1ª vitória <60 s, primeiro herói ~3 min, primeiro rebirth 5–8 min, Mundo 1 em ~45–60 min.
 
-## Decisões necessárias antes de congelar o Config
+## Pendências após o Config v0
 
-1. Confirmar que a referência chamada “Slayers Evolution” é **+1 Slayer Evolution da Fluxzi**.
-2. Um pet equipado: os bônus somam aditivamente ou multiplicam? Proposta: soma aditiva dos bônus (`1 + Σ bônus`).
-3. Personagens: o multiplicador afeta só treino ou também dano? Proposta atual do jogo: só treino; dano cresce via Força.
-4. Preços: quanto tempo/run deve custar o primeiro herói, heróis seguintes e cada ovo?
-5. Crescimento de Força recomendada vs. Vitórias: qual cadência prefere — quase constante por etapa ou desaceleração deliberada?
-6. Rebirth: priorizar marcos claros/tabelados ou fórmula contínua? A hipótese atual `×4 requisito` + `+1 mult` precisa ser comparada com as metas de tempo.
-7. Confirmar regra de ondas e chefe em cada etapa para estruturar os 30 registros.
+1. Claude verifica a integração do módulo e testa os marcos no Studio.
+2. Théo anota o tempo manual até Força 1000 na nota T02.
+3. T02 só fecha depois do save T01 e dessa medição manual.
+4. P10.1 escolhe as dez espécies/nomes finais de pets antes da geração dos modelos; os IDs atuais são provisórios.
+5. A economia do Abismo e os IDs/preços de produtos Robux serão definidos nas tarefas específicas.
 

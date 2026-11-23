@@ -23,6 +23,10 @@ Hub: [[Projeto - Justice League Evolution]] · Tasks: [[Tasks - Théo]] · [[Tas
 3. O Pedro pode montar a UI com **valores falsos** enquanto os sistemas não existem: basta setar os atributos na mão
    em Play.
 
+## T01.2 — ReplicatedStorage.Shared.Config
+A configuração central fica em ReplicatedStorage.Shared.Config; ela é a fonte dos números de treino, rebirth, mundos, etapas, heróis, pets, ovos, preços e recompensas. A estrutura, os IDs e os valores v0 estão na nota [[T01.2 - Config v0 e Handoff para Claude]].
+
+IDs de etapa são globais: Etapa01–Etapa15 em Gotham e Etapa16–Etapa30 em Metrópolis. Heróis usam os IDs do Config como ModelName. Os dez IDs de pets são provisórios até P10.1 escolher espécies; não gerar modelos com nomes antigos. O servidor deve ler preços, gates, bônus e chances do Config, sem duplicar números em scripts ou labels. Os valores de economia são hipóteses a calibrar em playtest.
 ## Dados do jogador (Atributos no `Player`, replicados pelo servidor)
 | Atributo | Tipo | Exemplo | Quem usa |
 |---|---|---|---|
@@ -106,3 +110,4 @@ que o código do Théo chama.
 - T01.4/T01.5 inclui campos persistentes ainda não enumerados no esquema original: inventário de pets e heróis, pets equipados, códigos/presentes resgatados e progresso/recompensas do Abismo. Definir tipos e migração junto ao Config antes de conectar os sistemas.
 - O contrato original não enumera remotes/campos para ataque, compra de pets, códigos, grupo/fila/estado/resultado do Abismo e eventos de analytics. Théo deve especificar as assinaturas e validações do servidor em T01.3/T08/T09/T10/T12 antes de Pedro conectar as telas correspondentes. Atualizar este contrato com os nomes escolhidos, evitando implementações paralelas incompatíveis.
 - Passagem: produtor declara tarefa pronta com IDs/nomes finais; consumidor integra usando o contrato e registra qualquer divergência como bloqueio, sem inventar nomes silenciosamente.
+

@@ -23,7 +23,14 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 
 ### T01 · Fundação, configuração e persistência
 - [x] T01.1 Criar o place do jogo e as pastas compartilhadas conforme o Contrato.
-- [ ] T01.2 Criar `ReplicatedStorage.Shared.Config` para valores de treino, rebirth, etapas, heróis, pets, preços e recompensas.
+- [x] T01.2 Criar ReplicatedStorage.Shared.Config para valores de treino, rebirth, etapas, heróis, pets, preços e recompensas.
+  - [x] Centralizar parâmetros de treino, estações, rebirth e liberação de mundos.
+  - [x] Configurar as 30 etapas, as duas curvas de progressão, os seis chefes e a regra de prêmio da maior etapa.
+  - [x] Catalogar 24 heróis com IDs, desbloqueios, preços e multiplicadores de treino.
+  - [x] Definir probabilidades, bônus, slots, ovos, presentes, diária e códigos.
+  - [x] Registrar a lista de IDs provisórios dos pets e a dependência P10.1 para os nomes finais.
+  - [x] Salvar o módulo e documentar os números e o handoff em [[T01.2 - Config v0 e Handoff para Claude]].
+  **Pronto quando:** o módulo central existe no place salvo e seus valores e pendências estão documentados.
 - [ ] T01.3 Criar os serviços/módulos de servidor e remotes com nomes do Contrato.
 - [ ] T01.4 Definir esquema de dados versionado: Força, Vitórias, Rebirths, EtapaMax, mundo, inventários, pets equipados, presentes/códigos resgatados e progresso do Abismo.
 - [ ] T01.5 Implementar carregamento, sessão exclusiva, tratamento de falha, autosave e salvamento no encerramento.
@@ -170,5 +177,6 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T16.3 Implementar módulo e integração de servidor.
 - [ ] T16.4 Integrar a representação visual do Pedro e validar o ciclo completo.
 **Pronto quando:** proposta aprovada pelo Théo está jogável, integrada e coberta por critérios de aceitação antes do lançamento.
+
 
 

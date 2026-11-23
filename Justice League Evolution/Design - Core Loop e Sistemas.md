@@ -184,32 +184,32 @@ sozinho). A inspiração é o **Abismo Espiral do Genshin Impact**. ✅ **Entra 
 - ✅ **Recicla os inimigos e os chefes das etapas**, como o Abismo do Genshin faz: os mesmos modelos e animações, com
   mais vida, combinações novas e o modificador da semana. Não precisa de modelo novo.
 
-## Balanceamento 💡 (v0, para ajustar no playtest de quarta)
+## Balanceamento 💡 (Config v0; calibrar no playtest)
 
-> Desenvolvimento da fórmula e diagnóstico de curva: [[Economia e Fórmulas - Config v0]]. Esta tabela é hipótese inicial, não balanceamento fechado.
-Curva contínua entre os mundos (o Mundo 2 é a etapa 16–30). Força recomendada `R(n) = 100 × 3^(n−1)`, Vitórias
-`V(n) = 2,2^(n−1)` arredondado. Todo número fica no módulo de Config, nunca espalhado no código.
+> Os números são hipóteses de trabalho, não fórmulas confirmadas de Venom Evolution, Avengers Evolution ou Slayer Evolution. A pesquisa mostra o loop de gênero, mas não publica as tabelas internas. Fórmulas e IDs estão em [[T01.2 - Config v0 e Handoff para Claude]].
 
-| Etapa | Força rec. | Vitórias | | Etapa | Força rec. | Vitórias |
-|---:|---:|---:|---|---:|---:|---:|
-| 1 | 100 | 1 | | 16 | 1,43B | 137k |
-| 2 | 300 | 2 | | 17 | 4,3B | 301k |
-| 3 | 900 | 5 | | 18 | 12,9B | 663k |
-| 4 | 2,7k | 11 | | 19 | 38,7B | 1,46M |
-| **5 👑** | 8,1k | 23 | | **20 👑** | 116B | 3,21M |
-| 6 | 24,3k | 52 | | 21 | 349B | 7,05M |
-| 7 | 72,9k | 113 | | 22 | 1,05T | 15,5M |
-| 8 | 219k | 249 | | 23 | 3,14T | 34,1M |
-| 9 | 656k | 549 | | 24 | 9,41T | 75,1M |
-| **10 👑** | 1,97M | 1,21k | | **25 👑** | 28,2T | 165M |
-| 11 | 5,9M | 2,66k | | 26 | 84,7T | 364M |
-| 12 | 17,7M | 5,84k | | 27 | 254T | 800M |
-| 13 | 53,1M | 12,9k | | 28 | 763T | 1,76B |
-| 14 | 159M | 28,3k | | 29 | 2,29Q | 3,87B |
-| **15 👑** | 478M | 62,2k | | **30 👑** | 6,86Q | 8,52B |
+A curva é contínua: Metrópolis usa as etapas globais 16–30, sem reiniciar o expoente. Força recomendada = arredondar(100 × 2,5^(n−1)); Vitórias = arredondar(1 × 2,5^(n−1)). O Config contém a fórmula e gera os 30 registros.
 
-Metas de tempo (Jay #07): **1ª vitória em < 60 s**, 1º herói em ~3 min, 1º rebirth em ~5–8 min, fim do Mundo 1 em
-~45–60 min de sessão, e o Mundo 2 como "motivo para voltar amanhã". Os preços dos heróis e dos ovos saem dessa curva
-depois do playtest.
+| Etapa Gotham | Força rec. | Vitórias | Etapa Metrópolis | Força rec. | Vitórias |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 100 | 1 | 16 | 93132257 | 931323 |
+| 2 | 250 | 3 | 17 | 232830644 | 2328306 |
+| 3 | 625 | 6 | 18 | 582076609 | 5820766 |
+| 4 | 1563 | 16 | 19 | 1455191523 | 14551915 |
+| **5 👑** | 3906 | 39 | **20 👑** | 3637978807 | 36379788 |
+| 6 | 9766 | 98 | 21 | 9094947018 | 90949470 |
+| 7 | 24414 | 244 | 22 | 22737367544 | 227373675 |
+| 8 | 61035 | 610 | 23 | 56843418861 | 568434189 |
+| 9 | 152588 | 1526 | 24 | 142108547152 | 1421085472 |
+| **10 👑** | 381470 | 3815 | **25 👑** | 355271367880 | 3552713679 |
+| 11 | 953674 | 9537 | 26 | 888178419700 | 8881784197 |
+| 12 | 2384186 | 23842 | 27 | 2220446049250 | 22204460493 |
+| 13 | 5960464 | 59605 | 28 | 5551115123126 | 55511151231 |
+| 14 | 14901161 | 149012 | 29 | 13877787807814 | 138777878078 |
+| **15 👑** | 37252903 | 372529 | **30 👑** | 34694469519536 | 346944695195 |
 
+O prêmio continua sendo somente o da maior etapa concluída e coletada na corrida; recompensas anteriores não se somam. Morrer não tira nem concede Vitórias. Etapas normais: 2 waves × 4 inimigos; etapas locais 5, 10 e 15: apenas o chefe. Força recomendada não bloqueia a entrada.
 
+Valores de combate v0: intervalo de ataque 0,65 s; dano por golpe = Força × 0,1; inimigo normal = 0,3 × Força recomendada (3 golpes no recomendado); chefe = 3 × Força recomendada (30 golpes). Com oito inimigos normais em sequência, o alvo calculado é 15,6 s; chefe, 19,5 s. A 10× Força recomendada, inimigos normais morrem com um golpe. Claude deve confirmar no fluxo real, incluindo animações e deslocamento.
+
+Metas de playtest: 1ª vitória abaixo de 60 s; primeiro herói por volta de 3 min; primeiro rebirth entre 5–8 min; fim do Mundo 1 em 45–60 min. Ajustar tabela como conjunto após medir tempo, taxa de clear e gastos, sem alegar que o valor teórico comprova diversão ou retenção.
