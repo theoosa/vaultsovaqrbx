@@ -87,10 +87,17 @@ O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao bala
   um botão placeholder "TREINAR".
 - `Remotes.Treinar` (C → S) **não leva nenhum argumento**; pedido com argumento é rejeitado.
 
-### Save (T01) — interface que a T02 espera
-`ServerScriptService.Server.DataService` (ModuleScript) com `DataService.waitForProfile(player)`, que devolve a
-**tabela de dados do perfil** já carregada, ou `nil` se falhar. A T02 lê e escreve `Forca`, `Rebirths` e `Mundo` direto
-nessa tabela; o save da T01 grava. Até a T01 existir, o jogador tem o atributo `SemSave = true`.
+### Save (T01, implementado em 23/11)
+Detalhes completos em [[T01.3-T01.6 - Save e Dados do Jogador]].
+- **Para a UI (só leitura):** atributos no `Player` — `Forca`, `Rebirths`, `Mundo`, `Vitorias`, `EtapaMax`, `HeroiAtual`,
+  `Revives`, `SegundosJogados` (contador dos presentes), `Boost_<id>` (segundos restantes), `DadosCarregados`,
+  `EstacaoAtual`, `ForcaPorSegundo`, `SemSave`.
+- **Inventário:** `Player.Inventario.Herois.<heroId>` (BoolValue) e `Player.Inventario.Pets.<uid>` (StringValue = PetId,
+  Attribute `Equipado`).
+- **Remotes:** os 10 do Contrato já existem em `ReplicatedStorage.Remotes`; a lista fica em
+  `ReplicatedStorage.Shared.RemoteNames`. A UI manda só intenção/ID, nunca preço, saldo ou prêmio.
+- **Para os sistemas do servidor:** `DataService.waitForProfile`, `getData`, `claimOnce(player, id, apply)`,
+  `addBoost`, `boostRemaining`, `saveNow`, `replicate` e o evento `ProfileLoaded`.
 
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 - `Herois.<HeroiId>`: modelo R15 (ou HumanoidDescription) com o mesmo nome do Config.

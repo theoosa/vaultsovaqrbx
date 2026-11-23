@@ -31,10 +31,12 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
   - [x] Registrar a lista de IDs provisórios dos pets e a dependência P10.1 para os nomes finais.
   - [x] Salvar o módulo e documentar os números e o handoff em [[T01.2 - Config v0 e Handoff para Claude]].
   **Pronto quando:** o módulo central existe no place salvo e seus valores e pendências estão documentados.
-- [ ] T01.3 Criar os serviços/módulos de servidor e remotes com nomes do Contrato.
-- [ ] T01.4 Definir esquema de dados versionado: Força, Vitórias, Rebirths, EtapaMax, mundo, inventários, pets equipados, presentes/códigos resgatados e progresso do Abismo.
-- [ ] T01.5 Implementar carregamento, sessão exclusiva, tratamento de falha, autosave e salvamento no encerramento.
-- [ ] T01.6 Inicializar atributos replicados e inventários para jogador novo e dados antigos.
+- [x] T01.3 Criar os serviços/módulos de servidor e remotes com nomes do Contrato.
+- [x] T01.4 Definir esquema de dados versionado: Força, Vitórias, Rebirths, EtapaMax, mundo, inventários, pets equipados, presentes/códigos resgatados e progresso do Abismo.
+- [x] T01.5 Implementar carregamento, sessão exclusiva, tratamento de falha, autosave e salvamento no encerramento.
+- [x] T01.6 Inicializar atributos replicados e inventários para jogador novo e dados antigos.
+✅ 23/11 (Claude): implementado e testado no Studio com DataStore **simulado**. Place salvo no Team Create (versão 14), sem publicar. Detalhes em [[T01.3-T01.6 - Save e Dados do Jogador]].
+⏳ Falta só o teste com **DataStore real**, que precisa de um universo de teste separado.
 **Pronto quando:** entrar, alterar progresso, sair e voltar mantém os dados; dois servidores não sobrescrevem a mesma sessão.
 
 ### T17 · Pacotes de prompts e especificações para produção do Pedro
@@ -55,7 +57,8 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [x] T02.5 Atualizar atributo `Forca` e informar a UI quando o valor mudar.
 - [x] T02.6 Testar taxa passiva, clique, limites, rebirth/estação e tempo até marcos no Studio; registrar resultados na nota T02.
 ✅ 22/11 (Claude): implementado e verificado no Studio, place salvo (versão 8). Base 2,5/s; 100 de Força parado em 40,0 s; grupo verificado com conta real; botão de celular testado no emulador. Detalhes na nota T02.
-⏳ Fechamento final da T02 aguarda **T01.3–T01.6 (save)** e a **medição manual do Théo até 1.000**.
+✅ 23/11: o save da T01 já está ligado — a Força do treino vai para o perfil e é salva (testado com DataStore simulado).
+⏳ Fechamento final da T02 aguarda só a **medição manual do Théo até 1.000**.
 **Pronto quando:** oito verificações do [[T02 - Fórmula de Treino e Handoff para Claude]] passam no Studio, sem ganho forjado ou fora da estação, e os tempos de progressão ficam dentro das metas ou têm ajuste justificado.
 
 ### T03 · Rebirth

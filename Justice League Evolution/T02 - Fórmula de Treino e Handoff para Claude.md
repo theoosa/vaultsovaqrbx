@@ -201,5 +201,6 @@ Histórico (config antiga, 1,5/s): medição automática do Claude, pedidos no l
   curva, o equilíbrio entre mundos **não está validado**.
 
 ## Estado da tarefa
-**T02: implementada e verificada, PENDENTE da T01.** Para fechar faltam o save oficial da T01 (verificação 10) e a
-medição oficial do Théo até 1.000 com a config de 2,5/s.
+**T02: implementada e verificada.** A integração com o save oficial da T01 foi feita em 23/11: a Força do treino é a
+mesma do perfil (7,18 = 7,18) e vai para o save; sair e voltar mantém a Força (testado com DataStore simulado; ver
+[[T01.3-T01.6 - Save e Dados do Jogador]]). Para fechar falta só a medição oficial do Théo até 1.000 com 2,5/s.
