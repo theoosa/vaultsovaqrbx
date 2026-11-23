@@ -200,6 +200,11 @@ Histórico (config antiga, 1,5/s): medição automática do Claude, pedidos no l
 - **Mundo 2 a 2,5× vs. curva das etapas:** o Design usa Força recomendada ×3 por etapa. Enquanto a T05 não fechar a
   curva, o equilíbrio entre mundos **não está validado**.
 
+> ⚠️ **23/11 — rebalanceamento:** o multiplicador de rebirth passou de `1 + rebirths` para **×3 por rebirth**
+> (1, 3, 9…). Os testes 7 e 8 acima foram medidos com a regra antiga (12/s e 30/s). Com a regra nova, medido em Play:
+> **1 rebirth na estação 4× = 30/s** e **Mundo 2 = 75/s**. O 1º rebirth agora exige 110 de Força (**44 s** parado).
+> A medição do Théo "até 1.000" perdeu o sentido como marco do 1º rebirth; vale medir o tempo até o 1º rebirth (110).
+
 ## Estado da tarefa
 **T02: implementada e verificada.** A integração com o save oficial da T01 foi feita em 23/11: a Força do treino é a
 mesma do perfil (7,18 = 7,18) e vai para o save; sair e voltar mantém a Força (testado com DataStore simulado; ver
