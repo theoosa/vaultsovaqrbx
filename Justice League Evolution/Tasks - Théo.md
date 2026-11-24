@@ -62,11 +62,11 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** oito verificações do [[T02 - Fórmula de Treino e Handoff para Claude]] passam no Studio, sem ganho forjado ou fora da estação, e os tempos de progressão ficam dentro das metas ou têm ajuste justificado.
 
 ### T03 · Rebirth
-- [ ] T03.1 Validar requisito e pedido no servidor.
-- [ ] T03.2 Zerar Força e aplicar multiplicador permanente conforme Config.
-- [ ] T03.3 Liberar estação e slots de pet correspondentes.
-- [ ] T03.4 Liberar acesso ao Mundo 2 conforme regra aprovada.
-- [ ] T03.5 Persistir resultado e emitir confirmação para HUD/toast.
+- [x] T03.1 Validar requisito e pedido no servidor.
+- [x] T03.2 Zerar Força e aplicar multiplicador permanente conforme Config.
+- [x] T03.3 Liberar estação e slots de pet correspondentes.
+- [x] T03.4 Liberar acesso ao Mundo 2 conforme regra aprovada.
+- [x] T03.5 Persistir resultado e emitir confirmação para HUD/toast.
 **Pronto quando:** rebirth válido aplica todas as mudanças uma vez; inválido não altera dados.
 
 ### T04 · Combate e sensação de impacto
