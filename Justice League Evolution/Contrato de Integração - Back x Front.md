@@ -1,7 +1,7 @@
 ---
 tipo: documentacao-tecnica
 projeto: Justice League Evolution
-atualizado_em: 2026-11-22
+atualizado_em: 2026-11-23
 status: adotado
 tags: [roblox, justice-league-evolution, integracao, codigo, ui, mapa, sistema-solar/lua, orbita/p7]
 orbita: lua
@@ -98,6 +98,71 @@ Detalhes completos em [[T01.3-T01.6 - Save e Dados do Jogador]].
   `ReplicatedStorage.Shared.RemoteNames`. A UI manda só intenção/ID, nunca preço, saldo ou prêmio.
 - **Para os sistemas do servidor:** `DataService.waitForProfile`, `getData`, `claimOnce(player, id, apply)`,
   `addBoost`, `boostRemaining`, `saveNow`, `replicate` e o evento `ProfileLoaded`.
+
+### Rebirth (T03, implementado em 23/11)
+O cliente só manda `Remotes.Rebirth` **sem argumentos** (pedido com argumento é recusado). O servidor valida tudo no
+perfil e responde por atributos no `Player` + toast em `Notificar`. Os atributos são **só para exibir**: o servidor
+nunca lê de volta, e todos são derivados do Config + `Rebirths`/`EtapaMax` do perfil (nada disso é salvo à parte).
+
+**Atributos novos da T03** (publicados por `ServerScriptService.Server.RebirthService`):
+
+| Atributo | Tipo | Significado | Origem | Atualiza quando |
+|---|---|---|---|---|
+| `RebirthRequisito` | number | Força necessária para o **próximo** rebirth (R0 → 110, R1 → 440, R2 → 1.760…) | `Config.Rebirth`: `FirstRequiredStrength × RequirementGrowth^Rebirths` | perfil carregado; rebirth feito; `refreshProgression` (T05) |
+| `MultRebirth` | number | Multiplicador de treino **atual** dado pelos rebirths (1, 3, 9, 27…) | `TrainingFormula.rebirthMultiplier` (mesma fórmula do treino, `Config.Rebirth.TrainingMultiplier`) | idem |
+| `MultRebirthProximo` | number | Multiplicador que o jogador **terá depois** do próximo rebirth (para a tela de confirmação: "×3 → ×9") | mesma fórmula com `Rebirths + 1` | idem |
+| `SlotsPet` | number | Quantos pets podem ficar equipados agora (1; 2 a partir do R2; 3 a partir do R5) | `RebirthRules.petSlots` (`Config.Pets.BaseSlots` + `BonusSlotsByRebirth`) — a mesma regra que o save e a T09 usam | idem |
+| `ProximaEstacaoRebirths` | number | Rebirths exigidos pela próxima estação ainda bloqueada (1, 2, 3, 5, 7). **0 = todas liberadas** | `Config.Training.Stations[].MinRebirths` (a estação de grupo não entra) | idem |
+| `ProximaEstacaoMult` | number | Multiplicador dessa próxima estação (4, 10, 20, 35, 50). **0 = todas liberadas** | `Config.Training.Stations[].Multiplier` | idem |
+| `Mundo2Liberado` | boolean | Metrópolis acessível: `Rebirths >= 1` **e** `EtapaMax >= 15`, em qualquer ordem | `RebirthRules.canAccessWorld` com `Config.Worlds.ByNumber[2].Unlock` | idem (o código publica `Mundo<n>Liberado` para cada mundo n ≥ 2; no lançamento só existe o 2) |
+
+Os atributos que já existiam continuam iguais (`Forca`, `Rebirths`, `Mundo`, `EtapaMax`…). Depois de um rebirth,
+todos atualizam **na hora**, no mesmo passo do servidor: `Forca = 0`, `Rebirths + 1`, os sete acima, `EstacaoAtual`,
+`ForcaPorSegundo` e `MultTotal`.
+
+**`MultTotal` (já estava no Contrato) — o que o código publica hoje:**
+- `MultTotal = Rebirth × Herói × Pets × Boost` (`TrainingFormula.playerMultiplier`). **Não inclui o Mundo nem a
+  Estação.** Publicado pelo `TrainingServer` quando o perfil carrega, a cada 0,25 s (`AttributePublishInterval`) e na hora
+  depois de um rebirth.
+- Hoje Herói, Pets e Boost de treino valem 1 (T07/T09 ainda não fornecem esses fatores), então na prática
+  `MultTotal = MultRebirth` até essas tasks entrarem. O boost de presente atual (2× Vitórias) não é de treino e não entra.
+
+**`ForcaPorSegundo` — taxa efetiva de treino:** Força por segundo que o jogador ganha **agora**, parado, com todos os
+fatores: `Base × Mundo × Estação × Rebirth × Herói × Pets × Boost`. Vale **0 fora de uma estação válida**. Um clique aceito
+vale `ForcaPorSegundo × 0,25`. Mesma frequência de publicação do `MultTotal`.
+
+> ⚠️ **Divergência para decidir (código e fórmula não foram alterados):**
+> 1. Nenhum HUD real consome `MultTotal` ainda: o `StarterGui.HUD` do Pedro (P04) não existe no place, e o único
+>    consumidor de atributos hoje é o `DevHUD_Provisorio` (só Studio), que lê `ForcaPorSegundo` e não lê `MultTotal`.
+>    Este Contrato só dizia "HUD ("x24")", sem definir os fatores. Se o "x" do HUD deve mostrar o ganho do lugar onde o
+>    jogador está (com Estação e Mundo), `MultTotal` hoje **não** é isso; a alternativa é a HUD mostrar
+>    `ForcaPorSegundo` para esse caso. Decidir antes da P04 ligar o HUD.
+> 2. Como `ForcaPorSegundo` é 0 fora da estação, um HUD que mostre "+X/s" sempre visível vai mostrar 0 no lobby.
+
+**Tela de Rebirth (P04) — o que mostrar com esses dados:** Força atual / `RebirthRequisito`; antes de confirmar,
+"a Força volta a 0; Vitórias, heróis, pets e etapas continuam" e `×MultRebirth → ×MultRebirthProximo`; próximo objetivo
+com `ProximaEstacaoMult`/`ProximaEstacaoRebirths`. O botão só envia o pedido; quem decide é o servidor. Área de toque
+grande (celular).
+
+### Toasts — `Remotes.Notificar` (S → C)
+Payload: `{ texto: string, tipo: string }`. A UI (`StarterGui.Notificacoes`) só exibe `texto`, com a cor/ícone do
+`tipo`; o servidor já manda o texto pronto em português, com os números vindos do Config. Um rebirth pode gerar vários
+toasts seguidos (sucesso + desbloqueios), então a tela deve empilhar ou enfileirar.
+
+| `tipo` | Quando a T03 usa | Exemplo real (testado no Studio) |
+|---|---|---|
+| `sucesso` | Rebirth feito | "🔁 REBIRTH 1! Treino agora ×3 (antes ×1). Vitórias, heróis, pets e etapas continuam. Próximo rebirth: 440 de Força." |
+| `desbloqueio` | Estação, slot de pet ou mundo liberado (o de mundo sai **uma vez só**, quando passa de bloqueado para liberado; não repete em reconexão nem em outro rebirth) | "🏋️ Nova estação liberada: 4× de treino!" · "🐾 Novo slot de pet! Agora você pode equipar 2 pets." · "🌆 Metrópolis liberada! Use o portal no lobby para entrar." |
+| `aviso` | Força insuficiente; ou rebirth feito, mas o save imediato falhou (o autosave tenta de novo) | "Você precisa de 440 de Força para o Rebirth 2. Faltam 440." · "Rebirth aplicado. Não deu para salvar agora; o jogo tenta salvar de novo automaticamente." |
+| `erro` | Perfil ainda carregando / não confiável; valores do perfil inválidos | "Seu progresso ainda está carregando. Tente de novo em instantes." · "Não foi possível fazer o rebirth agora. Seu progresso está seguro." |
+| `info` | Pedido chegou enquanto outro rebirth ainda está sendo processado | "Seu rebirth já está sendo processado." |
+
+Pedidos acima do limite (1 por segundo) e pedidos com argumentos são descartados **sem toast**. Outros sistemas podem
+usar os mesmos cinco `tipo` (ou acrescentar um novo, registrando aqui).
+
+**API do servidor para outras tasks:** `RebirthService.canAccessWorld(player, mundo)` (portal do Mundo 2),
+`RebirthService.refreshProgression(player)` (a T05 chama depois de subir `EtapaMax`; publica `Mundo2Liberado` e
+notifica a liberação) e `RebirthService.petSlots(player)` (T09).
 
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 - `Herois.<HeroiId>`: modelo R15 (ou HumanoidDescription) com o mesmo nome do Config.
