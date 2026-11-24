@@ -22,7 +22,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 ## Domingo 22/11 — linguagem visual
 
 ### P01 · Guia visual e preparação
-- [ ] P01.1 Definir paleta, fontes, materiais, ícones e regras de silhueta da DC.
+- [x] P01.1 Definir paleta, fontes, materiais, ícones e regras de silhueta da DC.
 - [ ] P01.2 Definir estilo consistente para UI, mapas, heróis, inimigos e pets.
 - [ ] P01.3 Conferir legibilidade, desempenho móvel e classificação para todas as idades.
 - [ ] P01.4 Registrar referências e checklist visual para aplicar em cada ativo.
