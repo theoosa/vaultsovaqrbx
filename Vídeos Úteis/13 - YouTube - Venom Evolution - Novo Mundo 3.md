@@ -5,13 +5,13 @@ duracao: "53:00 (player; transcrição até 52:47)"
 estudado_em: 2026-11-25
 projeto: Justice League Evolution
 idioma-faixa: português
-transcricao: reconhecimento de fala do YouTube; conferida integralmente
+transcricao: reconhecimento de fala do YouTube; analisada por trechos relevantes e timestamps
 tags: [roblox, venom-evolution, progressao, mundos, incremental]
 ---
 
 # Evoluí para ganhar o novo mundo — Venom Evolution
 
-Transcrição automática completa conferida em português. O vídeo começa com Mundos 1 e 2 já concluídos; documenta progressão avançada, não onboarding. Evento, presentes, missões, boosts e estações pagas tornam os saldos inadequados como economia orgânica. Resumo com timestamps, sem copiar a transcrição literal.
+Transcrição automática em português analisada por trechos relevantes com timestamps. O vídeo começa com Mundos 1 e 2 já concluídos; documenta progressão avançada, não onboarding. Evento, presentes, missões, boosts e estações pagas tornam os saldos inadequados como economia orgânica. Resumo com timestamps, sem copiar a transcrição literal.
 
 - **00:00–03:28:** anuncia Mundo 3; evento, roleta e presentes dão poder, Vitórias ou baús. O criador diz ter zerado Mundos 1 e 2.
 - **04:12–04:57:** aparecem esteiras 8×/10× e requisito de 22 evoluções; são bônus de estação, não fórmula de herói.

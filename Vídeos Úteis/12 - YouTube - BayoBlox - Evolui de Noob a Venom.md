@@ -6,13 +6,13 @@ duracao: "40:08"
 estudado_em: 2026-11-25
 projeto: Justice League Evolution
 idioma-faixa: inglês (dublagem automática)
-transcricao: reconhecimento de fala do YouTube; conferida integralmente
+transcricao: reconhecimento de fala do YouTube; analisada por trechos relevantes e timestamps
 tags: [roblox, venom-evolution, progressao, incremental]
 ---
 
 # BayoBlox — Evolui de Noob a Venom no Roblox
 
-Conferi a transcrição automática completa com timestamps. A faixa está em inglês por dublagem; nomes e números podem conter erros. Esta nota resume, sem reproduzir a transcrição. Recompensas, poções e boosts ativos impedem tratar os números como economia-base.
+Extraí a transcrição automática e analisei os trechos relevantes com timestamps. A faixa está em inglês por dublagem; nomes e números podem conter erros. Esta nota resume, sem reproduzir a transcrição. Recompensas, poções e boosts ativos impedem tratar os números como economia-base.
 
 - **00:00–01:17:** começa como noob; treino aponta a próxima meta e a forma muda visualmente por volta dos níveis 5 e 12. A primeira luta vem logo depois do marco visual.
 - **01:17–02:27:** evolução combina nível e Vitórias. Em 02:17, o narrador diz que faltam 10 níveis e 40 Vitórias.
