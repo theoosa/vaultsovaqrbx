@@ -121,6 +121,11 @@ Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25
 - Compra é reivindicada uma vez por ID (`DataService.claimOnce`); depois de compra/equipamento, perfil e multiplicador são replicados e `DataService.saveNow` tenta persistir. O cooldown vem de `Config.Heroes.RequestCooldownSeconds` (0,35 s nesta implementação).
 - O multiplicador de treino vem de `Config.Heroes.ById[HeroiAtual].StrengthMultiplier`; o servidor atualiza `HeroiMultiplicador`, `MultTotal` e `ForcaPorSegundo` via `PlayerState`. Força e dano de combate não são multiplicados por herói.
 - Place ainda sem modelos de heróis P05 em `ReplicatedStorage.Assets`; a troca visual do avatar e reconexão precisam de integração/playtest. Não tratar esta nota como task concluída.
+- **Atualização 25/11 (v55):** servidor testado em Play (compra, ordem, duplicata, spam, treino, persistência simulada).
+  **A etapa NÃO bloqueia compra** (só saldo, ordem no mundo, mundo liberado e `Available`). Os 24 heróis estão disponíveis
+  (Metrópolis 40× → 500×). **Para a loja do Pedro (`LojaHeroisController`):** a linha 57 ainda pinta o preço de cinza por
+  `etapa >= RequiredStage - 1` (tirar essa condição), e o multiplicador usa `%.1f` (×500 aparece "x500.0"; ×1.5 precisa de
+  1 casa, inteiros sem casa). Modelos P05 continuam no formato `Herois.<HeroiId>` descrito abaixo, para fechar a T07.3.
 
 ### Zonas de treino (T02, implementado em 22/11)
 - A `Zona` de cada estação é uma **Part invisível** (`Anchored`, `CanCollide = false`) que cobre a área onde o jogador

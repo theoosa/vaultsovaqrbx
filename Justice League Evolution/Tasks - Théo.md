@@ -151,23 +151,28 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 ### T07 · Personagens jogáveis
 **Depende de:** T05 (Vitórias de verdade para comprar); T07.3 depende dos modelos P05 do Pedro
 **Destrava:** multiplicador de herói no treino, T11, T13
-- [ ] T07.1 Revisar e aplicar a curva de multiplicadores de Gotham e validar a continuidade para Metrópolis; painel atual em [[T07.1 - Catálogo de Heróis]].
+- [x] T07.1 Revisar e aplicar a curva de multiplicadores de Gotham e validar a continuidade para Metrópolis; painel atual em [[T07.1 - Catálogo de Heróis]].
+  ✅ 25/11 (Théo → Claude, v55): **painel de Metrópolis aplicado** (40× → 500×, preços do painel, todos disponíveis); 24 heróis conferidos, mult sempre crescente (32× → 40× na virada). Ver [[T07 - Heróis - Execução 25-11]].
   ✅ 25/11 (Claude): `MultiplierGrowthFactor = 1.08` aplicado no Config; 24 heróis 1–24, valores conferidos (1,08 / 2,52 / 2,72 / 6,34), catálogo sem mudança; treino com herói equipado testado (2,5 → 2,70 → 2,916/s, sem acumular); combate não recebe o bônus. Place versão 37, sem publicar. Ver [[T07.1 - Catálogo de Heróis]].
   🟡 25/11: os novos estudos e o painel de Gotham foram registrados; ainda não aplicados. Config v37 segue com 1,08^GlobalOrder. T07.1 reaberta até aplicar a curva e impedir queda ao entrar em Metrópolis.
   🟡 25/11 (Claude, v43): **painel de Gotham aplicado** (preços e multiplicadores 1,5× … 32×; 1,08ⁿ removido) e testado: compra dos 12, equipar, treino = 2,5 × mult, sem acumular, combate inalterado. Metrópolis fica no catálogo **indisponível** (não compra, "Em breve"), então hoje não há queda ao entrar no Mundo 2. **Falta:** valores de Metrópolis que continuem acima de 32× para fechar a continuidade. Ver [[T07.1 - Catálogo de Heróis]].
   🟡 25/11 (Claude, v44): **Robin grátis** (0 Vitórias, liberado após a 1ª vitória), testado. Nenhum outro valor mudou; o painel de Metrópolis ainda **não** foi aplicado (decisão do Théo), então a T07.1 segue aberta.
   ✅ 25/11 (Théo → Claude, v45): **herói não é bloqueado por etapa**; trava removida no HeroService e na galeria, testada (compra com EtapaMax 0). Loja do Pedro ainda usa a etapa no botão (aviso no Contrato).
-- [ ] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
+- [x] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
+  ✅ 25/11 (Claude, v55): testado no Play pelo remote: sucesso, ordem, duplicata, reequipar grátis, mundo fechado, ID/payload inválido, spam 20× (cobrou 1×), sem saldo; os 12 de Metrópolis cobraram exatamente o painel.
   🟡 25/11: implementado em `Server.HeroService`: lê somente o ID do remote, valida perfil/mundo/etapa/ordem/saldo, limita frequência, cobra uma vez e equipa. Playtest ainda pendente.
 - [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
   🟡 Equipamento lógico implementado junto da compra; troca de aparência bloqueada: `ReplicatedStorage.Assets` ainda não contém modelos de heróis P05.
   🟡 25/11 (Claude): **galeria provisória** (24 bonecos cinza nos lobbies, placa com ×mult/preço/etapa e prompt E que compra/equipa pelo `HeroService`) testada no Play; v39. A troca de aparência continua aguardando P05. Ver [[T07 - Heróis - Execução 25-11]].
-- [ ] T07.4 Replicar `HeroiAtual` e multiplicador ao treino.
+- [x] T07.4 Replicar `HeroiAtual` e multiplicador ao treino.
+  ✅ 25/11 (Claude, v55): treino = base × mult do equipado (Robin 9,375 · Supergirl 250 · Batman Darkest 3.125/s na base 6,25), sem somar; combate sem bônus (Força 100 + Batman 32× → dano 10).
   🟡 Serviço publica `HeroiAtual`, `HeroiMultiplicador`, inventário e recalcula `ForcaPorSegundo`/`MultTotal`; falta validar em Play.
-- [ ] T07.5 Persistir posse e herói equipado.
+- [x] T07.5 Persistir posse e herói equipado.
+  ✅ 25/11 (Claude, v55): `saveNow` + saída/volta simulada (DataStore simulado): 24 heróis, `HeroiAtual` e saldo iguais; recompra depois da volta não cobrou. Falta repetir no DataStore real (universo de teste).
   🟡 Usa `DataService.claimOnce` na compra e `saveNow` após compra/equipamento; reconexão/save ainda não testados nesta execução.
 🟡 25/11 (Codex): serviço e bootstrap adicionados ao place aberto; cooldown de pedido configurado em `Config.Heroes.RequestCooldownSeconds = 0.35`. O Studio desconectou durante a conferência final; save/Team Create não confirmado. Nenhuma caixa de validação/playtest foi marcada.
-⏳ Aguardando P05 para o avatar visual. Próximo passo da task: playtest de compra/ordem/saldo/duplicidade, reentrada e impacto do multiplicador no treino; integrar a troca visual quando os modelos chegarem.
+🟡 25/11 (Claude, v55): **T07.1, T07.2, T07.4 e T07.5 fechadas; T07 continua aberta só pela T07.3** (troca de avatar: nenhum modelo P05 de herói no place). Loja do Pedro ainda tem trava visual por etapa e `%.1f` (Théo: não mexer; aviso no Contrato).
+⏳ Aguardando P05 para o avatar visual. Próximo passo da task (histórico): playtest de compra/ordem/saldo/duplicidade, reentrada e impacto do multiplicador no treino; integrar a troca visual quando os modelos chegarem.
 **Pronto quando:** comprar, equipar, reentrar e treinar mantém posse, avatar e multiplicador corretos.
 
 ### T09 · Pets
