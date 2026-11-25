@@ -52,7 +52,7 @@ replicados).
 | `EquiparPet` | C → S | petId, bool | |
 | `PegarVitorias` | C → S | — | pad da etapa (o servidor confere se a etapa foi limpa). **Implementado (T05, 25/11):** pedido com argumento é recusado; limite de 1 a cada 0,5 s; só paga com a etapa limpa e o personagem em cima do `PadVitorias` (pisar no pad também paga) |
 | `EtapaEstado` | S → C | ver "Etapas (T05)" | **novo (T05, 25/11):** estado da corrida e dos inimigos, enviado **só ao dono** |
-| `Atacar` | C → S | — | **novo (T04, 25/11):** ataque manual. Pedido com argumento é recusado; o servidor aceita no máximo 1 a cada 0,25 s. O auto-ataque não usa remote |
+| `Atacar` | C → S | — | **novo (T04, 25/11):** ataque manual. Pedido com argumento é recusado; o servidor aceita no máximo 1 a cada 0,25 s (`ManualAttackMinIntervalSeconds`, provisório). O auto-ataque não usa remote |
 | `AtaqueAcerto` | S → C | {canal, combo, ganho, alvos = {{id, dano, vida, derrotado}}} | **novo (T04, 25/11):** feedback de um ataque que acertou, **só ao dono** (números de dano, flash, combo) |
 | `Notificar` | S → C | {texto, tipo} | toast: "Etapa 5 limpa!", "Novo herói!" |
 | `ChefeVida` | S → C | {nome, vida, max} | barra de vida do chefe |
@@ -101,7 +101,7 @@ Detalhes, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
 ### Combate (T04, implementado em 25/11)
 Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25-11]].
 - **Config.Combat (provisórios aprovados pelo Théo):** `AttackIntervalSeconds = 0.65` (auto), `AttackRadius = 2`,
-  `ManualAttackMinIntervalSeconds = 0.25`, `StrengthGainPerHitEvent = 0.625`, `ComboAffectsGameplay = false`,
+  `ManualAttackMinIntervalSeconds = 0.25` (provisório; 0,65 foi medido e revertido em 25/11 até o playtest da curva inicial), `StrengthGainPerHitEvent = 0.625`, `ComboAffectsGameplay = false`,
   `DamagePerHitPerStrength = 0.1`.
 - **Servidor:** `ServerScriptService.Server.CombatService`. Auto-ataque por proximidade (alcance = `AttackRadius` +
   hitbox do inimigo, medido em 3D a partir da raiz do personagem) e ataque manual pelo `Atacar`. Todo ataque é em área,

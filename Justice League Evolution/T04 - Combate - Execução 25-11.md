@@ -289,3 +289,49 @@ cadência do auto. Não rebalanceei: é decisão do Théo (ex.: intervalo do man
 ### 10.8 Lacunas fora da T04
 Inimigos atacarem o jogador; viagem entre mundos (portal, `Mundo`, spawn do lobby de Metrópolis); Abismo (T08); toque
 no emulador; ajuste de ritmo (seção 10.5).
+
+---
+
+## 11. Ajuste do ataque manual (25/11/2026, decisão do Théo)
+**Mudança:** `Config.Combat.ManualAttackMinIntervalSeconds` **0,25 → 0,65 s**. Auto (`AttackIntervalSeconds = 0.65`) e
+`AttackRadius = 2` continuam iguais; a vida dos inimigos também.
+
+**Por quê (conta do Théo):** com 0,25 s o manual fazia 4 ataques/s, contra ~1,54/s do auto. Somando os dois canais, o ritmo
+total chegava a **~3,6× o auto sozinho** (a seção 10.5 dizia "2,6×", que era só o manual comparado ao auto). Com 0,65 s,
+cada canal faz ~1,54/s: **clicar no máximo dobra o ritmo**, e os dois canais continuam dando Força por acerto. O raio 2
+fica porque o raio 10 já acelera as etapas mesmo sem clicar (seção 10.4). Teto de segurança do servidor passou a 5 eventos/s.
+
+**Medido no Studio (v28; Força = recomendada; o bot vai à melhor posição na hora, sem caminhada; manual pedido todo frame):**
+| Encontro | Só auto | Auto + manual no limite | Estimativa do Théo |
+|---|---|---|---|
+| Etapa normal, raio 2 | **15,0 s** (24 golpes) | **7,2 s** (12 auto + 12 manual) | ~6,5 s |
+| Etapa normal, raio 10 (comparação) | 7,2 s | 3,3 s | ~3,6 s |
+| Chefe (etapa 5) | **18,9 s** (30 golpes) | **9,1 s** (15 + 15) | ~9,5 s |
+
+**Errata da 10.5:** "etapa normal só auto = 13,0 s" saiu de uma medição contaminada (21 golpes em vez de 24). A medição
+limpa dá **15,0 s**, dentro da meta de 15–20 s.
+
+**Próximo passo, se o playtest ainda achar rápido com clique:** medir `ManualAttackMinIntervalSeconds = 0.85` (decisão do Théo).
+
+---
+
+## 12. Reversão: manual volta a 0,25 s (25/11/2026, decisão do Théo)
+**Estado vigente:** `ManualAttackMinIntervalSeconds = 0.25` (**provisório**), `AttackIntervalSeconds = 0.65`, `AttackRadius = 2`,
+HP sem mudança. Place salvo no Team Create **versão 29**, sem publicar; conferido no Play (`CombatDebug config`: manual 0,25,
+teto 7 eventos/s).
+
+**Por quê:** o Théo registrou no [[Design - Core Loop e Sistemas]] a diretriz de começo fácil, intuitivo e limpo, com a
+dificuldade e o grind recompensador subindo aos poucos a partir de ~10 min. Com isso, cooldown, HP e raio passam a ser
+ajustados **junto** com a progressão e as recompensas, depois de playtests, e não isoladamente no jogo todo. O 0,65 s da
+seção 11 fica como **medição de referência**, não como valor em uso.
+
+**Tempos de referência (Força = recomendada, sem caminhada):**
+| Encontro | Só auto | Manual 0,25 no limite (em uso) | Manual 0,65 no limite (medido e revertido) |
+|---|---|---|---|
+| Etapa normal, raio 2 | **15,0 s** | 3,8 s | 7,2 s |
+| Etapa normal, raio 10 | 7,2 s | 1,8 s | 3,3 s |
+| Chefe (etapa 5) | 18,9 s | 5,2 s | 9,1 s |
+
+O valor "só auto" da etapa normal é **15,0 s** (medição limpa da seção 11); o "13,0 s" da seção 10.5 e da errata do
+Design veio de uma medição contaminada. Os tempos "no limite" supõem um jogador clicando no máximo o tempo todo; um
+jogador real clica menos, e o playtest é que vai dizer.

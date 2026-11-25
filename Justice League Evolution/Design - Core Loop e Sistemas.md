@@ -212,4 +212,48 @@ O prêmio continua sendo somente o da maior etapa concluída e coletada na corri
 
 Valores de combate v0: intervalo de ataque 0,65 s; dano por golpe = Força × 0,1; inimigo normal = 0,3 × Força recomendada (3 golpes no recomendado); chefe = 3 × Força recomendada (30 golpes). Com oito inimigos normais em sequência, o alvo calculado é 15,6 s; chefe, 19,5 s. A 10× Força recomendada, inimigos normais morrem com um golpe. Claude deve confirmar no fluxo real, incluindo animações e deslocamento.
 
+### Curva de dificuldade ✅ (Théo, 25/11)
+- **Começo fácil, intuitivo, bonito e "liso":** nos primeiros ~10 min o jogador avança sem travar, com recompensa
+  frequente e controles óbvios (viciado em 60 s, preso em 5 min — Jay #07; "early game muito rápido" — Tap #02;
+  "sempre uma recompensa a poucos minutos" — #11).
+- **Depois de ~10 min, a dificuldade sobe aos poucos:** pede grind, mas um grind que **recompensa mais** (prêmios,
+  estações, heróis e rebirths maiores), com a "parede" de verdade só no meio do jogo (Tap #02) e sem punir (Design §3:
+  morrer não tira nada).
+- Toda mudança de balanceamento (combate, etapas, treino, preços) passa por esta regra e é medida no playtest.
+  ~~O combate de 25/11 segue a regra: no auto, uma etapa no poder recomendado leva ~15 s e o clique dobra o ritmo.~~
+  (Superado: o manual voltou a 0,25 s provisório; ver a diretriz do Théo abaixo e [[T04 - Combate - Execução 25-11]] §12.)
+- ⚠️ A simulação de ritmo existente ([[T01.2 - Config v0 e Handoff para Claude]], rebalanceamento de 23/11) é anterior
+  ao combate real e não mede onde a dificuldade "vira" perto dos 10 min. Falta refazê-la com os tempos de combate medidos.
+
 Metas de playtest: 1ª vitória abaixo de 60 s; primeiro herói por volta de 3 min; primeiro rebirth entre 5–8 min; fim do Mundo 1 em 45–60 min. Ajustar tabela como conjunto após medir tempo, taxa de clear e gastos, sem alegar que o valor teórico comprova diversão ou retenção.
+
+## Diretriz registrada — ritmo inicial e comportamento básico dos inimigos (25/11)
+
+### Decisões explícitas do Théo
+
+- O início da gameplay deve ser fácil, intuitivo, bonito, suave e visualmente limpo.
+- Por volta dos primeiros 10 minutos, a dificuldade deve começar a subir gradualmente. O jogador deve sentir um desafio um pouco maior e um grind mais recompensador, sem perder a clareza do loop.
+- Os inimigos/personagens devem perceber o jogador quando ele se aproxima, ser atraídos por ele, avançar em sua direção e causar dano quando estiverem em alcance de ataque. Essa interação básica faz parte da fantasia de combate PvE desejada.
+- As referências de jogos ajudam qualitativamente: Avengers Evolution para o loop de combate próximo com auto-ataque e input manual adicional; Venom Evolution para modelo/progressão, mundos, treino e recompensas. Venom não é referência do estilo de combate. As regras exatas de JLE vêm das decisões do Théo, não de fórmulas copiadas dos vídeos.
+
+### Aplicação e limites
+
+- Tratar “por volta de 10 minutos” como início de uma curva gradual, não como uma troca brusca de dificuldade acionada por relógio. Esta é uma orientação de design; calibrar a curva usando playtests.
+- Preservar o começo acessível e manter recompensas/objetivos próximos. Depois, aumentar progressivamente a Força recomendada e o esforço de treino junto com recompensas que tornem o grind satisfatório. Usar as curvas de `Config` e medir tempo de clear, progressão de Força e Vitórias; não inventar valores finais a partir dos vídeos.
+- O combate de jogador da T04 já foi testado no place v27 com `AttackIntervalSeconds = 0.65`, intervalo manual de `0.25 s`, raio `2`, ganho `0.625` por evento acertado e combo cosmético. O relatório mediu 2–5 s ao clicar no limite. Não aumentar cooldown ou HP automaticamente: avaliar isso dentro da curva completa, preservando a facilidade inicial e comparando sessões com auto-ataque e com clique.
+- A detecção, perseguição e ataque dos inimigos não estavam implementados no relatório T04 v27; registrar como requisito futuro, ainda sem task atribuída. Não afirmar que está pronto nem alterar T04/T05 retroativamente.
+- Alcance de percepção, velocidade de perseguição, alcance/cadência/dano do ataque inimigo, comportamento de retorno e tratamento de morte ainda não têm valores definidos. Buscar as regras existentes no place/Config; se ausentes, deixar como decisões de design para uma task futura, centralizadas no Config e testadas em servidor.
+- A IA e o dano precisam respeitar a corrida individual da T05: inimigo só persegue/atinge o jogador autorizado daquela sessão; não atravessa sessões privadas nem acerta outros jogadores. Usar autoridade server-side e a arquitetura real do place.
+
+### Fontes
+
+- Decisão explícita do Théo nesta conversa, 25/11.
+- T04 - Combate - Execução 25-11: estado v27 e medições de ritmo; T05 - Etapas - Execução 25-11: corridas individuais e escopo ainda sem ataque de inimigo.
+- Vídeos Úteis/11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer): referências qualitativas e limites de uso registrados; Avengers para combate automático próximo + ataque manual, Venom apenas para progressão/modelo de jogo.
+- Design - Core Loop e Sistemas: Config v0 e metas de tempo, a calibrar em playtest.
+
+### Errata — medições reais da T04 v27 substituem a estimativa anterior
+
+Uma observação anterior dizia que o clique dobraria o ritmo e não tornaria a luta trivial. Isso era uma estimativa anterior ao teste integrado e não descreve a medição v27. A execução real mediu, sem deslocamento: etapa normal raio 2 = 13,0 s no auto e 3,8 s com clique no limite; raio 10 = 7,2 s e 1,8 s; chefe = 18,9 s e 5,2 s. Use a tabela da execução T04 v27 como evidência atual. A recomendação agora é avaliar esses tempos junto à curva dos primeiros 10 minutos antes de mudar cooldown, HP ou raio.
+
+> **Nota de Claude (25/11):** a medição limpa da etapa normal só no auto (raio 2) deu **15,0 s**, não 13,0 s (que veio de uma medição contaminada); os demais tempos acima continuam valendo. Detalhes em [[T04 - Combate - Execução 25-11]] §11–12.
