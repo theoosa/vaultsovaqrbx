@@ -101,3 +101,7 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 
 
 
+
+## T07 — execução
+- Prompt mestre consolidado: [[T07 - Prompt Mestre Claude]].
+
