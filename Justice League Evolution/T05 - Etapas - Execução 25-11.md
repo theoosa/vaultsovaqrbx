@@ -177,3 +177,11 @@ Place salvo **v49**, sem publicar.
 - Placa do pad verde vem do Config: "2x: +N Vitórias (19 R$)".
 - **Testado:** pad verde sem produto → 0; recibo simulado → +2, lobby, corrida encerrada; mesmo recibo de novo → não pagou.
   **Não testado:** a janela real de compra do Roblox (precisa do produto criado). Place salvo **v51**, sem publicar.
+
+### Produto 2x Vitórias criado (25/11)
+- Developer Product **"2x Vitórias" — ID 3736253355, 19 R$, à venda** (criado via Open Cloud depois que o Théo liberou
+  `developer-product:write`; ícone provisório "2x" em `GoblinLord/art/produtos/2x_vitorias.png` — o Pedro pode trocar).
+  `Config.Products.DoubleWins.ProductId` atualizado.
+- Janela de compra sem resposta expira em 60 s (`Config.Stages.Run.RobuxPromptTimeoutSeconds`), para o pad amarelo não travar.
+- **Testado no Play:** pisar no pad verde abriu a compra do Roblox (1 vez); pisar no amarelo com a janela aberta não pagou.
+  **Não testado:** clicar em "Comprar" na janela (é do Théo; no Studio a compra é de teste, sem cobrar). Place salvo **v53**.
