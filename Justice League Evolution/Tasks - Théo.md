@@ -34,13 +34,19 @@ testar. Para isso não se repetir:
 ## Mapa de dependências
 ```text
 T01 ✅ → T02 ✅ → T03 ✅
-T17 (prompts) ─────────────→ Pedro P05/P06/P10 → modelos para T05/T06/T07/T09
+T17 🟢 alinhada pelo Théo (25/11), fora da fila imediata → Pedro P05/P06/P10 → modelos para T06/T07/T09
 T02 + T03 → T05 etapas/inimigos → T04 combate → T06 animações → T08 Abismo
                    ├→ T07 heróis ─┐
                    └→ T09 pets ───┴→ T10 recompensas → T11 monetização → T12 analytics → T15 admin
 T16.1–T16.2 (decisão, cedo) ……… T16.3–T16.4 depois do loop jogável
 Tudo → T13 playtest/build → T14 publicação
 ```
+
+## Estado atual — 25/11/2026
+- **T17:** Théo confirma que está alinhada; não repetir nem manter como próxima execução. As dependências de modelos P05 ainda precisam ser conferidas no place quando a troca visual de herói for fechada.
+- **T05:** concluída e integrada com T04; relatório em [[T05 - Etapas - Execução 25-11]].
+- **T04:** ligada, place v29 informado por Théo; manual 0,25 s, auto 0,65 s, raio 2. Som/animação e toque seguem pendentes; ver [[T04 - Combate - Execução 25-11]].
+- **Próxima pela dependência:** T07 — Heróis jogáveis. Depois, T09; T06 exige o avanço das entregas de animação/modelos conforme a seção de dependências.
 
 ## Fase 0 — Fundação ✅
 Base que tudo usa: dados, Força e rebirth.
@@ -102,6 +108,7 @@ Primeiro o que bloqueia outra pessoa ou outra task: prompts para o Pedro gerar o
 - [ ] T17.3 Escrever prompts para famílias de inimigos e os seis chefes, com variações legíveis por mundo/etapa.
 - [ ] T17.4 Escrever prompts dos dez pets após Pedro definir e registrar a lista de espécies em P10.1.
 - [ ] T17.5 Entregar para Pedro pacote com prompt, referência, nome de arquivo/ID, rig, escala e checklist de importação por ativo.
+🟢 25/11 — Théo confirma que a T17 está alinhada e pede para tirá-la da fila imediata. Não reabrir como próxima task. Os itens acima ficam preservados como histórico/checklist; isso não comprova que os modelos P05/P06/P10 já foram entregues no place.
 **Pronto quando:** Pedro consegue gerar cada ativo sem adivinhar estilo, nome, rig ou destino; listas e IDs batem com Config e Contrato.
 
 ## Fase 2 — Loop jogável (treinar → lutar → Vitórias → gastar)
@@ -144,11 +151,17 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 ### T07 · Personagens jogáveis
 **Depende de:** T05 (Vitórias de verdade para comprar); T07.3 depende dos modelos P05 do Pedro
 **Destrava:** multiplicador de herói no treino, T11, T13
-- [ ] T07.1 Configurar catálogo, ordem, custo e multiplicador para os 24 heróis.
+- [x] T07.1 Configurar catálogo, ordem, custo e multiplicador para os 24 heróis. (Config já existente, conferido no place: 24 IDs, ordem por mundo, preço/requisito e multiplicador derivados do ranking.)
 - [ ] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
+  🟡 25/11: implementado em `Server.HeroService`: lê somente o ID do remote, valida perfil/mundo/etapa/ordem/saldo, limita frequência, cobra uma vez e equipa. Playtest ainda pendente.
 - [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
+  🟡 Equipamento lógico implementado junto da compra; troca de aparência bloqueada: `ReplicatedStorage.Assets` ainda não contém modelos de heróis P05.
 - [ ] T07.4 Replicar `HeroiAtual` e multiplicador ao treino.
+  🟡 Serviço publica `HeroiAtual`, `HeroiMultiplicador`, inventário e recalcula `ForcaPorSegundo`/`MultTotal`; falta validar em Play.
 - [ ] T07.5 Persistir posse e herói equipado.
+  🟡 Usa `DataService.claimOnce` na compra e `saveNow` após compra/equipamento; reconexão/save ainda não testados nesta execução.
+🟡 25/11 (Codex): serviço e bootstrap adicionados ao place aberto; cooldown de pedido configurado em `Config.Heroes.RequestCooldownSeconds = 0.35`. O Studio desconectou durante a conferência final; save/Team Create não confirmado. Nenhuma caixa de validação/playtest foi marcada.
+⏳ Aguardando P05 para o avatar visual. Próximo passo da task: playtest de compra/ordem/saldo/duplicidade, reentrada e impacto do multiplicador no treino; integrar a troca visual quando os modelos chegarem.
 **Pronto quando:** comprar, equipar, reentrar e treinar mantém posse, avatar e multiplicador corretos.
 
 ### T09 · Pets

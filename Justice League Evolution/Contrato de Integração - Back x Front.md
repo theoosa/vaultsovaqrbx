@@ -1,7 +1,7 @@
 ---
 tipo: documentacao-tecnica
 projeto: Justice League Evolution
-atualizado_em: 2026-11-23
+atualizado_em: 2026-11-25
 status: adotado
 tags: [roblox, justice-league-evolution, integracao, codigo, ui, mapa, sistema-solar/lua, orbita/p7]
 orbita: lua
@@ -36,6 +36,7 @@ IDs de etapa são globais: Etapa01–Etapa15 em Gotham e Etapa16–Etapa30 em Me
 | `Mundo` | number | 1 | portal, HUD |
 | `EtapaMax` | number | 7 | mapa (muros já vencidos), rebirth |
 | `HeroiAtual` | string | "Batman" | botão da loja "Equipado" |
+| `HeroiMultiplicador` | number | 1.1 | multiplicador do herói atual aplicado ao treino (T07) |
 | `MultTotal` | number | 24 | HUD ("x24") |
 
 Heróis e pets possuídos: `Player.Inventario.Herois` e `Player.Inventario.Pets` (Folders com BoolValue/StringValue,
@@ -46,7 +47,7 @@ replicados).
 |---|---|---|---|
 | `Treinar` | C → S | — | clique de treino (o servidor limita a taxa) |
 | `Rebirth` | C → S | — | pede o rebirth; o servidor valida |
-| `ComprarHeroi` | C → S | heroiId | compra/equipa |
+| `ComprarHeroi` | C → S | heroiId | compra/equipa; o servidor valida e lê preço/requisitos do Config |
 | `AbrirOvo` | C → S | ovoId, qtd | abre ovo(s); a resposta vem em `ResultadoOvo` |
 | `ResultadoOvo` | S → C | {petId, raridade} | a UI roda a animação de suspense |
 | `EquiparPet` | C → S | petId, bool | |
@@ -113,6 +114,12 @@ Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25
 - **Feedback para a UI do Pedro:** `AtaqueAcerto` traz `combo` (só visual, sem efeito no jogo), `ganho` e os `alvos`
   atingidos. Hoje o `CombatClient` mostra número de dano, flash de 0,08 s e "COMBO xN"; o P04/T06 podem substituir.
 
+### Heróis (T07, implementação de servidor em 25/11; Play pendente)
+- `ComprarHeroi:FireServer(heroId)` recebe somente o ID do Config. Se o jogador já possui o herói, o pedido equipa sem custo; caso contrário, o servidor valida perfil carregado, mundo/etapa, compra sequencial dentro do mundo e saldo de Vitórias antes de descontar e equipar.
+- Compra é reivindicada uma vez por ID (`DataService.claimOnce`); depois de compra/equipamento, perfil e multiplicador são replicados e `DataService.saveNow` tenta persistir. O cooldown vem de `Config.Heroes.RequestCooldownSeconds` (0,35 s nesta implementação).
+- O multiplicador de treino vem de `Config.Heroes.ById[HeroiAtual].StrengthMultiplier`; o servidor atualiza `HeroiMultiplicador`, `MultTotal` e `ForcaPorSegundo` via `PlayerState`. Força e dano de combate não são multiplicados por herói.
+- Place ainda sem modelos de heróis P05 em `ReplicatedStorage.Assets`; a troca visual do avatar e reconexão precisam de integração/playtest. Não tratar esta nota como task concluída.
+
 ### Zonas de treino (T02, implementado em 22/11)
 - A `Zona` de cada estação é uma **Part invisível** (`Anchored`, `CanCollide = false`) que cobre a área onde o jogador
   fica para treinar. Precisa ter:
@@ -130,7 +137,7 @@ Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25
 
 ### Save (T01, implementado em 23/11)
 Detalhes completos em [[T01.3-T01.6 - Save e Dados do Jogador]].
-- **Para a UI (só leitura):** atributos no `Player` — `Forca`, `Rebirths`, `Mundo`, `Vitorias`, `EtapaMax`, `HeroiAtual`,
+- **Para a UI (só leitura):** atributos no `Player` — `Forca`, `Rebirths`, `Mundo`, `Vitorias`, `EtapaMax`, `HeroiAtual`, `HeroiMultiplicador`,
   `Revives`, `SegundosJogados` (contador dos presentes), `Boost_<id>` (segundos restantes), `DadosCarregados`,
   `EstacaoAtual`, `ForcaPorSegundo`, `SemSave`.
 - **Inventário:** `Player.Inventario.Herois.<heroId>` (BoolValue) e `Player.Inventario.Pets.<uid>` (StringValue = PetId,
@@ -165,8 +172,8 @@ todos atualizam **na hora**, no mesmo passo do servidor: `Forca = 0`, `Rebirths 
 - `MultTotal = Rebirth × Herói × Pets × Boost` (`TrainingFormula.playerMultiplier`). **Não inclui o Mundo nem a
   Estação.** Publicado pelo `TrainingServer` quando o perfil carrega, a cada 0,25 s (`AttributePublishInterval`) e na hora
   depois de um rebirth.
-- Hoje Herói, Pets e Boost de treino valem 1 (T07/T09 ainda não fornecem esses fatores), então na prática
-  `MultTotal = MultRebirth` até essas tasks entrarem. O boost de presente atual (2× Vitórias) não é de treino e não entra.
+- **T07 em implementação (25/11):** `HeroService` deriva o multiplicador do herói equipado pelo Config e o publica como `HeroiMultiplicador`; o treino recebe a mudança via `PlayerState.changed`. A validação em Play ainda está pendente.
+- Pets permanecem neutros (T09 ainda não foi implementada). O boost de presente atual (2× Vitórias) não é de treino e não entra.
 
 **`ForcaPorSegundo` — taxa efetiva de treino:** Força por segundo que o jogador ganha **agora**, parado, com todos os
 fatores: `Base × Mundo × Estação × Rebirth × Herói × Pets × Boost`. Vale **0 fora de uma estação válida**. Um clique aceito
