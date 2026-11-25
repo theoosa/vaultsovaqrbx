@@ -9,6 +9,7 @@ aliases: [T04 Combate, Combate Justice League Evolution]
 
 # T04 — Combate e sensação de impacto
 
+> **Regra atual (25/11/2026):** instruções antigas sobre combo nesta nota são históricas e estão supersedidas. Não há combo: uma animação de ataque por personagem repete a cada golpe, sem sequência, contador, pitch progressivo ou variação de dano. Ver [[T04 - Combate - Execução 25-11#14. Correção de escopo: sem combo; ataque único repetido]].
 Hub: [[Projeto - Justice League Evolution]] · [[Tasks - Théo]] · [[Design - Core Loop e Sistemas]] · [[Contrato de Integração - Back x Front]]
 
 ## Memória de pesquisa e decisões do projeto

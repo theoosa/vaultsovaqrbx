@@ -23,6 +23,7 @@ Responsabilidade: implementar somente T04 no place existente de Roblox Studio
 
 Você é Claude. Implemente T04 com base neste contrato, no vault do projeto e no estado real do place. O objetivo é um combate PvE responsivo em que os ataques automáticos por proximidade e os ataques manuais por input funcionam juntos, em PC, celular e controle. Não complete lacunas com lembranças do modelo, fórmulas presumidas ou dados de outros jogos.
 
+REGRA ATUAL DO THÉO (25/11/2026; substitui qualquer referência a combo abaixo): não há combo. Uma animação de ataque por personagem é repetida a cada golpe. Não criar sequência, animação multi-hit, índice/contador de combo, pitch progressivo ou variação de dano. Remover os campos e indicadores de combo legados. Consulte a seção 14 de [[T04 - Combate - Execução 25-11]].
 ## 1. Regra obrigatória: Obsidian como segundo cérebro
 
 Esta regra vale para você, para o Théo e para qualquer agente que continue o trabalho. Leia e siga [[Regra de trabalho - Obsidian como segundo cérebro]] antes de criar tarefas, planos, prompts ou código.
@@ -124,9 +125,9 @@ A nota não basta para afirmar que um hit de combate foi aprovado como exatament
 Implemente os critérios já listados em Tasks - Théo:
 - T04.1: receber intenção manual e validar estado, sessão/alvos, alcance e intervalo no servidor; executar também auto-ataque server-side por proximidade.
 - T04.2: calcular e aplicar dano exclusivamente no servidor.
-- T04.3: combo e variação de dano configuráveis e determinados pelo servidor.
+- T04.3: remover o estado, contador e payload de combo legado; não existe combo nem variação de dano.
 - T04.4: números de dano e feedback de impacto/hit-stop, sem interromper a simulação global.
-- T04.5: feedback progressivo de combo e pitch quando existir áudio aprovado.
+- T04.5: áudio para o golpe repetido, se houver SFX aprovado; sem pitch progressivo de combo.
 - T04.6: integrar a animação disponível ao estado do personagem.
 - Conceder Força uma vez por ataque aceito que acerte pelo menos um alvo válido, conforme seção 3.
 - Atualizar o Contrato para as interfaces que T04 realmente criar.
@@ -189,7 +190,7 @@ Valide dados finitos e limites: rejeite NaN, infinito, payload malformado, argum
 
 - Use fórmula de dano registrada no Design e confirmada pelo Config/código. O v0 do vault é Força atual × coeficiente de golpe (0,1 anotado) × multiplicadores autorizados no Config. Combo pode alterar o dano apenas por uma tabela/config server-side aprovada.
 - HP de inimigo deve vir da tabela de etapa/serviço dono do inimigo, não de valor enviado ou escolhido pelo cliente. O v0 registrado usa 0,3× Força recomendada para comum e 3× para chefe; compare com o Config de verdade.
-- O combo só avança com ataque aceito segundo a regra configurada. Cliente nunca envia índice ou multiplicador. Manual e auto participam segundo a regra existente; se o Design não disser se compartilham sequência, assinale essa lacuna e peça decisão, não invente duas sequências ou uma bônus escondida.
+- Cada golpe reproduz a animação única do personagem; auto e manual não formam sequência ou estado de combo.
 - Não há número documentado confiável neste prompt para comprimento exato da sequência, multiplicadores por estágio, janela de reset ou quanto cada estágio varia. Busque isso no Config/Design atual. Se não existir, conclua as partes sem essa decisão, proponha uma configuração numérica com justificativa e peça aprovação antes de ativar mudança de balanceamento. Não invente valores de combo.
 - Defina reset por regra explícita do Config/Design para intervalo, morte, respawn e mudança de corrida. Nunca dê dano ou Força extra por evento repetido fora do cooldown.
 - O ganho de Força não é multiplicado pelo número de inimigos. Não aplique o bônus de combo duas vezes ao ganho. Não multiplique Força do dano por hero/pet se estes já só afetam treino/perfil.
@@ -199,7 +200,7 @@ Valide dados finitos e limites: rejeite NaN, infinito, payload malformado, argum
 
 - Um acerto deve ficar compreensível mesmo sem som: número curto de dano, reação já disponível e feedback local discreto. Evite cobrir inimigos, barra de chefe, botões ou tela pequena.
 - Qualquer hit-stop é local e breve. Não pause física, heartbeat ou simulação compartilhada do servidor.
-- Use áudio existente aprovado. O estudo do vault sugere progressão de pitch em combo e variação pequena (0,92–1,08) como camada opcional; confirme no Design/Config. Sem asset aprovado, deixe integração inerte e registre dependência; não escolha ID aleatório.
+- Use somente SFX aprovado para o ataque repetido. Não usar pitch progressivo de combo nem escolher asset sem referência aprovada.
 - Use Animator/AnimationTrack conforme API oficial e arquitetura já existente. Não use Humanoid:LoadAnimation legado. Carregue/reutilize tracks; animação não determina dano e não pode travar movimento, pulo, morte ou respawn. Sem ID/asset válido, o combate deve continuar funcionando.
 - O feedback de dano/combinação é apenas para o dono da corrida, salvo regra explícita para entidade cooperativa compartilhada. Não exponha estado privado dos inimigos de outro jogador.
 - Consulte os controles atuais antes de escolher teclas/botões ou desenhar botão móvel. Não crie UI redundante nem captura de input global que impeça navegação.
@@ -225,7 +226,7 @@ Marque T04 pronto somente se o critério relevante foi testado no place correto 
 5. Dano: usa valor de Força pré-evento, Config real e HP de servidor. Rejeições, ataques vazios e alvos já mortos não geram dano nem Força.
 6. Segurança: falsificar dano, Força, posição, frequência, alvo, combo, payload ou sessão não dá resultado. Verifique spam, chamadas simultâneas e cooldown sem mutação parcial.
 7. Privacidade: dois jogadores em corridas individuais não veem nem danificam entidades um do outro. Teste autorização cooperativa só se T08/provider real existir; não crie Abyss para esse teste.
-8. Combo: índice, multiplicador, progressão e reset são decididos pelo servidor e correspondem ao Config. Registre lacunas que tenham impedido testar ou implementar variação.
+8. Animação: uma animação de ataque por personagem se repete a cada golpe; sem sequência, contador ou variação de dano.
 9. Perfil: dados carregados antes de atacar; mutação/autosave não duplica Force; morte, respawn, desconexão e troca de corrida limpam o estado temporário.
 10. Plataforma: teste mouse/teclado, emulador de toque e controle/gamepad se disponível. No modo sem som, hit, dano e combo continuam legíveis.
 11. Ritmo: compare duração medida com a meta v0 de 15–20 s no poder recomendado, incluindo cenário auto-only e auto+manual. Se diferir, primeiro confira Config, movimento, animação e spawn. Não rebalanceie sem registrar causa, cálculo e autorização.
