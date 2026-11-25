@@ -13,6 +13,8 @@ aliases: [T04 Combate v2, Prompt Mestre T04 v2]
 
 > **Versão vigente para execução por Claude.** Criada a pedido do Théo em 25/11/2026. A nota [[T04 - Prompt Mestre de Combate]] mantém o estudo e a versão anterior como histórico. Use a regra [[Regra de trabalho - Obsidian como segundo cérebro]] em qualquer continuação.
 
+> **Execução (25/11):** resultado, testes, bloqueio pela T05 e decisões pendentes em [[T04 - Combate - Execução 25-11]].
+
 ## Prompt completo
 
 ~~~textPROMPT MESTRE T04 V2 — EXECUÇÃO DE COMBATE

@@ -78,6 +78,9 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
 - [ ] T04.5 Ajustar pitch/feedback progressivo do combo e variação prevista no Design.
 - [ ] T04.6 Integrar animação de ataque ao estado do personagem.
+🟡 25/11 (Claude): lógica pura do combate feita e testada (`Shared.CombatRules`, 31/31), **não ligada ao jogo**. Place salvo (versão 23), sem publicar. Detalhes em [[T04 - Combate - Execução 25-11]].
+⚠️ bloqueio: a T05 (etapas, inimigos, HP e dono da corrida) não existe no place; o combate não pode ser ligado nem testado sem ela.
+⏳ aguardando decisão do Théo: ganho de Força por evento, raio da área, intervalo do ataque manual e regra do combo.
 **Pronto quando:** ataque válido causa dano sincronizado; spam, alvo inválido e dano adulterado são rejeitados.
 
 ## Terça 24/11 — conteúdo jogável
