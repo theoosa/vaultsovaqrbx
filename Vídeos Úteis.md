@@ -21,6 +21,14 @@ https://www.youtube.com/watch?v=yqj3hO1nv1w (+1 Avengers Evolution)
 https://www.youtube.com/watch?v=y5wP36RV49s (+1 Slayer Evolution)
 ✅ Estudado → [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]
 
+Justice League Evolution — referências enviadas pelo Théo (2026-11-25):
+https://www.youtube.com/watch?v=QxIJF52JiaI
+⏳ A estudar
+https://www.youtube.com/watch?v=Yu2feBEzlFU
+⏳ A estudar
+https://www.youtube.com/watch?v=NTqvb_SFcPo ("Noob VS Max Level in Roblox Avengers Evolution")
+✅ Estudado (combate: auto-ataque + ataque manual) → [[T04 - Prompt Mestre de Combate]]
+
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
 ⚙️ Processo: [[_Como estudo os vídeos]]
