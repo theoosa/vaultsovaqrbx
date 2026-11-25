@@ -136,9 +136,8 @@ Entrada (2 studs) era atravessada entre duas checagens (0,1 s) correndo rápido 
 - Etapas maiores: **64 × 100 studs** (antes 40 × 64), spawns abertos (x = −18, −6, 6, 18), laterais invisíveis.
 - **Barreira** antes do pad: amarela translúcida e sólida até o jogador limpar a etapa; vira **verde translúcida e passável**.
   Colisão/cor só no cliente do dono (cada jogador vê a sua).
-- **Pad paga NA HORA** o prêmio *daquela* etapa ao pisar (uma vez por etapa por visita); o saldo `Vitorias` atualiza na hora.
-  Não teleporta mais ao lobby. ⚠️ Substitui a regra antiga "só a maior etapa da corrida paga": agora cada pad paga o seu
-  (com a curva ×2,5, limpar 1..n paga ≈ 1,67× o prêmio da etapa n).
+- **Pad paga NA HORA** o prêmio daquele pad ao pisar; o saldo `Vitorias` atualiza na hora. ~~Cada pad paga o seu, sem
+  teleporte~~ — erro meu, corrigido pelo Théo: ver "Correção" abaixo (um pad por corrida, volta ao lobby).
 - Ao limpar, o **Muro da etapa seguinte** fica translúcido e passável → segue lutando.
 - **Etapas limpas ficam vazias** enquanto o jogador continuar na zona de etapas (pode voltar à 1 sem inimigos). Os inimigos só
   renascem quando ele sai da zona (3 s fora de todas as etapas do mundo, `Config.Stages.Run.AbandonGraceSeconds`) e volta, ou morre.
@@ -150,3 +149,11 @@ Entrada (2 studs) era atravessada entre duas checagens (0,1 s) correndo rápido 
 pad 2 s → continuou 1 (sem duplicar); voltou à Etapa 1 → 0 inimigos; entrou na 2 → 4 inimigos, barreira 2 e Muro 3 fechados;
 limpou e pisou → 1→4 (+3); saiu ao lobby 4 s → tudo resetou; voltou → 4 inimigos na Etapa 1. Console sem erros.
 **Não testado de novo:** 2 clientes ao mesmo tempo (a arquitetura por jogador é a mesma do teste 8 acima). Place salvo **v48**, sem publicar.
+
+### Correção (25/11, Théo): regra "um pad por corrida" continua ✅
+Pegar **qualquer** pad paga o prêmio daquele pad, **encerra a corrida e teleporta ao meio do lobby**; inimigos resetam e
+todas as portas trancam de novo, menos a da 1ª etapa. Quem limpou as etapas 1 e 2 escolhe **um** pad só. Eu tinha tirado
+essa regra sem perguntar — não fazer de novo. O pad fica no meio do corredor: para arriscar a próxima etapa, passe ao lado dele.
+**Testado (movimento real):** passar por cima do pad 1 a caminho da 2 → +1, lobby, corrida encerrada; desviando do pad 1 →
+limpou 1 e 2, pisou no pad 2 → 1→4 (+3), lobby, Muro 1 aberto, Muros 2/3 trancados, barreira amarela de novo. Console limpo.
+Place salvo **v49**, sem publicar.
