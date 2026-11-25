@@ -126,3 +126,27 @@ Referência: print do Théo (pad no chão ao fim da etapa com "+1 Vitória!" em 
 - **Mudou:** `Server.StageService` (texto e transparência do pad), `StarterPlayerScripts.StageClient` (pad aceso/fraco) e
   a transparência dos 30 pads no mapa. Place salvo no Team Create **versão 46**, sem publicar.
 - Apresentação final (cor, efeito, "x2" de passe) fica com o Pedro (P04) e com a T11 (passe de 2x Vitórias).
+
+## Etapas v2: pads funcionais, barreira e visita por jogador (25/11/2026, pedido do Théo)
+**Por que o pad não funcionava:** o servidor conferia se o HumanoidRootPart estava *dentro* do pad (1 stud de altura + 1 de
+folga), mas andando o root fica ~3 studs acima do chão → nunca pagava (os testes antigos teleportavam). Também a
+Entrada (2 studs) era atravessada entre duas checagens (0,1 s) correndo rápido → a luta não começava.
+
+**O que mudou (✅ Théo):**
+- Etapas maiores: **64 × 100 studs** (antes 40 × 64), spawns abertos (x = −18, −6, 6, 18), laterais invisíveis.
+- **Barreira** antes do pad: amarela translúcida e sólida até o jogador limpar a etapa; vira **verde translúcida e passável**.
+  Colisão/cor só no cliente do dono (cada jogador vê a sua).
+- **Pad paga NA HORA** o prêmio *daquela* etapa ao pisar (uma vez por etapa por visita); o saldo `Vitorias` atualiza na hora.
+  Não teleporta mais ao lobby. ⚠️ Substitui a regra antiga "só a maior etapa da corrida paga": agora cada pad paga o seu
+  (com a curva ×2,5, limpar 1..n paga ≈ 1,67× o prêmio da etapa n).
+- Ao limpar, o **Muro da etapa seguinte** fica translúcido e passável → segue lutando.
+- **Etapas limpas ficam vazias** enquanto o jogador continuar na zona de etapas (pode voltar à 1 sem inimigos). Os inimigos só
+  renascem quando ele sai da zona (3 s fora de todas as etapas do mundo, `Config.Stages.Run.AbandonGraceSeconds`) e volta, ou morre.
+- Tudo por jogador, sem co-op (mesma arquitetura de inimigos só no cliente do dono).
+- Config novo: `Stages.Run.PadTriggerHeight = 8`. Gatilho de início = Entrada **ou** Area da etapa.
+
+**Testado no Play com movimento real (Humanoid:MoveTo):** entrou na Etapa 1 → 4 inimigos; barreira amarela segurou em z≈105
+(barreira em 106); limpou 2 waves → barreira verde/passável, Muro 2 aberto, pad aceso; pisou → Vitórias 0→1 em 0,7 s; parado no
+pad 2 s → continuou 1 (sem duplicar); voltou à Etapa 1 → 0 inimigos; entrou na 2 → 4 inimigos, barreira 2 e Muro 3 fechados;
+limpou e pisou → 1→4 (+3); saiu ao lobby 4 s → tudo resetou; voltou → 4 inimigos na Etapa 1. Console sem erros.
+**Não testado de novo:** 2 clientes ao mesmo tempo (a arquitetura por jogador é a mesma do teste 8 acima). Place salvo **v48**, sem publicar.
