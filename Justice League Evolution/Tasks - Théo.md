@@ -276,3 +276,5 @@ Só com tudo acima pronto.
 - [ ] T14.3 Fazer passagem final de PC/celular e confirmar versão publicada.
 - [ ] T14.4 Publicar e conferir entrada de jogador novo e métricas básicas.
 **Pronto quando:** experiência publicada abre e o fluxo central funciona na versão pública.
+
+  🟡 25/11 (Théo): painel de Metrópolis proposto com multiplicadores 40× → 500× e preços arredondados em relação aos prêmios das etapas; ver [[T07.1 - Catálogo de Heróis]]. Ainda não aplicado/testado. T07.1 só fecha após Claude atualizar Config e validar compra, equipamento e efeito exclusivo no treino.
