@@ -154,6 +154,7 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 - [ ] T07.1 Revisar e aplicar a curva de multiplicadores de Gotham e validar a continuidade para Metrópolis; painel atual em [[T07.1 - Catálogo de Heróis]].
   ✅ 25/11 (Claude): `MultiplierGrowthFactor = 1.08` aplicado no Config; 24 heróis 1–24, valores conferidos (1,08 / 2,52 / 2,72 / 6,34), catálogo sem mudança; treino com herói equipado testado (2,5 → 2,70 → 2,916/s, sem acumular); combate não recebe o bônus. Place versão 37, sem publicar. Ver [[T07.1 - Catálogo de Heróis]].
   🟡 25/11: os novos estudos e o painel de Gotham foram registrados; ainda não aplicados. Config v37 segue com 1,08^GlobalOrder. T07.1 reaberta até aplicar a curva e impedir queda ao entrar em Metrópolis.
+  🟡 25/11 (Claude, v43): **painel de Gotham aplicado** (preços e multiplicadores 1,5× … 32×; 1,08ⁿ removido) e testado: compra dos 12, equipar, treino = 2,5 × mult, sem acumular, combate inalterado. Metrópolis fica no catálogo **indisponível** (não compra, "Em breve"), então hoje não há queda ao entrar no Mundo 2. **Falta:** valores de Metrópolis que continuem acima de 32× para fechar a continuidade. Ver [[T07.1 - Catálogo de Heróis]].
 - [ ] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
   🟡 25/11: implementado em `Server.HeroService`: lê somente o ID do remote, valida perfil/mundo/etapa/ordem/saldo, limita frequência, cobra uma vez e equipa. Playtest ainda pendente.
 - [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
