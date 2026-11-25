@@ -131,13 +131,28 @@ todos atualizam **na hora**, no mesmo passo do servidor: `Forca = 0`, `Rebirths 
 fatores: `Base × Mundo × Estação × Rebirth × Herói × Pets × Boost`. Vale **0 fora de uma estação válida**. Um clique aceito
 vale `ForcaPorSegundo × 0,25`. Mesma frequência de publicação do `MultTotal`.
 
-> ⚠️ **Divergência para decidir (código e fórmula não foram alterados):**
-> 1. Nenhum HUD real consome `MultTotal` ainda: o `StarterGui.HUD` do Pedro (P04) não existe no place, e o único
->    consumidor de atributos hoje é o `DevHUD_Provisorio` (só Studio), que lê `ForcaPorSegundo` e não lê `MultTotal`.
->    Este Contrato só dizia "HUD ("x24")", sem definir os fatores. Se o "x" do HUD deve mostrar o ganho do lugar onde o
->    jogador está (com Estação e Mundo), `MultTotal` hoje **não** é isso; a alternativa é a HUD mostrar
->    `ForcaPorSegundo` para esse caso. Decidir antes da P04 ligar o HUD.
-> 2. Como `ForcaPorSegundo` é 0 fora da estação, um HUD que mostre "+X/s" sempre visível vai mostrar 0 no lobby.
+> ⚠️ **`MultTotal`, como está implementado, NÃO é o multiplicador completo do treino.** Ele não inclui Mundo nem
+> Estação. Exemplo com o Config atual: R1 (×3) numa estação 4× em Gotham treina a **30 Força/s** (×12 sobre a base),
+> mas `MultTotal` mostra **×3**. Em Metrópolis (Mundo 2,5×), a mesma situação dá **75 Força/s** (×30), e
+> `MultTotal` continua ×3. Nenhum HUD real consome `MultTotal` hoje (o `StarterGui.HUD` da P04 ainda não existe; o
+> `DevHUD_Provisorio` só de Studio lê `ForcaPorSegundo`). **A lógica não foi alterada (23/11)**; a apresentação será
+> decidida quando o HUD do Pedro for integrado.
+
+**Regras para a integração do HUD (decididas pelo Théo em 23/11):**
+- **Tela de Rebirth:** usa `MultRebirth` (bônus permanente atual) e `MultRebirthProximo` (depois do próximo rebirth).
+  Não usa `MultTotal`.
+- **Ganho atual:** a fonte visual é `ForcaPorSegundo`.
+- **Fora de estação:** se `EstacaoAtual == ""` e `ForcaPorSegundo == 0`, a UI orienta o jogador ("Entre numa estação
+  para treinar") e **não** destaca "+0/s".
+- `MultTotal` não deve ser apresentado como "o multiplicador do treino" enquanto continuar sem Mundo e Estação.
+
+**Proposta registrada para a decisão na integração do HUD (não aplicada):** o "×" do HUD representaria o
+multiplicador que realmente afeta o treino naquele momento: `Mundo × Estação × Rebirth × Herói × Pets × Boost`
+(R1 + estação 4× em Gotham = ×12 / 30 Força/s; em Metrópolis = ×30 / 75 Força/s). `MultRebirth` continua mostrando à
+parte o bônus permanente. Fora de estação válida, o "×" fica escondido ou dá lugar a "Entre numa estação para
+treinar" (`ForcaPorSegundo` continua 0). Se for adotada: alinhar o significado de `MultTotal` antes da P04 ligar o
+HUD e calcular `MultTotal` e `ForcaPorSegundo` pela **mesma** fórmula (`ForcaPorSegundo = BaseStrengthPerSecond ×
+MultTotal`), sem aplicar Mundo ou Estação duas vezes.
 
 **Tela de Rebirth (P04) — o que mostrar com esses dados:** Força atual / `RebirthRequisito`; antes de confirmar,
 "a Força volta a 0; Vitórias, heróis, pets e etapas continuam" e `×MultRebirth → ×MultRebirthProximo`; próximo objetivo

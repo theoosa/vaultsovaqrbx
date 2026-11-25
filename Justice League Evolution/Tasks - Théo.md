@@ -3,7 +3,7 @@ tipo: tasks
 projeto: Justice League Evolution
 responsavel: Théo
 papel: back-end, mecânicas, animação, sistema inovador
-atualizado_em: 2026-11-22
+atualizado_em: 2026-11-23
 tags: [roblox, justice-league-evolution, tasks, sistema-solar/lua, orbita/p6]
 orbita: lua
 planeta: ["[[Planeta 6 - Métricas e Processo]]", "[[Planeta 7 - Produção - Arte e Técnica]]"]
@@ -67,6 +67,8 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [x] T03.3 Liberar estação e slots de pet correspondentes.
 - [x] T03.4 Liberar acesso ao Mundo 2 conforme regra aprovada.
 - [x] T03.5 Persistir resultado e emitir confirmação para HUD/toast.
+✅ 23/11 (Claude): implementado e testado no Studio com DataStore **simulado** (46 testes da lógica pura + 18 casos em Play, todos OK). Place salvo no Team Create (versão 21), sem publicar. Config de 23/11: 1º rebirth em 110 de Força, requisito ×4, treino ×3 por rebirth. Atributos e toasts para a UI em [[Contrato de Integração - Back x Front#Rebirth (T03, implementado em 23/11)]].
+⏳ Ficam com outras tasks: portal do Mundo 2 (mapa do Pedro), T05 chamar `RebirthService.refreshProgression` ao vencer etapa, tela de Rebirth (P04) e o significado do "×" do HUD (`MultTotal`).
 **Pronto quando:** rebirth válido aplica todas as mudanças uma vez; inválido não altera dados.
 
 ### T04 · Combate e sensação de impacto
