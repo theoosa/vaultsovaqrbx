@@ -136,14 +136,14 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 **Destrava:** T06.2, T08, T13 (loop completo treinar → lutar → Vitórias)
 - [x] T04.1 Receber pedido de ataque e validar estado, alvo, alcance e intervalo no servidor.
 - [x] T04.2 Calcular e aplicar dano exclusivamente no servidor.
-- [ ] T04.3 Implementar sequência de combo e variação de dano configurável.
+- [x] T04.3 Implementar o combo visual; **variação de dano não existirá** (decisão do Théo, 25/11).
 - [x] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
-- [ ] T04.5 Ajustar pitch/feedback progressivo do combo e variação prevista no Design.
+- [ ] T04.5 Ajustar o feedback sonoro progressivo do combo, sem variar dano (depende de SFX aprovado).
 - [ ] T04.6 Integrar animação de ataque ao estado do personagem.
 🟡 25/11 (Claude): lógica pura do combate feita e testada (`Shared.CombatRules`, 31/31), **não ligada ao jogo**. Place salvo (versão 23), sem publicar. Detalhes em [[T04 - Combate - Execução 25-11]].
 ✅ 25/11: a T05 já fornece inimigos reais, HP no servidor e dono da corrida (`StageService.getCombatSnapshot` / `applyEnemyDamage`). ~~⚠️ bloqueio: a T05 não existe no place.~~
 ✅ 25/11 (2ª execução, Claude): combate **ligado ao jogo** com os provisórios aprovados (raio 2, manual 0,25 s, auto 0,65 s, +0,625 Força por evento × esteira, combo só visual). Auto + manual (PC e controle), AoE, dano no HP da T05, ganho único, recusas e **isolamento com 2 jogadores** testados; uma etapa foi limpa só lutando. Place versão 27, sem publicar. Detalhes na seção 10 de [[T04 - Combate - Execução 25-11]].
-⏳ Abertas: T04.3 (variação de dano do combo desligada por decisão; falta decidir se existirá), T04.5 (sem som aprovado), T04.6 (sem animação aprovada; T06). Toque no emulador NÃO TESTADO.
+✅ 25/11 (Théo): variação de dano não existirá; T04.3 encerrada com combo visual, sem efeito no dano. ⏳ Abertas: T04.5 (sem SFX aprovado), T04.6 (sem animação aprovada; T06). Toque no emulador NÃO TESTADO.
 ~~25/11 (ajuste do Théo): manual 0,25 → **0,65 s** (raio 2 e auto 0,65 mantidos). Medido: etapa normal **15,0 s** só no auto / **7,2 s** clicando no limite; chefe **18,9 s** / **9,1 s**. Se ainda ficar rápido no playtest, medir 0,85 s. Place versão 28. Ver seção 11 de [[T04 - Combate - Execução 25-11]].~~
 ↩️ 25/11 (Théo): **revertido para 0,25 s provisório** (v29). Cooldown, HP e raio só mudam junto com a curva dos primeiros ~10 min, depois de playtest. Referência: etapa normal 15,0 s só no auto. Ver seção 12 de [[T04 - Combate - Execução 25-11]].
 **Pronto quando:** ataque válido causa dano sincronizado; spam, alvo inválido e dano adulterado são rejeitados.

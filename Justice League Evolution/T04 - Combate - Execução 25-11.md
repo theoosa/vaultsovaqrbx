@@ -280,7 +280,7 @@ cadência do auto. Não rebalanceei: é decisão do Théo (ex.: intervalo do man
 | 11 | Plataformas | **PARCIAL** | PC ✅; controle ✅ (teclas simuladas pelo Studio, sem controle físico); **toque NÃO TESTADO** (precisa do emulador de dispositivo). Feedback legível sem som ✅ (captura de tela: barra 6/30, "COMBO x6") |
 | 12 | Regressão | **PASSOU** | treino 2,502/s; rebirth OK; **etapa 1 limpa só lutando (auto) e o pad pagou**; console sem erros |
 
-### 10.7 Caixas
+### 10.7 Caixas (status registrado na 2ª execução; decisão posterior na seção 13)
 - **Marcadas:** T04.1, T04.2, T04.4.
 - **Abertas:** T04.3 (o combo existe, mas a "variação de dano configurável" está desligada por decisão do Théo,
   `ComboAffectsGameplay = false`; falta decidir se ela vai existir), T04.5 (nenhum som aprovado no place) e T04.6
@@ -335,3 +335,13 @@ seção 11 fica como **medição de referência**, não como valor em uso.
 O valor "só auto" da etapa normal é **15,0 s** (medição limpa da seção 11); o "13,0 s" da seção 10.5 e da errata do
 Design veio de uma medição contaminada. Os tempos "no limite" supõem um jogador clicando no máximo o tempo todo; um
 jogador real clica menos, e o playtest é que vai dizer.
+
+---
+
+## 13. Decisão final: combo sem variação de dano (25/11/2026, Théo)
+- **Decisão:** variação de dano não existirá no combate de JLE.
+- O combo permanece como feedback visual/sonoro quando houver SFX aprovado. Ele não altera dano, Força, cadência, alcance ou vida dos inimigos.
+- O dano continua determinado pela Força do jogador e `Config.Combat.DamagePerHitPerStrength`; nenhum estágio do combo muda o multiplicador.
+- **T04.3 encerrada**: a sequência visual do combo já foi implementada e passou na verificação registrada na seção 10.6; a variação de dano foi removida do escopo, não está aguardando decisão.
+- **T04.5 continua aberta** apenas para feedback sonoro progressivo após aprovação de áudio. T04.6 continua dependente da animação/T06. O toque em dispositivo/emulador permanece não testado.
+- `Config.Combat.ComboAffectsGameplay = false` permanece coerente; não foi necessário alterar Config ou código. Place atual segue conforme relatório v29, sem nova edição do jogo nesta atualização.

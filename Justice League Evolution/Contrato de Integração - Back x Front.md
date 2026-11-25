@@ -111,6 +111,7 @@ Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25
 - **Cliente:** `StarterPlayerScripts.CombatClient`. PC = clique esquerdo no mundo; celular = botão "ATACAR"
   (ContextActionService, ação `JLE_Atacar`, só aparece durante a corrida) e toque rápido no mundo; controle = R2 ou X.
   Se o Pedro fizer um botão próprio no HUD (P04), basta ele chamar `Remotes.Atacar:FireServer()` uma vez por toque.
+- **Regra de dano aprovada (Théo, 25/11):** não haverá variação de dano por combo. Combo é feedback; o dano usa a Força atual × `DamagePerHitPerStrength`, sem bônus por sequência.
 - **Feedback para a UI do Pedro:** `AtaqueAcerto` traz `combo` (só visual, sem efeito no jogo), `ganho` e os `alvos`
   atingidos. Hoje o `CombatClient` mostra número de dano, flash de 0,08 s e "COMBO xN"; o P04/T06 podem substituir.
 
