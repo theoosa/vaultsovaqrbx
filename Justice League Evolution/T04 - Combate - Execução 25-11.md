@@ -355,3 +355,11 @@ Esta decisão substitui a seção 13 e as descrições anteriores de “combo vi
 - **Limpeza pendente no place:** o relatório da v29 registra estado/feedback legado de combo em `CombatService`/`CombatClient` e no payload `AtaqueAcerto`. Remover o contador/estado e o campo `combo` quando o Studio estiver disponível. Esta atualização foi documental; não alterou o place.
 - **T04.3 volta a ficar aberta** até essa limpeza do código/UI legado. T06.2 passa a significar uma animação de ataque por personagem, repetida a cada golpe. T04.5 fica sem requisito de pitch de combo e aguarda apenas decisão/aprovação de SFX para o golpe repetido.
 - A conexão com o Studio está indisponível nesta atualização; não há confirmação de limpeza ou save no place.
+## Jogador novo luta sem herói e com Força 0 (25/11, pedido do Théo)
+**Problema:** quem acabou de entrar (sem herói, Força 0) não conseguia dar dano: `CombatRules.planEvent` devolvia
+"Força 0 não acerta" (dano = Força × 0,1 = 0), então também não ganhava Força lutando.
+**Herói não é requisito em lugar nenhum:** sem herói o multiplicador do servidor é 1 (`HeroService.publish`), e o treino
+funciona (testado: Estação 01 sem herói, Força 2,7 → 15,9 em 10 cliques).
+**Correção:** `Config.Combat.MinDamagePerHit = 5` e `CombatRules.damage` = máx(Força × 0,1, piso). 5 = metade do dano de
+quem tem a Força recomendada da Etapa 1. **Testado (movimento e cliques reais):** sem herói, Força 0 → 1º acerto em 0,4 s,
+Etapa 1 limpa em 21 s, Força 0 → 30 lutando. Console limpo. Place salvo **v54**, sem publicar.
