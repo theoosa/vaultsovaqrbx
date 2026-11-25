@@ -49,17 +49,37 @@ Botão "RETRY" com ícone de seta:
 - Ícones grandes estilo adesivo — ⚠️ **não é o estilo de ícone do Pedro** (referência própria virá por imagem).
 
 ### Como juntamos as duas para o Justice League Evolution
-- **Botão-base** = estrutura do "Fuja Diabetes" (arredondado, degradê, brilho diagonal, lábio escuro, contorno preto) com a **textura de stud no lugar da retícula**.
+- **Botão-base** = estrutura do "Fuja Diabetes" (arredondado, degradê, brilho diagonal, lábio escuro, contorno preto) com a **textura de stud no lugar da retícula** (✅ só studs).
 - **Painéis** = estrutura da Stud Shop: header em bloco stud + X no mesmo estilo, studs só nos blocos coloridos.
 - **Cores dos blocos** saem da paleta Quadrinho pop: Força amarelo, Vitórias azul, Rebirth roxo, perigo/fechar vermelho; botão de compra/confirmar fica a decidir.
 - **Fundo do painel:** escuro (`#2B2D42`) como padrão. ⏳ **Testar o creme `#FFF4D6`**; se não ficar bom no painel, usar o creme em um contador do HUD ou no botão da loja.
 
-## Categorias de estilo a classificar
-- **UI:** Cartoon Mobile Game · Glossy Arcade · Beveled · Stud-Inspired · Embossed/Raised Pattern · Rounded Display Typography
-- **Ícones:** Cartoon Illustration · Stylized 2D · Glossy Cartoon · 3D Illustrated · Exaggerated Cartoon Shapes · Mobile Game Icon Design
-- **Objetos 3D:** Stylized Low Poly · Stylized Mid Poly · Cartoon 3D Props · Geometric · Modular · Stylized Game Asset Design
-       
-Só estilo artístico; paleta, luz, materiais e técnica são decididos com o Pedro.
+## ✅ Classificação de estilo (referências do Pedro, 25/11)
+Imagens em `Referencias/`: ![[ref-ui-menu-icones.png]] ![[ref-ui-barra-nivel.png]] ![[ref-objetos-estacoes.png]] ![[ref-ui-painel-mundos.png]]
+
+**Textura:** ✅ **só studs** (nada de retícula de gibi), como no Figma da comunidade e no vídeo.
+
+### 1. UI — Stud-Inspired + Beveled + Cartoon Mobile Game UI (+ Rounded Display Typography)
+- **Stud-Inspired / Embossed pattern:** studs em relevo como textura de todos os blocos coloridos (botões, cards, header); painel de fundo liso e escuro.
+- **Beveled:** cada bloco tem borda interna mais clara em cima e mais escura embaixo + contorno escuro grosso — parece peça física.
+- **Cartoon Mobile Game:** botões grandes e quadrados para dedo, cores saturadas por função, ícone **vazando para fora** do botão, rótulo sobreposto na base do botão, badges ("!", "93%") no canto.
+- **Rounded Display Typography:** texto branco gordo arredondado com contorno escuro (= Fredoka One); números enormes nos contadores ao lado de um ícone.
+- Padrões observados: contador = ícone grande + número gigante sem caixa; barra de progresso com ícone sobreposto à esquerda; botões de ação lado a lado em cores diferentes; painel com header claro stud + X vermelho stud; cards com imagem de fundo + botão verde "atual" e botão roxo/escurecido "bloqueado".
+- *Glossy Arcade* só aparece de leve (reflexo diagonal no header) — não é o principal.
+
+### 2. Ícones — Glossy Cartoon Icons + Exaggerated Cartoon Shapes + Mobile Game Icon Design
+- Objetos **gordinhos e arredondados**, proporções exageradas (pergaminho, mochila, braço musculoso, troféu).
+- **Contorno escuro grosso** (azul-marinho/preto) em volta de tudo, sombreado suave em 2–3 tons + brilho branco: aparência de 3D ilustrado, não de adesivo chapado.
+- **Fofura:** coisas com carinha (chama com olhos, gato) — combina com pets e todas as idades.
+- Legíveis em tamanho pequeno; silhueta lê sem cor.
+- ⚠️ Diferente dos ícones da Stud Shop da comunidade (mais adesivo/flat).
+
+### 3. Objetos 3D — Stylized Low Poly + Geometric + Modular
+- **Bloco/voxel estilo Roblox:** formas de caixa, quinas retas, pouquíssimos polígonos (boneco de teste, alvo, robô).
+- **Geometric:** tudo construído de cubos e cilindros simples; detalhe vem da **cor e das faixas** (listras amarelo/preto, vermelho/branco), não da malha.
+- **Modular:** estações montadas com as mesmas peças (base com cerca/mureta, pedestal, pilar), trocando cor e objeto central por tier.
+- Cores saturadas e chapadas; chão com studs; brilho/partículas só em tier alto.
+- Não é mid poly nem cartoon arredondado: é **blocky**.
 
 ## Receita da UI stud (resumo do vídeo de referência)
 Fonte: [Kingkade 3D — How To Make Stud GUI In Roblox Studio](https://www.youtube.com/watch?v=vitiAMlaupQ) (11 min).
@@ -80,7 +100,8 @@ Ideia central: **studs só no topo (header) e nos botões/ícones**, nunca no pa
 
 ## Falta para fechar o P01
 - [x] Escolher a paleta (Quadrinho pop, 25/11)
-- [ ] Classificar estilos de UI/ícones/objetos com a imagem de referência
+- [x] Classificar estilos de UI/ícones/objetos com a imagem de referência (25/11)
+- [x] Textura: só studs (25/11)
 - [x] Analisar a UI "Fuja Diabetes" (somente leitura) e definir o botão-base stud (25/11)
 - [ ] Testar painel creme vs. escuro no primeiro exemplo
 - [ ] Exemplo de UI, mapa e modelo seguindo o guia, legível no celular (critério do P01)
