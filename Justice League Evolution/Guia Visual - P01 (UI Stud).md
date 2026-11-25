@@ -26,8 +26,33 @@ Hub: [[Projeto - Justice League Evolution]] · [[Tasks - Pedro]] · [[Tasks - Th
 | **Metrópolis** | `#A8DADC` céu · `#F1FAEE` prédios claros · `#457B9D` vidro/aço · `#E63946` vermelho Superman · `#F4A261` pôr do sol |
 | **Contorno/texto** | Texto branco + contorno preto `#111111` (padrão de todos os textos) |
 
-- Painéis claros (creme) sobre a Gotham noturna: **testar leitura no celular** antes da build. Se faltar contraste, usar o `#2B2D42` como fundo do painel e o creme só no header.
+- Fundo do painel: **escuro `#2B2D42` como padrão** (decisão do Pedro, 25/11: os botões e itens já colorem a tela). O creme será testado; se não funcionar no painel, vira cor de um contador ou do botão da loja.
 - **Estilo de UI, ícones e objetos:** ⏳ classificação a partir da imagem de referência do Pedro (categorias abaixo).
+
+## 🖼️ Referências de UI no Figma (só leitura)
+
+### "Fuja Diabetes" (UI do Pedro — ⚠️ NÃO EDITAR) → base dos nossos botões
+Botão "RETRY" com ícone de seta:
+- Retângulo **arredondado** com **contorno preto grosso** em volta de tudo.
+- **Degradê vertical** (rosa em cima → roxo embaixo).
+- **Textura de pontinhos/losangos** tipo retícula de gibi (halftone), mais forte embaixo e sumindo em cima.
+- **Faixas de brilho diagonais** (reflexo de vidro) atravessando o botão.
+- **"Lábio" mais escuro embaixo** que dá volume de botão apertável.
+- Texto e ícone **brancos, grossos e arredondados**, com contorno preto e sombra deslocada para baixo.
+
+### Stud Style Shop UI (Community, grátis) → estrutura de painéis
+- **Header** em bloco com textura de stud (ciano) + **botão X** vermelho no mesmo estilo de bloco ao lado.
+- **Painel** escuro (azul-ardósia), com studs **só** nos blocos coloridos (header, cards, botões).
+- **Cards** de oferta em cores saturadas (amarelo, magenta, laranja), cada um com textura stud, bisel claro por dentro e **faixa de sombra embaixo**.
+- **Botão de preço** verde com ícone de Robux, sobreposto no canto do card.
+- **Botões laterais** quadrados (engrenagem etc.) no mesmo bloco stud.
+- Ícones grandes estilo adesivo — ⚠️ **não é o estilo de ícone do Pedro** (referência própria virá por imagem).
+
+### Como juntamos as duas para o Justice League Evolution
+- **Botão-base** = estrutura do "Fuja Diabetes" (arredondado, degradê, brilho diagonal, lábio escuro, contorno preto) com a **textura de stud no lugar da retícula**.
+- **Painéis** = estrutura da Stud Shop: header em bloco stud + X no mesmo estilo, studs só nos blocos coloridos.
+- **Cores dos blocos** saem da paleta Quadrinho pop: Força amarelo, Vitórias azul, Rebirth roxo, perigo/fechar vermelho; botão de compra/confirmar fica a decidir.
+- **Fundo do painel:** escuro (`#2B2D42`) como padrão. ⏳ **Testar o creme `#FFF4D6`**; se não ficar bom no painel, usar o creme em um contador do HUD ou no botão da loja.
 
 ## Categorias de estilo a classificar
 - **UI:** Cartoon Mobile Game · Glossy Arcade · Beveled · Stud-Inspired · Embossed/Raised Pattern · Rounded Display Typography
@@ -56,5 +81,6 @@ Ideia central: **studs só no topo (header) e nos botões/ícones**, nunca no pa
 ## Falta para fechar o P01
 - [x] Escolher a paleta (Quadrinho pop, 25/11)
 - [ ] Classificar estilos de UI/ícones/objetos com a imagem de referência
-- [ ] Analisar a UI "Fuja Diabete" (somente leitura) e definir o botão-base stud
+- [x] Analisar a UI "Fuja Diabetes" (somente leitura) e definir o botão-base stud (25/11)
+- [ ] Testar painel creme vs. escuro no primeiro exemplo
 - [ ] Exemplo de UI, mapa e modelo seguindo o guia, legível no celular (critério do P01)
