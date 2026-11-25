@@ -157,3 +157,40 @@ Decisão explícita do Théo: **cada ovo terá seis pets possíveis no seu pool*
 Ainda precisam de decisão do Théo ou proposta aprovada: quais espécies/IDs entram em cada pool; se uma espécie pode aparecer em mais de um ovo; raridade de cada um dos seis resultados; chances individuais por ovo; buffs finais por pet/raridade; pity. Não usar a tabela de pesos antiga de cinco raridades como odds finais para seis itens sem definir chance por resultado. Não preencher essas lacunas em silêncio.
 
 Esta correção prevalece sobre qualquer nota anterior que fale em cinco pets por mundo, um pet por raridade, pools compartilhados ou espécie única por ovo. Claude deve consultar o Théo quando uma escolha necessária não estiver registrada.
+
+## Odds v2 — proposta para revisar com o Théo (25/11/2026)
+
+Esta proposta assume a decisão mais recente: **4 ovos por mundo; 6 pets em cada ovo; raridades Comum, Incomum, Raro, Épico, Lendário e Mítico em todos os ovos; nenhum modelo/pet repetido entre pools**. Portanto são 8 pools e 48 modelos únicos. As porcentagens abaixo são por hatch individual; como cada pool tem exatamente um resultado de cada raridade, também são as chances daquele pet. Cada coluna soma 100%.
+
+| Raridade / pet | Gotham Vitórias barato | Gotham Vitórias caro | Gotham Robux 39 (1 hatch) | Gotham Robux 399 (por hatch, 3) | Metrópolis Vitórias barato | Metrópolis Vitórias caro | Metrópolis Robux 49 (1 hatch) | Metrópolis Robux 499 (por hatch, 3) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Comum | 50% | 35% | 28% | 12% | 45% | 30% | 24% | 8% |
+| Incomum | 25% | 25% | 24% | 18% | 25% | 25% | 23% | 16% |
+| Raro | 14% | 18% | 20% | 22% | 16% | 20% | 20% | 22% |
+| Épico | 7% | 12% | 14% | 20% | 8% | 14% | 16% | 20% |
+| Lendário | 3% | 7% | 9% | 16% | 4% | 7% | 10% | 19% |
+| Mítico | 1% | 3% | 5% | 12% | 2% | 4% | 7% | 15% |
+| **Total** | **100%** | **100%** | **100%** | **100%** | **100%** | **100%** | **100%** | **100%** |
+
+### Leituras do giro triplo
+
+Os ovos de 399/499 fazem três rolls independentes; a chance de receber pelo menos um pet específico/raro no pacote é `1-(1-p)^3`, não `3p`.
+
+- Gotham Robux 399: chance de ao menos um Mítico = **31,85%** por pacote; média de 8,33 rolls individuais até o primeiro Mítico. Comprando pacotes triplos inteiros, a média é 3,14 pacotes (≈1.253 Robux), sem pity e sem garantia.
+- Metrópolis Robux 499: chance de ao menos um Mítico = **38,59%** por pacote; média de 6,67 rolls individuais até o primeiro Mítico. Comprando pacotes triplos inteiros, a média é 2,59 pacotes (≈1.293 Robux), sem pity e sem garantia.
+- Isso não é garantia. Não incluir pity sem aprovação; se futuramente houver pity/luck, a odds real muda por usuário e a UI tem que mostrar essa mudança.
+
+### Por que essa curva
+
+- Os vídeos Avengers mostram pet multiplicador desde o tutorial e depois pets competindo com outros gastos de Vitórias, mas não mostram chances. +1 Anime Eyes mostra multiplicadores de pets crescendo muito em fases avançadas, sem odds verificáveis nos quatro vídeos.
+- Fontes de terceiros de +1 Anime Eyes listam pools assimétricos de cinco pets com cauda rara (ex.: 45/32/16/6/1 em alguns ovos), mas há divergência entre guias comunitários e nenhuma confirmação oficial do Config. Usei isso só como referência de formato, não como taxa “validada”.
+- A proposta aumenta a chance de raridades superiores em ovo caro e em Metrópolis, deixando o ovo barato acessível e o Mítico raro sem ficar invisível. É um ponto inicial de balanceamento, não uma medição de mercado nem decisão final.
+
+### Pendências antes de aprovar/implementar
+
+1. Aprovar ou ajustar esta matriz.
+2. Atribuir nomes/IDs e buffs aos 48 modelos únicos, sem reutilizar modelos entre ovos.
+3. Fixar os dois preços de ovos em Vitórias por mundo após medir as metas de tempo já registradas.
+4. Definir eventual pity separadamente; atualmente esta tabela não inclui pity.
+5. Validar odds exibidas, Config e RNG do servidor como a mesma fonte; testar 3-roll e publicar odds reais dos ovos Robux antes da compra.
+
