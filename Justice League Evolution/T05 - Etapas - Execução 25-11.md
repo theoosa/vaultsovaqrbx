@@ -165,3 +165,15 @@ Place salvo **v49**, sem publicar.
 - **Trilha livre de 33 studs no meio** para seguir para a próxima etapa sem pegar pad sem querer.
 - **Testado (movimento real):** reto pelo meio da Etapa 1 até a 2 → nada pago, luta da 2 começou; por cima do pad verde → 0;
   pad da direita da Etapa 2 → +3 e lobby. Console limpo.
+
+### Pad verde 2x Vitórias (Robux) ligado (25/11, Théo: cobra por uso, 19 R$, encerra a corrida)
+- `Config.Products.DoubleWins = { ProductId = 0, PriceRobux = 19, Multiplier = 2 }`. **ProductId ainda 0**: o produto não foi
+  criado porque o token do MCP não tem a permissão `developer-product:write`. Com ID 0 o pad só avisa e não cobra.
+- Pisar no pad verde de uma etapa limpa abre a compra (uma vez por pisada). Comprou → +2× o prêmio daquela etapa, corrida
+  acaba, lobby (um pad por corrida). Com a janela aberta o pad amarelo não paga; desistiu → volta a pagar.
+- Novo `Server.ProductService`: único `ProcessReceipt` do jogo (`register(productId, apply, after)`), idempotente por
+  `DataService.claimOnce("recibo:<PurchaseId>")` e `saveNow` depois da compra. A T11 registra os outros produtos aqui.
+- Se o recibo chegar sem a janela registrada (servidor caiu no meio), paga 2× a etapa `EtapaMax` para a compra nunca ficar sem prêmio.
+- Placa do pad verde vem do Config: "2x: +N Vitórias (19 R$)".
+- **Testado:** pad verde sem produto → 0; recibo simulado → +2, lobby, corrida encerrada; mesmo recibo de novo → não pagou.
+  **Não testado:** a janela real de compra do Roblox (precisa do produto criado). Place salvo **v51**, sem publicar.
