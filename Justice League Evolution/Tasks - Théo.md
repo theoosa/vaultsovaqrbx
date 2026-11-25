@@ -110,15 +110,18 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 ### T05 · Etapas individuais e recompensa de Vitórias
 **Depende de:** T01 ✅, T02 ✅, T03 ✅. Mapa das etapas (P03) e modelos de inimigo (P06) **não bloqueiam o código**: até chegarem, usar geometria e rig R15 padrão seguindo os nomes do Contrato (como a T02 fez com as zonas) e trocar pelos do Pedro sem mudar o código
 **Destrava:** **T04** (inimigos, HP, dono da corrida), T07 e T09 (Vitórias reais), T06.3–T06.5, T08, T10 (prêmio da melhor etapa), T12
-- [ ] T05.1 Validar entrada na etapa pelo muro e requisito de Força.
-- [ ] T05.2 Criar estado individual por jogador: mundo, etapa, wave, inimigos vivos e chefe.
-- [ ] T05.3 Gerar duas waves de quatro inimigos e avançar só após limpar a wave.
-- [ ] T05.4 Gerar chefe sozinho nas etapas 5, 10 e 15 de cada mundo.
-- [ ] T05.5 Manter inimigos e dano privados para o jogador dono; validar ações no servidor.
-- [ ] T05.6 Concluir etapa e mostrar pad para coletar Vitórias.
-- [ ] T05.7 Aplicar regra de melhor etapa: recompensa da etapa atual substitui a anterior; não somar recompensas de etapas anteriores.
-- [ ] T05.8 Ao coletar, retornar ao lobby; ao morrer, retornar sem perder nem ganhar progresso/recompensa.
-- [ ] T05.9 Configurar 15 etapas por mundo (Mundo 1 etapas 1–15; Mundo 2 etapas 16–30).
+- [x] T05.1 Validar entrada na etapa pelo muro e requisito de Força.
+- [x] T05.2 Criar estado individual por jogador: mundo, etapa, wave, inimigos vivos e chefe.
+- [x] T05.3 Gerar duas waves de quatro inimigos e avançar só após limpar a wave.
+- [x] T05.4 Gerar chefe sozinho nas etapas 5, 10 e 15 de cada mundo.
+- [x] T05.5 Manter inimigos e dano privados para o jogador dono; validar ações no servidor.
+- [x] T05.6 Concluir etapa e mostrar pad para coletar Vitórias.
+- [x] T05.7 Aplicar regra de melhor etapa: recompensa da etapa atual substitui a anterior; não somar recompensas de etapas anteriores.
+- [x] T05.8 Ao coletar, retornar ao lobby; ao morrer, retornar sem perder nem ganhar progresso/recompensa.
+- [x] T05.9 Configurar 15 etapas por mundo (Mundo 1 etapas 1–15; Mundo 2 etapas 16–30).
+🟡 25/11 (Claude): T05.1–T05.9 testadas no Studio (DataStore simulado), **isolamento provado com 2 jogadores reais**; place versão 25, sem publicar. Detalhes em [[T05 - Etapas - Execução 25-11]].
+⏳ O "Pronto quando" fecha quando a T04 estiver ligada (o jogador ainda não ataca; nos testes o dano usou a API que a T04 vai usar).
+⚠️ lacunas sem dono: ataque dos inimigos contra o jogador; viagem entre mundos (portal, `Mundo` do perfil, spawn do lobby de Metrópolis).
 **Pronto quando:** um jogador completa começo ao fim, recolhe a recompensa correta e outro jogador não vê seus inimigos.
 
 ### T04 · Combate e sensação de impacto
@@ -131,7 +134,7 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 - [ ] T04.5 Ajustar pitch/feedback progressivo do combo e variação prevista no Design.
 - [ ] T04.6 Integrar animação de ataque ao estado do personagem.
 🟡 25/11 (Claude): lógica pura do combate feita e testada (`Shared.CombatRules`, 31/31), **não ligada ao jogo**. Place salvo (versão 23), sem publicar. Detalhes em [[T04 - Combate - Execução 25-11]].
-⚠️ bloqueio: a T05 (etapas, inimigos, HP e dono da corrida) não existe no place; o combate não pode ser ligado nem testado sem ela.
+✅ 25/11: a T05 já fornece inimigos reais, HP no servidor e dono da corrida (`StageService.getCombatSnapshot` / `applyEnemyDamage`). ~~⚠️ bloqueio: a T05 não existe no place.~~
 ⏳ aguardando decisão do Théo: ganho de Força por evento, raio da área, intervalo do ataque manual e regra do combo.
 **Pronto quando:** ataque válido causa dano sincronizado; spam, alvo inválido e dano adulterado são rejeitados.
 

@@ -13,6 +13,8 @@ aliases: [T05 Etapas, Prompt Mestre T05]
 
 > Versão vigente para Claude. Consulte [[Regra de trabalho - Obsidian como segundo cérebro]]. Este prompt cria as sessões reais de etapa necessárias para ligar e testar T04.
 
+> **Execução (25/11):** resultado, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
+
 ## Prompt completo
 
 ~~~text

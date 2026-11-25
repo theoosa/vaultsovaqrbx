@@ -190,6 +190,7 @@ etapa 1). **Decisão do Théo:** aceitar etapas mais rápidas com AoE, ou ajusta
    compartilham a mesma sequência? Janela de reset?
 
 ## 8. Dependência T05 — assinatura mínima esperada (proposta, não implementada)
+> **Atualização 25/11:** a T05 implementou esta interface como `StageService.getCombatSnapshot(player)` e `StageService.applyEnemyDamage(player, sessionId, enemyId, amount)` (testadas, inclusive com 2 jogadores). O bloqueio pela T05 acabou; faltam as decisões da seção 7. Ver [[T05 - Etapas - Execução 25-11]].
 O servidor de combate precisa, **por jogador**, de: a corrida/sessão ativa (ou nenhuma), a lista de inimigos dela como
 candidatos `{ id, position, hitRadius, health, authorized, invulnerable? }` e uma função que aplique o dano no HP do
 dono do inimigo de forma síncrona (`applyDamage(sessionId, enemyId, amount) → healthAfter`). A T08 precisará fornecer

@@ -50,7 +50,8 @@ replicados).
 | `AbrirOvo` | C → S | ovoId, qtd | abre ovo(s); a resposta vem em `ResultadoOvo` |
 | `ResultadoOvo` | S → C | {petId, raridade} | a UI roda a animação de suspense |
 | `EquiparPet` | C → S | petId, bool | |
-| `PegarVitorias` | C → S | — | pad da etapa (o servidor confere se a etapa foi limpa) |
+| `PegarVitorias` | C → S | — | pad da etapa (o servidor confere se a etapa foi limpa). **Implementado (T05, 25/11):** pedido com argumento é recusado; limite de 1 a cada 0,5 s; só paga com a etapa limpa e o personagem em cima do `PadVitorias` (pisar no pad também paga) |
+| `EtapaEstado` | S → C | ver "Etapas (T05)" | **novo (T05, 25/11):** estado da corrida e dos inimigos, enviado **só ao dono** |
 | `Notificar` | S → C | {texto, tipo} | toast: "Etapa 5 limpa!", "Novo herói!" |
 | `ChefeVida` | S → C | {nome, vida, max} | barra de vida do chefe |
 | `ResgatarPresente` | C → S | presenteId | presentes por tempo, diária, like/favorito |
@@ -71,6 +72,29 @@ Workspace.Mundos.Mundo1
     └── PadVitorias (Part; aparece quando a etapa é limpa)
 ```
 O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao balanceamento).
+
+### Etapas (T05, implementado em 25/11)
+Detalhes, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
+- **No place hoje:** pista graybox com `Placeholder = true` nos 30 Models, nos nomes acima. Mundo 1 em x = 0, Mundo 2
+  em x = 220, a partir de z = 30, 64 studs por etapa. **Peça extra obrigatória:** `Area` (Part invisível,
+  `CanCollide/CanTouch/CanQuery = false`) cobrindo a etapa inteira, incluindo o `Muro`. O servidor usa essa região para
+  detectar abandono. Ao trocar pelo mapa do Pedro (P03/P09), basta manter os nomes e a `Area`.
+- **Muro:** no servidor fica `CanCollide = false`. O `StageClient` deixa sólidos, **só para aquele jogador**, os muros
+  à frente da etapa permitida. A placa (`Muro.Placa.Texto`) é preenchida pelo servidor com o número e a Força do Config.
+- **Entrada / PadVitorias:** Parts invisíveis. O servidor confere a **posição** do personagem a cada 0,1 s; o cliente não
+  inicia nada. O `PadVitorias` fica invisível no servidor e o cliente do dono o mostra quando a etapa está limpa.
+- **Inimigos privados:** o servidor não cria inimigos no Workspace. O cliente do dono desenha os modelos em
+  `Workspace.EtapaLocal` (pasta local, não replica) a partir de `ReplicatedStorage.Assets` (ver "Modelos").
+- **`EtapaEstado` (S → C, só ao dono):**
+  - `{ tipo = "sessao", sessionId, mundo, etapa, etapaLocal, wave, waves, chefe, estado ("active"|"claimable"), premio, inimigos = { { id, chefe, nome, modelo, cframe, vida, max } } }`
+  - `{ tipo = "vida", sessionId, id, vida, max, derrotado }`
+  - `{ tipo = "fim", motivo ("coletou"|"morte"|"respawn"|"abandono"), sessionId, vitorias? }`
+- **`ChefeVida`** é enviado ao dono quando o chefe nasce e a cada dano.
+- **Toasts da T05 (`Notificar`):** `sucesso` "✅ Etapa 1 limpa! Pegue 1 Vitórias no pad ou arrisque a Etapa 2." ·
+  `sucesso` "🏆 +3 Vitórias! (Etapa 2)" · `aviso` "Você caiu! Nada foi perdido: sua Força e suas Vitórias continuam." ·
+  `aviso` "Você saiu da etapa. A corrida acabou sem prêmio."
+- **API do servidor (T04):** `StageService.getCombatSnapshot(player)` e
+  `StageService.applyEnemyDamage(player, sessionId, enemyId, amount)` (ver a nota da T05).
 
 ### Zonas de treino (T02, implementado em 22/11)
 - A `Zona` de cada estação é uma **Part invisível** (`Anchored`, `CanCollide = false`) que cobre a área onde o jogador
@@ -180,9 +204,16 @@ usar os mesmos cinco `tipo` (ou acrescentar um novo, registrando aqui).
 notifica a liberação) e `RebirthService.petSlots(player)` (T09).
 
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
+> **Mudança 25/11 (T05):** inimigos e chefes agora ficam em **`ReplicatedStorage.Assets`** (não em `ServerStorage`),
+> porque o cliente do dono precisa deles para desenhar os inimigos privados. Heróis e pets continuam como abaixo até as
+> tasks deles decidirem.
 - `Herois.<HeroiId>`: modelo R15 (ou HumanoidDescription) com o mesmo nome do Config.
-- `Inimigos.Mundo1.<id>` e `Chefes.Mundo1.<id>`: rigs R15 com Humanoid, `HumanoidRootPart` e a altura padrão do
-  Roblox. As animações do Théo usam esse rig.
+- `ReplicatedStorage.Assets.Inimigos.Mundo<n>.<qualquer nome>`: rigs R15 com Humanoid, `HumanoidRootPart` e a altura
+  padrão do Roblox. As animações do Théo usam esse rig. Todos os modelos da pasta entram em rodízio pelos spawns S1–S4;
+  a hitbox é medida do tamanho do modelo. **Ao entregar, apagar os `*Placeholder` da pasta.**
+- `ReplicatedStorage.Assets.Chefes.Mundo<n>.<BossId>`: o nome é o `Id` do chefe no Config (`Penguin`, `Riddler`,
+  `Joker`, `LexLuthorArmor`, `Metallo`, `Brainiac`). Se não houver, usa o primeiro modelo da pasta (hoje o
+  `ChefePlaceholder`).
 - `Pets.<petId>`: modelo pequeno com `PrimaryPart`.
 
 ## UI (`StarterGui`) — o Pedro faz, o Théo liga
