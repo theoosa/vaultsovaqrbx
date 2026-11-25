@@ -124,3 +124,7 @@ Pedido do Pedro: UI igual à da comunidade no Figma, só trocando as cores. Tudo
 - **Texto:** Fredoka One branco, contorno preto 3 px e **sombra projetada** (cópia preta 3 px abaixo), como o "SHOP" do Figma.
 - **Funções:** `UIKit.bloco`, `UIKit.painel`, `UIKit.texto`, `UIKit.preco`, `UIKit.icone`, `UIKit.pop`, `UIKit.feedback`, `UIKit.ligarEscala`.
 - ⏳ **Textura de studs:** hoje usa `rbxassetid://3014551673` (provisória). A nossa, igual à do Figma (stud quadrado com bisel), está em `Referencias/stud_tile.png`: **subir no Roblox (Asset Manager → Import) e trocar `UIKit.STUD`** — o Roblox não aceitou envio automático.
+
+### Ajustes 25/11 (tarde)
+- **Degradê mais forte:** `UIKit.gradiente(claro, escuro)` — claro em cima, meio em 45%, e a ponta de baixo escurece mais 22% (`UIKit.FORCA_DEGRADE = 0.78`; menor = mais forte). A **borda clara interna continua igual**.
+- **Brilho animado:** as 2 faixas diagonais de cada bloco atravessam da esquerda para a direita e voltam ao lugar a cada ~3,5 s (`UIKit.BRILHO_INTERVALO`), em onda pela tela, só com a tela aberta (`UIKit.ligarBrilho`).
