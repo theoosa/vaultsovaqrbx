@@ -48,6 +48,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** as 15 arenas estão acessíveis e o código encontra cada ponto esperado.
 
 ### P04 · HUD e feedback visual
+> 25/11: HUD, Rebirth e Loja Robux refeitos no padrão **UIKit v3** (Figma da comunidade + nossa paleta). Ver [[Guia Visual - P01 (UI Stud)]].
 - [x] P04.1 Criar HUD permanente para Força, Vitórias, Rebirth e multiplicador. *(25/11, v2 no estilo Venom/Avengers — `StarterGui.HUD`: menu 2×3 à esquerda, Vitórias, barra de Força embaixo enchendo até o `RebirthRequisito`, "%" no botão Rebirth. Lê `Forca`/`Vitorias`/`Rebirths`/`MultTotal`/`RebirthRequisito`; testado em Play)*
 - [ ] P04.2 Criar sistema visual de notificações/toasts.
 - [ ] P04.3 Criar barra de vida e nome do chefe.
@@ -117,7 +118,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] P11.1 Criar tela de presentes por tempo com contagem para o próximo prêmio.
 - [ ] P11.2 Criar telas de recompensa diária, like/favorito/grupo e estado resgatado.
 - [ ] P11.3 Criar tela de códigos com entrada, enviar, sucesso e erro.
-- [ ] P11.4 Criar página de loja Robux para passes e produtos aprovados.
+- [ ] P11.4 Criar página de loja Robux para passes e produtos aprovados. *(25/11 — visual pronto em `StarterGui.LojaRobux` (cópia do layout do Figma: Pacote inicial + 2 ofertas + abas laterais), abre pelo botão Loja do HUD. ⏳ Preços/produtos de EXEMPLO até a T11 do Théo definir `Config.Products`)*
 - [ ] P11.5 Integrar estados às APIs/nomes combinados no Contrato e adaptar ao celular.
 **Pronto quando:** telas representam estados reais de disponibilidade, resgate e compra sem prometer recompensa inválida.
 
