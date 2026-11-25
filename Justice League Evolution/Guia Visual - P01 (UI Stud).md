@@ -23,7 +23,7 @@ Hub: [[Projeto - Justice League Evolution]] · [[Tasks - Pedro]] · [[Tasks - Th
 - **UI:** Cartoon Mobile Game · Glossy Arcade · Beveled · Stud-Inspired · Embossed/Raised Pattern · Rounded Display Typography
 - **Ícones:** Cartoon Illustration · Stylized 2D · Glossy Cartoon · 3D Illustrated · Exaggerated Cartoon Shapes · Mobile Game Icon Design
 - **Objetos 3D:** Stylized Low Poly · Stylized Mid Poly · Cartoon 3D Props · Geometric · Modular · Stylized Game Asset Design
-
+       
 Só estilo artístico; paleta, luz, materiais e técnica são decididos com o Pedro.
 
 ## Receita da UI stud (resumo do vídeo de referência)
