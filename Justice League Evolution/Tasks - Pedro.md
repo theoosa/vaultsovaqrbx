@@ -48,10 +48,10 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** as 15 arenas estão acessíveis e o código encontra cada ponto esperado.
 
 ### P04 · HUD e feedback visual
-> 25/11: HUD, Rebirth e Loja Robux refeitos no padrão **UIKit v3** (Figma da comunidade + nossa paleta). Ver [[Guia Visual - P01 (UI Stud)]].
+> 25/11: HUD, Rebirth, Loja Robux, Heróis, Pets, Abertura de ovo, Presentes, Códigos, Mundos, Notificações e Barra do chefe no padrão **UIKit v3** (Figma da comunidade + nossa paleta). Ver [[Guia Visual - P01 (UI Stud)]].
 - [x] P04.1 Criar HUD permanente para Força, Vitórias, Rebirth e multiplicador. *(25/11, v2 no estilo Venom/Avengers — `StarterGui.HUD`: menu 2×3 à esquerda, Vitórias, barra de Força embaixo enchendo até o `RebirthRequisito`, "%" no botão Rebirth. Lê `Forca`/`Vitorias`/`Rebirths`/`MultTotal`/`RebirthRequisito`; testado em Play)*
-- [ ] P04.2 Criar sistema visual de notificações/toasts.
-- [ ] P04.3 Criar barra de vida e nome do chefe.
+- [x] P04.2 Criar sistema visual de notificações/toasts. *(25/11 — `StarterGui.Notificacoes`, ouve `Remotes.Notificar`; até 3 toasts, cor por tipo; testado com mensagem real do HeroService)*
+- [x] P04.3 Criar barra de vida e nome do chefe. *(25/11 — `StarterGui.BarraChefe`, ouve `Remotes.ChefeVida {nome, vida, max}`, some com vida 0)*
 - [x] P04.4 Adicionar estados de hover, clique e feedback visual dos botões. *(hover cresce 6%, clique encolhe 8%; botões do menu abrem a tela do Contrato se ela existir)*
 - [ ] P04.5 Ajustar escala e disposição para celular primeiro e desktop depois. *(UIScale automática pela altura da tela, base 720 px; ⏳ falta testar no Device Emulator e num celular de verdade)*
 - ⏳ Ícones do HUD são **emoji provisórios** (`Icone.Placeholder`): trocar pelos ícones finais no estilo Glossy Cartoon.
@@ -79,9 +79,9 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** todos os modelos necessários aos dois mundos e Abismo são encontrados pelo ID e podem ser spawnados.
 
 ### P07 · Lojas, rebirth e abertura de ovos
-- [ ] P07.1 Construir loja de heróis com próximo desbloqueio em destaque e estados bloqueado/comprável/possuído/equipado.
-- [ ] P07.2 Construir loja de pets com ovos, custo, raridades e estado de compra.
-- [ ] P07.3 Construir animação de ovo: suspense, tremer, rachar e revelar resultado.
+- [x] P07.1 Construir loja de heróis com próximo desbloqueio em destaque e estados bloqueado/comprável/possuído/equipado. *(25/11 — `StarterGui.LojaHerois`: abas Gotham/Metrópolis, 12 cards por mundo vindos de `Config.Heroes`, estados EQUIPADO/EQUIPAR/PRÓXIMO/BLOQUEADO, clique → `ComprarHeroi`)*
+- [x] P07.2 Construir loja de pets com ovos, custo, raridades e estado de compra. *(25/11 — `StarterGui.LojaPets`: ovo do mundo atual + chances do Config, inventário com equipar via `EquiparPet`, slots de `SlotsPet`)*
+- [x] P07.3 Construir animação de ovo: suspense, tremer, rachar e revelar resultado. *(25/11 — `StarterGui.AberturaOvo`, disparada por `ResultadoOvo`; aceita fila de vários resultados)*
 - [x] P07.4 Construir painel de rebirth com requisito e comparação antes/depois. *(25/11 — `StarterGui.Rebirth` + `RebirthController` (abrir/fechar/atualizar). Lê `Rebirths`, `MultRebirth`, `MultRebirthProximo`, `Forca`, `RebirthRequisito` do RebirthService; botão chama `Remotes.Rebirth`. "Pular Rebirth" espera o produto de Robux (T11). ⚠️ Théo: conferir — o painel mostrou x1 → x3 no rebirth 0→1, o Design diz 1+n = x2)*
 - [ ] P07.5 Ligar atualização de tela aos eventos/atributos definidos no Contrato.
 **Pronto quando:** cada tela mostra dados reais e reflete compra, equipar, rebirth e resultado de ovo.
@@ -115,9 +115,9 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** dez pets distintos correspondem aos IDs do Config e podem ser exibidos sem colisão visual incômoda.
 
 ### P11 · Presentes, códigos, diária e loja Robux
-- [ ] P11.1 Criar tela de presentes por tempo com contagem para o próximo prêmio.
+- [x] P11.1 Criar tela de presentes por tempo com contagem para o próximo prêmio. *(25/11 — `StarterGui.Presentes`, marcos de `Config.Rewards.TimePlayed` + `SegundosJogados`, contagem ao vivo; acende o "!" do HUD)*
 - [ ] P11.2 Criar telas de recompensa diária, like/favorito/grupo e estado resgatado.
-- [ ] P11.3 Criar tela de códigos com entrada, enviar, sucesso e erro.
+- [x] P11.3 Criar tela de códigos com entrada, enviar, sucesso e erro. *(25/11 — `StarterGui.Codigos`; ⏳ falta o Théo definir o remote do resgate, ver Contrato)*
 - [ ] P11.4 Criar página de loja Robux para passes e produtos aprovados. *(25/11 — visual pronto em `StarterGui.LojaRobux` (cópia do layout do Figma: Pacote inicial + 2 ofertas + abas laterais), abre pelo botão Loja do HUD. ⏳ Preços/produtos de EXEMPLO até a T11 do Théo definir `Config.Products`)*
 - [ ] P11.5 Integrar estados às APIs/nomes combinados no Contrato e adaptar ao celular.
 **Pronto quando:** telas representam estados reais de disponibilidade, resgate e compra sem prometer recompensa inválida.
