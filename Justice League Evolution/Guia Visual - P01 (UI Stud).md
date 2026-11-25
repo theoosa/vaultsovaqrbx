@@ -115,3 +115,12 @@ Ideia central: **studs só no topo (header) e nos botões/ícones**, nunca no pa
 - **Texto** Fredoka One branco com contorno preto 2 px; rótulo do botão **sobreposto na base** do bloco; selos ("!", "27%") no canto.
 - **Painéis:** fundo escuro `#2B2D42`, contorno preto 3 px, header stud azul `#457B9D` com ícone + título à esquerda, **X rosa pequeno** dentro do header; conteúdo em blocos stud; botão de ação verde `#2BB673` e botão Robux amarelo lado a lado. Abre com um "pop" (escala 0,7 → 1).
 - Receita técnica: textura `rbxassetid://3014551673`, `ScaleType = Tile`, `TileSize = 16×16`, `ImageTransparency = 0.15`, `UICorner 5`, `UIStroke` preto 2, `Labio` = cor × 0,62, `Brilho` = cor clareada 55%.
+
+## 🧱 UIKit — padrão final (v3, 25/11): cópia do Figma "Roblox Stud Style Shop UI (Community)" com a nossa paleta
+Pedido do Pedro: UI igual à da comunidade no Figma, só trocando as cores. Tudo é gerado pelo módulo **`ReplicatedStorage.Shared.UIKit`** (também serve em runtime para criar cards).
+- **Bloco (receita do Figma):** quina **reta** (sem arredondar), contorno preto 3 px, degradê vertical cor clara → cor escura, textura de studs por cima, **borda interna de 3 px na cor clara**, **lábio** escuro de 6 px embaixo, 2 faixas de brilho diagonal.
+- **Pares de cor (claro → escuro):** azul `#5C9DFF→#1D4ED8` · amarelo `#FFD86B→#E39B12` · vermelho `#FF6B6B→#C21F1F` · roxo `#B67CFF→#6A1FB0` · laranja `#FFAE7A→#D95F2B` · verde `#46FF6E→#1E953C` (comprar) · céu `#7CC6EE→#2F6E93` (header) · rosa `#FF6FD8→#B0249A`.
+- **Painel:** header stud céu largo + **X vermelho separado** do mesmo tamanho ao lado, fundo `#2B2D42` com contorno preto 4 px, conteúdo em cards stud, abre com "pop".
+- **Texto:** Fredoka One branco, contorno preto 3 px e **sombra projetada** (cópia preta 3 px abaixo), como o "SHOP" do Figma.
+- **Funções:** `UIKit.bloco`, `UIKit.painel`, `UIKit.texto`, `UIKit.preco`, `UIKit.icone`, `UIKit.pop`, `UIKit.feedback`, `UIKit.ligarEscala`.
+- ⏳ **Textura de studs:** hoje usa `rbxassetid://3014551673` (provisória). A nossa, igual à do Figma (stud quadrado com bisel), está em `Referencias/stud_tile.png`: **subir no Roblox (Asset Manager → Import) e trocar `UIKit.STUD`** — o Roblox não aceitou envio automático.
