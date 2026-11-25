@@ -117,7 +117,7 @@ Pet   = { Id, Mundo, Raridade, BonusTreino, Modelo }
 Ovo   = { Id, Mundo, PrecoVitorias, ChancesPorRaridade, Conteudo }
 ```
 
-- **Heróis (decisão do Théo, 25/11):** 12 por mundo; multiplicador de treino por posição global `1.08 ^ GlobalOrder` (1,08× no primeiro até ~6,34× no 24º). O incremento percentual é constante, sem reiniciar no Mundo 2. Custos atuais não mudam nesta alteração; medir custo em clears e confrontar com o tempo-alvo do primeiro herói (~3 min) e a curva de dificuldade/recompensa.
+- **Heróis (decisão do Théo, 25/11; implementado no Config em 25/11, v37):** 12 por mundo; multiplicador de treino por posição global `1.08 ^ GlobalOrder` (`Config.Heroes.MultiplierGrowthFactor`) (1,08× no primeiro até ~6,34× no 24º). O incremento percentual é constante, sem reiniciar no Mundo 2. Custos atuais não mudam nesta alteração; medir custo em clears e confrontar com o tempo-alvo do primeiro herói (~3 min) e a curva de dificuldade/recompensa.
 - **Pets:** 5 por mundo; bônus menor que herói, com raridade e custo legíveis. Definir limite e regra de composição antes de escolher valores. Evitar que ovos aleatórios sejam obrigatórios para vencer.
 - Definir o que acontece com duplicatas, e se ovo pode ser comprado repetidamente antes de fechar as chances.
 - Em cada mundo, oferecer custo de herói e ovo como escolhas concorrentes: medir se o jogador consegue comprar ambos em ritmo razoável ou se a escolha cria uma espera excessiva.

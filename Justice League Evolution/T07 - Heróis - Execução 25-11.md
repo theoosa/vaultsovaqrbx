@@ -29,3 +29,10 @@ tags: [roblox, justice-league-evolution, T07, herois, sistema-solar/lua, orbita/
 
 ## Próxima ordem
 T07 continua em andamento; concluir validação e avatar quando P05 estiver no place. Depois, avançar para T09 conforme a ordem do quadro. T17 está alinhada por decisão de Théo e não deve voltar à fila imediata. T05 está concluída e T04 v29 permanece com os valores registrados no relatório próprio.
+
+## Atualização T07.1 (25/11, Claude)
+Fórmula `1.08 ^ GlobalOrder` aplicada no Config (place versão 37) e verificada em [[T07.1 - Catálogo de Heróis]]. Durante a
+verificação, o `HeroService` foi exercitado em Play: a compra de Robin e Batgirl pelo `ComprarHeroi` descontou 3 + 9 Vitórias,
+equipou e mudou o treino (2,70 e 2,916/s); re-equipar Robin voltou a 2,70/s. Isso é evidência parcial para T07.2/T07.4, mas
+os playtests completos delas (saldo insuficiente, ordem, spam, duplicidade, reconexão) **não** foram feitos e as caixas
+continuam abertas.
