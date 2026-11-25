@@ -29,6 +29,13 @@ https://www.youtube.com/watch?v=Yu2feBEzlFU
 https://www.youtube.com/watch?v=NTqvb_SFcPo ("Noob VS Max Level in Roblox Avengers Evolution")
 ✅ Estudado (combate: auto-ataque + ataque manual) → [[T04 - Prompt Mestre de Combate]]
 
+Justice League Evolution — estudo de rebirths para avançar nas esteiras, progressão etc. (Théo, 2026-11-25):
+https://youtu.be/kulnzTLqVoA (Eyes Evolution)
+https://youtu.be/lL1H1mQBn68 (Eyes Evolution)
+https://youtu.be/fzVqdexAAAE (Avengers Evolution)
+https://youtu.be/robrZ5G6g-M (Avengers Evolution)
+⏳ Em estudo
+
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
 ⚙️ Processo: [[_Como estudo os vídeos]]
