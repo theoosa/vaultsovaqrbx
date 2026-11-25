@@ -3,7 +3,7 @@ tipo: tasks
 projeto: Justice League Evolution
 responsavel: Théo
 papel: back-end, mecânicas, animação, sistema inovador
-atualizado_em: 2026-11-23
+atualizado_em: 2026-11-25
 tags: [roblox, justice-league-evolution, tasks, sistema-solar/lua, orbita/p6]
 orbita: lua
 planeta: ["[[Planeta 6 - Métricas e Processo]]", "[[Planeta 7 - Produção - Arte e Técnica]]"]
@@ -19,9 +19,35 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - **Théo define e escreve os prompts de geração**; Pedro produz interface, mapas e modelos usando esses prompts. Théo integra mecânicas e scripts no contrato compartilhado.
 - Nenhuma tarefa ou entregável do escopo original foi removida. A divisão em subtarefas serve para tornar progresso, ordem e pendências visíveis.
 
-## Domingo 22/11 — fundação e preparação
+## ⚠️ Regra de ordem (25/11/2026)
+Em 25/11 a T04 (combate) foi começada antes da T05 (etapas e inimigos), da qual ela depende, e ficou impossível de
+testar. Para isso não se repetir:
+1. **A ordem deste quadro é a ordem de execução.** Ela segue as dependências, não os dias. Os dias antigos ficam no
+   [[Cronograma - Testers 25-11 e Lançamento 26-11]]; para as tasks do Théo, vale a ordem abaixo.
+2. **Antes de começar qualquer task, conferir a linha "Depende de" no place real** (scripts, objetos, Config), não
+   só nas caixas marcadas. Se uma dependência não existir: **parar e fazer a dependência primeiro, ou avisar o
+   Théo**, em vez de construir a task pela metade.
+3. Placeholder de mapa ou modelo **que segue o Contrato** não é dependência faltando (dá para trocar depois sem mudar
+   código). Sistema de jogo faltando **é**.
+4. Cada task diz o que **destrava**: ao terminar uma, a próxima é a primeira da ordem cujas dependências estão prontas.
+
+## Mapa de dependências
+```text
+T01 ✅ → T02 ✅ → T03 ✅
+T17 (prompts) ─────────────→ Pedro P05/P06/P10 → modelos para T05/T06/T07/T09
+T02 + T03 → T05 etapas/inimigos → T04 combate → T06 animações → T08 Abismo
+                   ├→ T07 heróis ─┐
+                   └→ T09 pets ───┴→ T10 recompensas → T11 monetização → T12 analytics → T15 admin
+T16.1–T16.2 (decisão, cedo) ……… T16.3–T16.4 depois do loop jogável
+Tudo → T13 playtest/build → T14 publicação
+```
+
+## Fase 0 — Fundação ✅
+Base que tudo usa: dados, Força e rebirth.
 
 ### T01 · Fundação, configuração e persistência
+**Depende de:** —
+**Destrava:** todas as tasks
 - [x] T01.1 Criar o place do jogo e as pastas compartilhadas conforme o Contrato.
 - [x] T01.2 Criar ReplicatedStorage.Shared.Config para valores de treino, rebirth, etapas, heróis, pets, preços e recompensas.
   - [x] Centralizar parâmetros de treino, estações, rebirth e liberação de mundos.
@@ -39,17 +65,9 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 ⏳ Falta só o teste com **DataStore real**, que precisa de um universo de teste separado.
 **Pronto quando:** entrar, alterar progresso, sair e voltar mantém os dados; dois servidores não sobrescrevem a mesma sessão.
 
-### T17 · Pacotes de prompts e especificações para produção do Pedro
-- [ ] T17.1 Definir guia visual comum: estilo, proporções, materiais, paleta, nível de detalhe e restrições etárias.
-- [ ] T17.2 Escrever prompts individuais para os 24 heróis usando a lista aprovada no Design; nomes de saída iguais aos IDs do Config.
-- [ ] T17.3 Escrever prompts para famílias de inimigos e os seis chefes, com variações legíveis por mundo/etapa.
-- [ ] T17.4 Escrever prompts dos dez pets após Pedro definir e registrar a lista de espécies em P10.1.
-- [ ] T17.5 Entregar para Pedro pacote com prompt, referência, nome de arquivo/ID, rig, escala e checklist de importação por ativo.
-**Pronto quando:** Pedro consegue gerar cada ativo sem adivinhar estilo, nome, rig ou destino; listas e IDs batem com Config e Contrato.
-
-## Segunda 23/11 — progressão e combate
-
 ### T02 · Treino e Força
+**Depende de:** T01 ✅
+**Destrava:** T03, T04 (Força), T05 (comparar com Força recomendada), T06.1
 - [x] T02.1 Configurar estações com multiplicador e requisito mínimo de rebirth (valores/teste: [[T02 - Fórmula de Treino e Handoff para Claude]]).
 - [x] T02.2 Implementar treino por clique validado e limitado pelo servidor.
 - [x] T02.3 Implementar ganho contínuo/parado previsto no Design, validado no servidor.
@@ -62,6 +80,8 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** oito verificações do [[T02 - Fórmula de Treino e Handoff para Claude]] passam no Studio, sem ganho forjado ou fora da estação, e os tempos de progressão ficam dentro das metas ou têm ajuste justificado.
 
 ### T03 · Rebirth
+**Depende de:** T01 ✅, T02 ✅
+**Destrava:** estações por rebirth, slots da T09, acesso ao Mundo 2 (T05 chama `RebirthService.refreshProgression`)
 - [x] T03.1 Validar requisito e pedido no servidor.
 - [x] T03.2 Zerar Força e aplicar multiplicador permanente conforme Config.
 - [x] T03.3 Liberar estação e slots de pet correspondentes.
@@ -71,21 +91,25 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 ⏳ Ficam com outras tasks: portal do Mundo 2 (mapa do Pedro), T05 chamar `RebirthService.refreshProgression` ao vencer etapa, tela de Rebirth (P04) e o significado do "×" do HUD (`MultTotal`).
 **Pronto quando:** rebirth válido aplica todas as mudanças uma vez; inválido não altera dados.
 
-### T04 · Combate e sensação de impacto
-- [ ] T04.1 Receber pedido de ataque e validar estado, alvo, alcance e intervalo no servidor.
-- [ ] T04.2 Calcular e aplicar dano exclusivamente no servidor.
-- [ ] T04.3 Implementar sequência de combo e variação de dano configurável.
-- [ ] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
-- [ ] T04.5 Ajustar pitch/feedback progressivo do combo e variação prevista no Design.
-- [ ] T04.6 Integrar animação de ataque ao estado do personagem.
-🟡 25/11 (Claude): lógica pura do combate feita e testada (`Shared.CombatRules`, 31/31), **não ligada ao jogo**. Place salvo (versão 23), sem publicar. Detalhes em [[T04 - Combate - Execução 25-11]].
-⚠️ bloqueio: a T05 (etapas, inimigos, HP e dono da corrida) não existe no place; o combate não pode ser ligado nem testado sem ela.
-⏳ aguardando decisão do Théo: ganho de Força por evento, raio da área, intervalo do ataque manual e regra do combo.
-**Pronto quando:** ataque válido causa dano sincronizado; spam, alvo inválido e dano adulterado são rejeitados.
+## Fase 1 — Destravar o Pedro e as decisões
+Primeiro o que bloqueia outra pessoa ou outra task: prompts para o Pedro gerar os modelos, e as decisões do Théo (sistema inovador T16.1–T16.2, na Fase 4, e as 4 decisões de combate da T04).
 
-## Terça 24/11 — conteúdo jogável
+### T17 · Pacotes de prompts e especificações para produção do Pedro
+**Depende de:** Design (lista final de heróis/vilões) ✅, P01 guia visual ✅; **T17.4 aguarda P10.1** (espécies dos pets)
+**Destrava:** Pedro: P05 heróis, P06 inimigos/chefes, P10 pets → assets reais para T05, T06, T07, T09
+- [ ] T17.1 Definir guia visual comum: estilo, proporções, materiais, paleta, nível de detalhe e restrições etárias.
+- [ ] T17.2 Escrever prompts individuais para os 24 heróis usando a lista aprovada no Design; nomes de saída iguais aos IDs do Config.
+- [ ] T17.3 Escrever prompts para famílias de inimigos e os seis chefes, com variações legíveis por mundo/etapa.
+- [ ] T17.4 Escrever prompts dos dez pets após Pedro definir e registrar a lista de espécies em P10.1.
+- [ ] T17.5 Entregar para Pedro pacote com prompt, referência, nome de arquivo/ID, rig, escala e checklist de importação por ativo.
+**Pronto quando:** Pedro consegue gerar cada ativo sem adivinhar estilo, nome, rig ou destino; listas e IDs batem com Config e Contrato.
+
+## Fase 2 — Loop jogável (treinar → lutar → Vitórias → gastar)
+Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o combate; com Vitórias reais, T07 e T09 dão onde gastá-las.
 
 ### T05 · Etapas individuais e recompensa de Vitórias
+**Depende de:** T01 ✅, T02 ✅, T03 ✅. Mapa das etapas (P03) e modelos de inimigo (P06) **não bloqueiam o código**: até chegarem, usar geometria e rig R15 padrão seguindo os nomes do Contrato (como a T02 fez com as zonas) e trocar pelos do Pedro sem mudar o código
+**Destrava:** **T04** (inimigos, HP, dono da corrida), T07 e T09 (Vitórias reais), T06.3–T06.5, T08, T10 (prêmio da melhor etapa), T12
 - [ ] T05.1 Validar entrada na etapa pelo muro e requisito de Força.
 - [ ] T05.2 Criar estado individual por jogador: mundo, etapa, wave, inimigos vivos e chefe.
 - [ ] T05.3 Gerar duas waves de quatro inimigos e avançar só após limpar a wave.
@@ -97,7 +121,46 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T05.9 Configurar 15 etapas por mundo (Mundo 1 etapas 1–15; Mundo 2 etapas 16–30).
 **Pronto quando:** um jogador completa começo ao fim, recolhe a recompensa correta e outro jogador não vê seus inimigos.
 
+### T04 · Combate e sensação de impacto
+**Depende de:** **T05** (inimigos com HP no servidor e dono da corrida) + decisões de combate do Théo (ganho de Força por golpe, raio, intervalo manual, combo). Lógica pura já pronta em `Shared.CombatRules`
+**Destrava:** T06.2, T08, T13 (loop completo treinar → lutar → Vitórias)
+- [ ] T04.1 Receber pedido de ataque e validar estado, alvo, alcance e intervalo no servidor.
+- [ ] T04.2 Calcular e aplicar dano exclusivamente no servidor.
+- [ ] T04.3 Implementar sequência de combo e variação de dano configurável.
+- [ ] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
+- [ ] T04.5 Ajustar pitch/feedback progressivo do combo e variação prevista no Design.
+- [ ] T04.6 Integrar animação de ataque ao estado do personagem.
+🟡 25/11 (Claude): lógica pura do combate feita e testada (`Shared.CombatRules`, 31/31), **não ligada ao jogo**. Place salvo (versão 23), sem publicar. Detalhes em [[T04 - Combate - Execução 25-11]].
+⚠️ bloqueio: a T05 (etapas, inimigos, HP e dono da corrida) não existe no place; o combate não pode ser ligado nem testado sem ela.
+⏳ aguardando decisão do Théo: ganho de Força por evento, raio da área, intervalo do ataque manual e regra do combo.
+**Pronto quando:** ataque válido causa dano sincronizado; spam, alvo inválido e dano adulterado são rejeitados.
+
+### T07 · Personagens jogáveis
+**Depende de:** T05 (Vitórias de verdade para comprar); T07.3 depende dos modelos P05 do Pedro
+**Destrava:** multiplicador de herói no treino, T11, T13
+- [ ] T07.1 Configurar catálogo, ordem, custo e multiplicador para os 24 heróis.
+- [ ] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
+- [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
+- [ ] T07.4 Replicar `HeroiAtual` e multiplicador ao treino.
+- [ ] T07.5 Persistir posse e herói equipado.
+**Pronto quando:** comprar, equipar, reentrar e treinar mantém posse, avatar e multiplicador corretos.
+
+### T09 · Pets
+**Depende de:** T05 (Vitórias), T03 ✅ (slots por rebirth); modelos P10 + T17.4 para a parte visual
+**Destrava:** T10 (ovo nos presentes), T11, T13
+- [ ] T09.1 Configurar ovos por mundo, catálogo, raridade, custo e multiplicador.
+- [ ] T09.2 Sortear no servidor com pesos do Config.
+- [ ] T09.3 Comprar/abrir ovo e enviar `ResultadoOvo` para animação da UI.
+- [ ] T09.4 Implementar inventário, equipar/desequipar, limite de slots por rebirth e multiplicadores.
+- [ ] T09.5 Persistir pets, equipamentos e resultados; tratar espaço cheio.
+**Pronto quando:** compra, sorteio, resultado, equipar e reentrada preservam o pet sem permitir sorteio pelo cliente.
+
+## Fase 3 — Sensação
+Animações sobre o combate e os inimigos que já existem.
+
 ### T06 · Animações
+**Depende de:** T06.1 só depende da T02 ✅ (pode ser feita já); T06.2 depende da T04; T06.3–T06.5 dependem da T05 e dos rigs P05/P06; T06.6 dos modelos finais
+**Destrava:** sensação de impacto da T04, intro/telegrafia dos chefes, T08, T13
 - [ ] T06.1 Animação de treino por estação.
 - [ ] T06.2 Animação de combo/ataque do jogador.
 - [ ] T06.3 Reação de dano e morte/sumiço cartunesco de inimigos.
@@ -106,15 +169,22 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T06.6 Conferir retarget e reprodução em avatar/modelo real em Play.
 **Pronto quando:** todas as animações do escopo reproduzem no rig final sem partes desconectadas nem estados presos.
 
-### T07 · Personagens jogáveis
-- [ ] T07.1 Configurar catálogo, ordem, custo e multiplicador para os 24 heróis.
-- [ ] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
-- [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
-- [ ] T07.4 Replicar `HeroiAtual` e multiplicador ao treino.
-- [ ] T07.5 Persistir posse e herói equipado.
-**Pronto quando:** comprar, equipar, reentrar e treinar mantém posse, avatar e multiplicador corretos.
+## Fase 4 — Retenção, modo cooperativo e sistema inovador
+Precisam do loop completo para ter o que recompensar e reaproveitar.
+
+### T10 · Presentes, códigos, diária e ranking
+**Depende de:** DataService ✅ (`claimOnce`, diária, boosts); T05 (diária paga pela melhor etapa); T09 (presentes que dão ovo)
+**Destrava:** T11, T12, T13
+- [ ] T10.1 Recompensas por tempo de sessão com temporizador e resgate único.
+- [ ] T10.2 Recompensa diária com janela/estado persistido.
+- [ ] T10.3 Recompensas de like, favorito e grupo conforme verificações disponíveis.
+- [ ] T10.4 Resgate de códigos com validação no servidor, expiração e uso único.
+- [ ] T10.5 Ranking com fonte de dados definida e atualização segura.
+**Pronto quando:** cada recompensa cumpre elegibilidade e não pode ser repetida por reenvio ou reentrada.
 
 ### T08 · Abismo cooperativo opcional (escopo de lançamento)
+**Depende de:** T04, T05, T06 (reaproveita inimigos, chefes e animações); P08 mapa/UI do Abismo
+**Destrava:** T13
 - [ ] T08.1 Definir acesso pelo portal e requisito de entrada.
 - [ ] T08.2 Criar grupo de 1–4 por convite/amigos e fila de matchmaking.
 - [ ] T08.3 Criar ciclo de andar/câmara/ondas reutilizando inimigos e chefes existentes.
@@ -124,25 +194,21 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T08.7 Salvar progresso e validar resultado/recompensas no servidor.
 **Pronto quando:** dois jogadores entram juntos, limpam uma câmara, recebem o mesmo resultado válido e a recompensa persiste.
 
-## Quarta 25/11 — sistemas complementares e build de teste
+### T16 · Sistema inovador
+**Depende de:** **T16.1–T16.2: decisão do Théo, fazer cedo** (destrava P15 do Pedro); T16.3–T16.4 dependem do loop jogável (T04, T05) e de P15
+**Destrava:** T13
+- [ ] T16.1 Théo define a proposta e regra central em [[Design - Core Loop e Sistemas#7. Sistema inovador ❓ (do Théo)]].
+- [ ] T16.2 Especificar estados, dados, UI necessária, balanceamento e casos extremos.
+- [ ] T16.3 Implementar módulo e integração de servidor.
+- [ ] T16.4 Integrar a representação visual do Pedro e validar o ciclo completo.
+**Pronto quando:** proposta aprovada pelo Théo está jogável, integrada e coberta por critérios de aceitação antes do lançamento.
 
-### T09 · Pets
-- [ ] T09.1 Configurar ovos por mundo, catálogo, raridade, custo e multiplicador.
-- [ ] T09.2 Sortear no servidor com pesos do Config.
-- [ ] T09.3 Comprar/abrir ovo e enviar `ResultadoOvo` para animação da UI.
-- [ ] T09.4 Implementar inventário, equipar/desequipar, limite de slots por rebirth e multiplicadores.
-- [ ] T09.5 Persistir pets, equipamentos e resultados; tratar espaço cheio.
-**Pronto quando:** compra, sorteio, resultado, equipar e reentrada preservam o pet sem permitir sorteio pelo cliente.
-
-### T10 · Presentes, códigos, diária e ranking
-- [ ] T10.1 Recompensas por tempo de sessão com temporizador e resgate único.
-- [ ] T10.2 Recompensa diária com janela/estado persistido.
-- [ ] T10.3 Recompensas de like, favorito e grupo conforme verificações disponíveis.
-- [ ] T10.4 Resgate de códigos com validação no servidor, expiração e uso único.
-- [ ] T10.5 Ranking com fonte de dados definida e atualização segura.
-**Pronto quando:** cada recompensa cumpre elegibilidade e não pode ser repetida por reenvio ou reentrada.
+## Fase 5 — Monetização, medição e eventos
+Ligam-se a sistemas que já precisam existir.
 
 ### T11 · Monetização
+**Depende de:** os sistemas que cada benefício liga: T02 (2x Força, auto-treino), T05 (2x Vitórias), T09 (slot de pet), T10 (boosts)
+**Destrava:** T13
 - [ ] T11.1 Configurar passes e produtos aprovados no Design, seção 9.
 - [ ] T11.2 Implementar `ProcessReceipt` idempotente com persistência de recibos processados.
 - [ ] T11.3 Ligar cada benefício comprado ao sistema correspondente.
@@ -150,13 +216,28 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** recibo válido concede uma vez e compra não confirmada não concede benefício.
 
 ### T12 · Analytics/funil
+**Depende de:** os eventos medidos precisam existir: T02, T03, T05, T07, T09
+**Destrava:** T13 (funil conferido no playtest)
 - [ ] T12.1 Definir eventos e nomes comuns para entrada, treino, etapa, vitória, herói, rebirth e Mundo 2.
 - [ ] T12.2 Registrar primeiro evento por jogador sem enviar dados pessoais desnecessários.
 - [ ] T12.3 Registrar progressão e abandono por etapa para análise do funil.
 - [ ] T12.4 Conferir eventos em sessão de teste.
 **Pronto quando:** uma sessão completa produz sequência consultável dos marcos do funil.
 
+### T15 · Admin abuse/evento ao vivo
+**Depende de:** T02 e T05 (o boost global multiplica treino/Vitórias)
+**Destrava:** T13, T14 (evento ao vivo)
+- [ ] T15.1 Criar comando restrito a IDs autorizados.
+- [ ] T15.2 Implementar boost global 2x/3x com duração, aviso e encerramento.
+- [ ] T15.3 Implementar acionamento de evento ao vivo e validar abuso/permissões.
+**Pronto quando:** jogador sem permissão não executa comandos; evento começa e termina corretamente.
+
+## Fase 6 — Teste e lançamento
+Só com tudo acima pronto.
+
 ### T13 · Playtest e build para testers
+**Depende de:** **todas as tasks acima prontas**
+**Destrava:** T14
 - [ ] T13.1 Percorrer conta nova do primeiro treino ao Mundo 2 e Abismo.
 - [ ] T13.2 Verificar metas de tempo e primeiro ganho do Design.
 - [ ] T13.3 Testar PC, celular de baixo desempenho e interface sem som.
@@ -164,31 +245,11 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] T13.5 Corrigir bloqueadores e preparar build/envio para testers.
 **Pronto quando:** fluxo completo não tem bloqueador conhecido e a build de quarta está acessível aos testers.
 
-## Quinta 26/11 — lançamento
-
 ### T14 · Correções e publicação
+**Depende de:** T13
+**Destrava:** lançamento
 - [ ] T14.1 Consolidar feedback por severidade e reproduzir bugs.
 - [ ] T14.2 Corrigir bugs bloqueadores e de perda/duplicação de progresso.
 - [ ] T14.3 Fazer passagem final de PC/celular e confirmar versão publicada.
 - [ ] T14.4 Publicar e conferir entrada de jogador novo e métricas básicas.
 **Pronto quando:** experiência publicada abre e o fluxo central funciona na versão pública.
-
-### T15 · Admin abuse/evento ao vivo
-- [ ] T15.1 Criar comando restrito a IDs autorizados.
-- [ ] T15.2 Implementar boost global 2x/3x com duração, aviso e encerramento.
-- [ ] T15.3 Implementar acionamento de evento ao vivo e validar abuso/permissões.
-**Pronto quando:** jogador sem permissão não executa comandos; evento começa e termina corretamente.
-
-## Sistema inovador — desenho pendente, entrega mantida no escopo
-
-### T16 · Sistema inovador
-- [ ] T16.1 Théo define a proposta e regra central em [[Design - Core Loop e Sistemas#7. Sistema inovador ❓ (do Théo)]].
-- [ ] T16.2 Especificar estados, dados, UI necessária, balanceamento e casos extremos.
-- [ ] T16.3 Implementar módulo e integração de servidor.
-- [ ] T16.4 Integrar a representação visual do Pedro e validar o ciclo completo.
-**Pronto quando:** proposta aprovada pelo Théo está jogável, integrada e coberta por critérios de aceitação antes do lançamento.
-
-
-
-
-
