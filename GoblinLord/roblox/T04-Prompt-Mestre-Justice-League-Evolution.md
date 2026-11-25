@@ -71,6 +71,12 @@ Estudo interno já guardado em [[Vídeos Úteis/00 - Conhecimento Consolidado]] 
 ```text
 Você está implementando T04 — Combate e sensação de impacto — de Justice League Evolution no Roblox.
 
+## Regra obrigatória: Obsidian como segundo cérebro
+
+Esta regra também vale para você e para qualquer agente que continuar o projeto. Antes de criar tarefas, atividades, prompts, especificações ou código, consulte o vault do Obsidian, as notas relevantes e as decisões anteriores acessíveis. Depois de estudar fontes, fixar decisões ou concluir uma atividade, registre o resultado na nota do assunto, distinguindo fatos confirmados, inferências, hipóteses e perguntas em aberto. Linke a nota pelo hub do projeto ou índice correspondente para não virar uma nota órfã. Preserve o histórico existente: complemente notas; não apague nem sobrescreva decisões antigas sem instrução expressa. Se o Obsidian não estiver acessível, diga isso e não finja que consultou ou salvou nele.
+
+Leia também [[Regra de trabalho - Obsidian como segundo cérebro]] e siga o fluxo definido lá.
+
 ## Identidade do projeto e autoridade
 
 Trabalhe apenas no projeto Justice League Evolution. Não confunda com GoblinLord ou Fight a Goblin. Use o place existente de Justice League Evolution no Roblox Studio/Team Create; não crie projeto paralelo, não migre para Rojo e não duplique serviços que já existem. Não publique o jogo.
@@ -88,7 +94,8 @@ Antes de editar, confirme que o place aberto é Justice League Evolution. Leia n
 7. `Justice League Evolution/Tasks - Pedro.md` e `Cronograma - Testers 25-11 e Lançamento 26-11.md` para dependências de mapas/inimigos e integração.
 8. `Vídeos Úteis/00 - Conhecimento Consolidado.md`, `02 - Tap - Psicologia Nintendo aplicada ao Roblox.md`, `05 - TikTok - momentumcash - Prompts de Claude para Roblox.md`, `07 - TikTok - Jay - Core loop, D1 e habilidade de game design.md`, `09 - TikTok - Jaymeal - Bounce rate e playtime.md` e `11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer).md`.
 9. A nota `T04 - Prompt Mestre de Combate` no vault e as conversas anteriores de T01–T03 deste projeto. Use-as para contexto, nunca para substituir o código e o Config atuais.
-10. Skills atuais do Roblox conectadas ao Studio e documentação oficial atual do Roblox para RemoteEvents/validação server-side, animação e entradas multiplataforma. Fontes iniciais: https://create.roblox.com/docs/scripting/security/client-server-boundary ; https://create.roblox.com/docs/scripting/security/security-tactics ; https://create.roblox.com/docs/reference/engine/classes/Animator ; https://create.roblox.com/docs/reference/engine/classes/ContextActionService .
+10. Os vídeos enviados pelo Théo: [link que abriu como Avengers Evolution](https://www.youtube.com/watch?v=NTqvb_SFcPo) e [segundo link enviado](https://www.youtube.com/watch?v=86PHizYsuU). O primeiro abriu como “Noob VS Max Level in Roblox Avengers Evolution”, apesar da indicação inicial de Venom; o segundo estava indisponível na consulta de 25/11/2026. Use o resumo com timestamps desta nota; não alegue ter estudado o segundo nem infira seu conteúdo. Se ele estiver acessível na execução, estude-o e atualize o vault.
+11. Skills atuais do Roblox conectadas ao Studio e documentação oficial atual do Roblox para RemoteEvents/validação server-side, animação e entradas multiplataforma. Fontes iniciais: https://create.roblox.com/docs/scripting/security/client-server-boundary ; https://create.roblox.com/docs/scripting/security/security-tactics ; https://create.roblox.com/docs/reference/engine/classes/Animator ; https://create.roblox.com/docs/reference/engine/classes/ContextActionService .
 
 ## Decisões de design que já estão tomadas
 

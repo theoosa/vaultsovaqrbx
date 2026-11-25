@@ -30,6 +30,7 @@ os heróis da Liga da Justiça.
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
 | [[T02 - Fórmula de Treino e Handoff para Claude]] | Fórmula e handoff testável para a task T02 — Treino |
 | [[T04 - Prompt Mestre de Combate]] | Contrato de T04, decisões de auto-ataque, ganho de Força e estudos de referência |
+| [[Regra de trabalho - Obsidian como segundo cérebro]] | Regra geral: consultar o vault antes e registrar atividades, decisões e aprendizados depois | 
 | [[Tasks - Pedro]] | Interface, mapa, modelos de personagem |
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
 | [[Descrição da Página do Jogo]] | Texto da página Roblox em inglês e português, com versão curta e referências |

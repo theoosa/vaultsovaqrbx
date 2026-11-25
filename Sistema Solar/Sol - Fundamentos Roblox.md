@@ -28,5 +28,6 @@ Cada lei aponta pro planeta onde ela é aprofundada.
 7. **IA acelera, mas não substitui habilidade de game design.** (Jay #07) → [[Planeta 7 - Produção - Arte e Técnica]]
 
 ## Luas do Sol
+- [[Regra de trabalho - Obsidian como segundo cérebro]]: consultar e atualizar o vault é obrigatório antes/depois de gerar tarefas, prompts e atividades; preserve a história e ligue notas aos hubs.
 - [[00 - Conhecimento Consolidado]]: a síntese de todos os estudos, organizada por tema. Contém também a seção
   *Aplicação direta: Fight a Goblin*, que é do projeto (ver contradição 6 no [[Sistema Solar Roblox]]).

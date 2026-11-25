@@ -115,3 +115,5 @@ delas quebrariam.
    números e casos reais. A nota não muda de pasta.
 4. O que valer pra qualquer jogo entra no [[00 - Conhecimento Consolidado]]; o planeta ganha o link.
 5. Nota velha ou superada → aviso de asteroide no topo. Nunca apagar.
+6. Antes de gerar atividades, tarefas, prompts ou código, consultar [[Regra de trabalho - Obsidian como segundo cérebro]]; depois registrar decisões e aprendizados e ligar a nota ao hub. Esta regra vale para toda a IA que trabalhar no vault.
+
