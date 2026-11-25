@@ -23,9 +23,9 @@ https://www.youtube.com/watch?v=y5wP36RV49s (+1 Slayer Evolution)
 
 Justice League Evolution — referências enviadas pelo Théo (2026-11-25):
 https://www.youtube.com/watch?v=QxIJF52JiaI
-⏳ A estudar
+✅ Estudado → [[12 - YouTube - BayoBlox - Evolui de Noob a Venom]]
 https://www.youtube.com/watch?v=Yu2feBEzlFU
-⏳ A estudar
+✅ Estudado → [[13 - YouTube - Venom Evolution - Novo Mundo 3]]
 https://www.youtube.com/watch?v=NTqvb_SFcPo ("Noob VS Max Level in Roblox Avengers Evolution")
 ✅ Estudado (combate: auto-ataque + ataque manual) → [[T04 - Prompt Mestre de Combate]]
 

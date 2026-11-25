@@ -166,3 +166,9 @@ Registrar por conta nova: segundos até primeira vitória, cada herói, primeiro
 4. P10.1 escolhe as dez espécies/nomes finais de pets antes da geração dos modelos; os IDs atuais são provisórios.
 5. A economia do Abismo e os IDs/preços de produtos Robux serão definidos nas tarefas específicas.
 
+
+
+
+## Estudos novos: Venom Evolution (25/11/2026)
+
+[[12 - YouTube - BayoBlox - Evolui de Noob a Venom]] e [[13 - YouTube - Venom Evolution - Novo Mundo 3]] foram conferidos em transcrições automáticas com timestamps. Evidência: evoluir combina nível e Vitórias; formas mudam visual; treino alterna com etapas. O primeiro fala em formas 4×/8×/32× antes do Mundo 2 e 99× depois; o segundo mostra esteiras 8×/10× em sessão avançada. Não são fórmulas de herói ou custos copiáveis. Proposta limpa de Gotham em [[T07.1 - Catálogo de Heróis]]; não aplicada, Config v37 ainda 1.08^GlobalOrder.

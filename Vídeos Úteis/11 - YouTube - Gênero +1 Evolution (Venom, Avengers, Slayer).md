@@ -122,3 +122,11 @@ sobram e falta nível (Venom, 13:19). O jogo alterna o gargalo para nunca ficar 
   - **Não usar Venom como referência de combate de JLE.** O estilo de combate não é o desejado e, conforme esclarecido pelo Théo, Venom não tem combate automático. A cena em que uma habilidade ativada faz Venom sair do avatar é uma habilidade acionada pelo jogador, não auto-ataque por proximidade. Avengers é a referência para o combate automático próximo do inimigo e o ataque manual extra.
   - A Hive Queen (12:04–12:55) tem objetivos em fases envolvendo Tesla, útil como observação geral de design de chefes, fora da decisão de combate T04.
 - As definições de JLE — auto-ataque por proximidade, clique manual como ataque extra e ganho de Força uma vez por evento aceito — vêm das decisões explícitas do Théo, não de fórmulas demonstradas nesses vídeos. Estudo registrado em paráfrase e timestamps, sem transcrição integral.
+
+
+
+## Dois vídeos novos de Venom Evolution (25/11/2026)
+
+- [[12 - YouTube - BayoBlox - Evolui de Noob a Venom]]: 40:08, progressão inicial. A transcrição automática veio em inglês por dublagem; números incertos foram anotados com ressalva. Fala de nível + Vitórias e formas 4×/8×/32× antes do Mundo 2; 99× aparece depois.
+- [[13 - YouTube - Venom Evolution - Novo Mundo 3]]: cerca de 53 min, começa com Mundos 1 e 2 concluídos; mostra evento, esteiras 8×/10× e o Mundo 3. Não representa onboarding nem economia sem boost.
+- Nenhum demonstra fórmula de heróis do JLE. O painel recomendado de Gotham está em [[T07.1 - Catálogo de Heróis]]. A fala sobre autoataque no primeiro vídeo fica fora do estudo de combate e não substitui as decisões do Théo.

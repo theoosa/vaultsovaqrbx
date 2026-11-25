@@ -142,3 +142,9 @@ Premissa: girar pets e traits, usar armas fortes para farmar bosses cada vez mai
 - [ ] **TikTok orgânico** com o Goblin Lord como personagem reconhecível + hook de curiosidade. (#05)
 - [ ] **Loja clara** (o que faz, preço, por quê) + **teste em celular fraco** com o VFX do combate ligado. (#05)
 - [ ] **Teste "isso é IA?"** nas armas dos 4 mundos: o mesmo estilo de arte em todas. (#05)
+
+
+
+## Justice League Evolution — estudos novos (25/11/2026)
+
+QxIJF52JiaI e Yu2feBEzlFU foram estudados em transcrições automáticas completas; resumos por timestamp em [[12 - YouTube - BayoBlox - Evolui de Noob a Venom]] e [[13 - YouTube - Venom Evolution - Novo Mundo 3]]. Ambos são Venom Evolution: um mostra o início, outro começa após Mundos 1 e 2. Sustentam qualitativamente nível + Vitórias, mudanças visuais e alternância treino/etapas. Eventos, boosts e esteiras pagas impedem copiar os números como economia-base. Painel recomendado de Gotham: [[T07.1 - Catálogo de Heróis]].
