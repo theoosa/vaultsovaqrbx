@@ -117,7 +117,7 @@ Pet   = { Id, Mundo, Raridade, BonusTreino, Modelo }
 Ovo   = { Id, Mundo, PrecoVitorias, ChancesPorRaridade, Conteudo }
 ```
 
-- **Atualização (25/11, v43):** Gotham agora usa os **valores explícitos do painel do Théo** (multiplicadores 1,5×, 2×, 2,5×, 3×, 4×, 5×, 7×, 10×, 13×, 18×, 24×, 32× e preços arredondados); a curva 1,08ⁿ abaixo ficou como histórico. Metrópolis aguarda balanceamento. Ver [[T07.1 - Catálogo de Heróis]].
+- **Atualização (25/11, v43):** Gotham agora usa os **valores explícitos do painel do Théo** (multiplicadores 1,5×, 2×, 2,5×, 3×, 4×, 5×, 7×, 10×, 13×, 18×, 24×, 32× e preços arredondados); a curva 1,08ⁿ abaixo ficou como histórico. Metrópolis aguarda balanceamento. Ver [[T07.1 - Catálogo de Heróis]]. **Robin custa 0** desde a v44 (decisão do Design).
 - ~~**Heróis (decisão do Théo, 25/11; implementado no Config em 25/11, v37):**~~ 12 por mundo; multiplicador de treino por posição global `1.08 ^ GlobalOrder` (`Config.Heroes.MultiplierGrowthFactor`) (1,08× no primeiro até ~6,34× no 24º). O incremento percentual é constante, sem reiniciar no Mundo 2. Custos atuais não mudam nesta alteração; medir custo em clears e confrontar com o tempo-alvo do primeiro herói (~3 min) e a curva de dificuldade/recompensa.
 - **Pets:** 5 por mundo; bônus menor que herói, com raridade e custo legíveis. Definir limite e regra de composição antes de escolher valores. Evitar que ovos aleatórios sejam obrigatórios para vencer.
 - Definir o que acontece com duplicatas, e se ovo pode ser comprado repetidamente antes de fechar as chances.
