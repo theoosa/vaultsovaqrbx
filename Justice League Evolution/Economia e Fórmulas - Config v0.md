@@ -22,6 +22,9 @@ O ciclo público é treino em máquinas → força/nível → derrotar waves e l
 A descrição pública resume +1 Strength por clique, força tornando ataques mais fortes, desbloqueio de heróis e mundos ao derrotar inimigos, Wins, pets, títulos e rebirth. [histórico da descrição](https://baseplate.tools/en/games/10773620119)
 
 **Aplicável aqui:** deixar a relação Força → dano intuitiva e dar progressão paralela por heróis, pets e rebirth. A descrição pública não informa custos, HP, curvas nem fórmula de rebirth; não há base para tratar números exatos como referência confirmada.
+**Observação visual de gameplay (print enviado pelo Théo, 25/11):** no Mundo 1, a primeira melhoria é `+1/clique`; a parede de melhorias sobe em degraus visíveis de ganho (`+2`, `+4`, `+9`, `+20`, `+48`, `+120`, `+300`, `+800`, `+2.2K`, `+6.4K`, `+19K`, `+60K` por clique). Tratar esta leitura como transcrição visual aproximada do print; confirmar rótulos/custos em vídeo ou no jogo antes de usar números exatos.
+
+**Limite da comparação:** o print mostra ganhos de Strength por clique e uma escada de upgrades do Mundo 1. Não mostra a fórmula de multiplicador dos heróis, nem prova como herói aumenta treino. Usar como referência qualitativa de degraus de progressão legíveis/recompensadores; não copiar a sequência diretamente para `StrengthMultiplier` de JLE.
 
 ### +1 Slayer Evolution (assumi que é este o “Slayers Evolution” citado)
 
@@ -114,7 +117,7 @@ Pet   = { Id, Mundo, Raridade, BonusTreino, Modelo }
 Ovo   = { Id, Mundo, PrecoVitorias, ChancesPorRaridade, Conteudo }
 ```
 
-- **Heróis:** 12 por mundo; progressão de multiplicador monotônica, mas com ganhos decrescentes. Preço medido em clears do melhor estágio disponível, não apenas em “número bonito”. Jogador deve comprar um primeiro herói perto da meta já definida de ~3 min.
+- **Heróis (decisão do Théo, 25/11):** 12 por mundo; multiplicador de treino por posição global `1.08 ^ GlobalOrder` (1,08× no primeiro até ~6,34× no 24º). O incremento percentual é constante, sem reiniciar no Mundo 2. Custos atuais não mudam nesta alteração; medir custo em clears e confrontar com o tempo-alvo do primeiro herói (~3 min) e a curva de dificuldade/recompensa.
 - **Pets:** 5 por mundo; bônus menor que herói, com raridade e custo legíveis. Definir limite e regra de composição antes de escolher valores. Evitar que ovos aleatórios sejam obrigatórios para vencer.
 - Definir o que acontece com duplicatas, e se ovo pode ser comprado repetidamente antes de fechar as chances.
 - Em cada mundo, oferecer custo de herói e ovo como escolhas concorrentes: medir se o jogador consegue comprar ambos em ritmo razoável ou se a escolha cria uma espera excessiva.

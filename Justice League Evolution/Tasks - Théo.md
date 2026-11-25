@@ -151,7 +151,7 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 ### T07 · Personagens jogáveis
 **Depende de:** T05 (Vitórias de verdade para comprar); T07.3 depende dos modelos P05 do Pedro
 **Destrava:** multiplicador de herói no treino, T11, T13
-- [x] T07.1 Configurar catálogo, ordem, custo e multiplicador para os 24 heróis. (Config já existente, conferido no place: 24 IDs, ordem por mundo, preço/requisito e multiplicador derivados do ranking; lista e caminho em [[T07.1 - Catálogo de Heróis]].)
+- [ ] T07.1 Atualizar a fórmula de multiplicador dos 24 heróis no Config para `1.08 ^ GlobalOrder`; catálogo, ordem, custos e requisitos estão listados em [[T07.1 - Catálogo de Heróis]].
 - [ ] T07.2 Validar compra com Vitórias no servidor e impedir compra duplicada/custo negativo.
   🟡 25/11: implementado em `Server.HeroService`: lê somente o ID do remote, valida perfil/mundo/etapa/ordem/saldo, limita frequência, cobra uma vez e equipa. Playtest ainda pendente.
 - [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
