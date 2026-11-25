@@ -157,3 +157,11 @@ essa regra sem perguntar — não fazer de novo. O pad fica no meio do corredor:
 **Testado (movimento real):** passar por cima do pad 1 a caminho da 2 → +1, lobby, corrida encerrada; desviando do pad 1 →
 limpou 1 e 2, pisou no pad 2 → 1→4 (+3), lobby, Muro 1 aberto, Muros 2/3 trancados, barreira amarela de novo. Console limpo.
 Place salvo **v49**, sem publicar.
+
+### Pads menores nas laterais + espaço do pad 2x Robux (25/11, Théo)
+- `PadVitorias` agora **7×7** (médio-pequeno), **à direita** de quem anda pela etapa (x = −20 do centro).
+- Novo `PadVitoriasRobux` **7×7 à esquerda** (x = +20), verde, "2x VITÓRIAS (Robux)", atributo `Placeholder = true`.
+  **Ainda não cobra nem paga** — falta o produto de Robux (T11) e a decisão de como ele funciona.
+- **Trilha livre de 33 studs no meio** para seguir para a próxima etapa sem pegar pad sem querer.
+- **Testado (movimento real):** reto pelo meio da Etapa 1 até a 2 → nada pago, luta da 2 começou; por cima do pad verde → 0;
+  pad da direita da Etapa 2 → +3 e lobby. Console limpo.
