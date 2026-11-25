@@ -157,6 +157,7 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
   🟡 25/11: implementado em `Server.HeroService`: lê somente o ID do remote, valida perfil/mundo/etapa/ordem/saldo, limita frequência, cobra uma vez e equipa. Playtest ainda pendente.
 - [ ] T07.3 Implementar equipar herói possuído e troca de avatar com os modelos de Pedro.
   🟡 Equipamento lógico implementado junto da compra; troca de aparência bloqueada: `ReplicatedStorage.Assets` ainda não contém modelos de heróis P05.
+  🟡 25/11 (Claude): **galeria provisória** (24 bonecos cinza nos lobbies, placa com ×mult/preço/etapa e prompt E que compra/equipa pelo `HeroService`) testada no Play; v39. A troca de aparência continua aguardando P05. Ver [[T07 - Heróis - Execução 25-11]].
 - [ ] T07.4 Replicar `HeroiAtual` e multiplicador ao treino.
   🟡 Serviço publica `HeroiAtual`, `HeroiMultiplicador`, inventário e recalcula `ForcaPorSegundo`/`MultTotal`; falta validar em Play.
 - [ ] T07.5 Persistir posse e herói equipado.

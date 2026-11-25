@@ -228,6 +228,13 @@ usar os mesmos cinco `tipo` (ou acrescentar um novo, registrando aqui).
 `RebirthService.refreshProgression(player)` (a T05 chama depois de subir `EtapaMax`; publica `Mundo2Liberado` e
 notifica a liberação) e `RebirthService.petSlots(player)` (T09).
 
+
+### Galeria de heróis provisória (T07, 25/11)
+Detalhes em [[T07 - Heróis - Execução 25-11]].
+- `Workspace.Mundos.Mundo<n>.Lobby.Herois.<HeroId>` (Model, `Placeholder = true`): `Pedestal` com `ProximityPrompt` **"Prompt"**, `Boneco` (R15 cinza) e `Placa` (BillboardGui com TextLabels `Mult`, `Preco`, `Status`).
+- **Para o Pedro trocar a aparência sem quebrar nada:** manter o **nome do Model = HeroId**, o `Pedestal.Prompt` e a `Placa` com esses três TextLabels (ou avisar para ajustarmos o `HeroGalleryClient`). O `Boneco` pode ser trocado pelo modelo do P05 à vontade.
+- O servidor (`HeroGalleryServer`) escreve `Mult`/`Preco` a partir do Config e liga o prompt a `HeroService.request(player, heroId)` (mesma validação do `ComprarHeroi`). O cliente (`HeroGalleryClient`) escreve o `Status` e o `ActionText` de cada jogador.
+
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 > **Mudança 25/11 (T05):** inimigos e chefes agora ficam em **`ReplicatedStorage.Assets`** (não em `ServerStorage`),
 > porque o cliente do dono precisa deles para desenhar os inimigos privados. Heróis e pets continuam como abaixo até as
