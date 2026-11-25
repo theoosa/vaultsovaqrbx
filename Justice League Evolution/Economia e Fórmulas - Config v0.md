@@ -104,7 +104,7 @@ MultRebirth(n) = MultBase × CrescimentoMult^n
 - Manter como requisitos explícitos o total de rebirths, Força necessária e desbloqueios associados.
 - Rebirth zera Força; preserva Vitórias, heróis e pets; concede o novo multiplicador permanente.
 - Estação e slots de pet liberam nos marcos já propostos no Design (slots extras nos rebirths 2 e 5).
-- Escolher o crescimento do requisito junto ao ganho de multiplicador e às estações. Meta: primeiro rebirth em **5–8 min**, sem deixar os rebirths seguintes ficarem exponencialmente mais demorados nem triviais.
+- Escolher o crescimento do requisito junto ao ganho de multiplicador e às estações. A meta antiga de primeiro rebirth em **5–8 min está superada**. Meta atual do Théo: primeiro rebirth muito rápido, perto de **1 min**; depois, os ciclos devem crescer progressivamente e de forma perceptível. Ver [[Progressão - Auditoria completa de curva, rebirths e máquinas]].
 - Comparar 3 cenários de curva no Config antes de escolher: (A) requisito ×4 e mult linear, hipótese atual; (B) requisito ×3 e mult ×2; (C) requisito por marcos de etapa, com prêmio de mult tabelado. O C é mais controlável e facilita ajustar o ritmo sem números gigantes.
 
 ### 5. Heróis, pets e preços
@@ -158,7 +158,7 @@ Cada sistema lê daqui; fórmulas puras ficam em módulos separados e o servidor
 
 ## Playtest que calibra as fórmulas
 
-Registrar por conta nova: segundos até primeira vitória, cada herói, primeiro rebirth, cada boss e fim de mundo; número de tentativas; tempo por clear; Força e Vitórias ao entrar/sair; estação e multiplicadores usados. Testar jogador que treina muito e jogador que avança cedo. Alvos atuais do Design: 1ª vitória <60 s, primeiro herói ~3 min, primeiro rebirth 5–8 min, Mundo 1 em ~45–60 min.
+Registrar por conta nova: segundos até primeira vitória, cada herói, primeiro rebirth, cada boss e fim de mundo; número de tentativas; tempo por clear; Força e Vitórias ao entrar/sair; estação e multiplicadores usados. Testar jogador que treina muito e jogador que avança cedo. Alvos históricos conflitantes: primeiro rebirth 5–8 min e Mundo 1 45–60 min. Metas atuais: primeiro rebirth perto de 1 min e Gotham em 30–45 min. Ver [[Progressão - Auditoria completa de curva, rebirths e máquinas]].
 
 ## Pendências após o Config v0
 
@@ -215,3 +215,9 @@ Esta correção prevalece sobre qualquer nota anterior que fale em cinco pets po
 ## Odds v2 — proposta Codex para revisão (25/11/2026)
 
 Nova proposta para os oito pools: seis pets/raridades por ovo (Comum, Incomum, Raro, Épico, Lendário, Mítico), sem modelo repetido. Odds por resultado e pendências de aprovação estão em [[T09 - Pets - Evidências e Probabilidades]]. Não implementar como decisão aprovada antes da revisão do Théo.
+
+
+## Correção de progressão — máquinas e tempos (25/11/2026)
+
+A sequência de requisitos das máquinas é 0, 2, 8, 14, 20 e 26 rebirths. Esses são marcos de desbloqueio; não atribuir multiplicadores novos sem conferir Config/place. A decisão mais recente de treino registra estação inicial 2× e estação de grupo opcional 4×. A antiga meta de primeiro rebirth em 5–8 min foi substituída por ~1 min. Gotham: alvo atual 30–45 min. A curva completa precisa ser simulada com heróis, máquinas, vitórias e pets. [[Progressão - Auditoria completa de curva, rebirths e máquinas]]
+

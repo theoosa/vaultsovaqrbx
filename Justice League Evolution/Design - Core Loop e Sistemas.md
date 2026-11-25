@@ -226,7 +226,7 @@ Valores de combate v0: intervalo de ataque 0,65 s; dano por golpe = Força × 0,
 - ⚠️ A simulação de ritmo existente ([[T01.2 - Config v0 e Handoff para Claude]], rebalanceamento de 23/11) é anterior
   ao combate real e não mede onde a dificuldade "vira" perto dos 10 min. Falta refazê-la com os tempos de combate medidos.
 
-Metas de playtest: 1ª vitória abaixo de 60 s; primeiro herói por volta de 3 min; primeiro rebirth entre 5–8 min; fim do Mundo 1 em 45–60 min. Ajustar tabela como conjunto após medir tempo, taxa de clear e gastos, sem alegar que o valor teórico comprova diversão ou retenção.
+Metas históricas de playtest: 1ª vitória abaixo de 60 s; primeiro herói por volta de 3 min; primeiro rebirth entre 5–8 min; fim do Mundo 1 em 45–60 min. **Superadas nas metas conflitantes:** primeiro rebirth perto de 1 min e Gotham em 30–45 min. A auditoria atual de progressão e a simulação pendente estão em [[Progressão - Auditoria completa de curva, rebirths e máquinas]]. Ajustar a tabela como conjunto após medir tempo, taxa de clear e gastos.
 
 ## Diretriz registrada — ritmo inicial e comportamento básico dos inimigos (25/11)
 
@@ -303,3 +303,15 @@ Esta correção prevalece sobre qualquer nota anterior que fale em cinco pets po
 ## Odds v2 — proposta Codex para revisão (25/11/2026)
 
 Nova proposta para os oito pools: seis pets/raridades por ovo (Comum, Incomum, Raro, Épico, Lendário, Mítico), sem modelo repetido. Odds por resultado e pendências de aprovação estão em [[T09 - Pets - Evidências e Probabilidades]]. Não implementar como decisão aprovada antes da revisão do Théo.
+
+
+## Auditoria atual da progressão (25/11/2026)
+
+A auditoria timestampada, decisões recentes e pendências da simulação estão em [[Progressão - Auditoria completa de curva, rebirths e máquinas]]. Decisões vigentes: primeiro rebirth perto de 1 minuto; máquinas permanentes nos rebirths 0/2/8/14/20/26. A máquina de grupo 2× é separada. A simulação antiga de 23/11 não inclui essa escada completa e não fecha a curva final.
+
+
+
+## Marcos de desbloqueio das máquinas (Théo, 25/11/2026)
+
+Decisão atual: máquina inicial liberada com 0 rebirths, segunda máquina com 2, depois novos desbloqueios a cada aproximadamente 6 rebirths: 8, 14, 20 e 26. Isto define os requisitos de desbloqueio; **não define nem confirma os multiplicadores de cada máquina**. A proposta mais recente da estação inicial é 2× e da estação opcional de grupo é 4×. Reconciliar os valores das máquinas permanentes com o Config/place antes de alterar o balanceamento. A máquina de grupo é separada da sequência. Ver [[Progressão - Auditoria completa de curva, rebirths e máquinas]].
+
