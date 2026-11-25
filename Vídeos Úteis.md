@@ -34,7 +34,7 @@ https://youtu.be/kulnzTLqVoA (Eyes Evolution)
 https://youtu.be/lL1H1mQBn68 (Eyes Evolution)
 https://youtu.be/fzVqdexAAAE (Avengers Evolution)
 https://youtu.be/robrZ5G6g-M (Avengers Evolution)
-⏳ Em estudo
+✅ Estudado → [[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]
 
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]

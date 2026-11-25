@@ -27,6 +27,7 @@ Princípios: [[00 - Conhecimento Consolidado#2. Core loop e primeiros minutos]] 
 ## 🌙 Luas — Justice League Evolution
 - [[Design - Core Loop e Sistemas]]: treino → Força → etapas → Vitórias (só vale a maior) → heróis/pets → rebirth.
 - [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]: loop do gênero, "pegar agora ou arriscar", ganchos de retenção.
+- [[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]: rebirth +1× linear pedindo nível; estações liberadas por nº de rebirths dão os saltos; ~12 rebirths para fechar o Mundo 1 (Avengers).
 
 ## ☄️ Cometas
 - [[09 - TikTok - Jaymeal - Bounce rate e playtime]]: tutorial por ação, funis, FOMO, competição entre jogadores.

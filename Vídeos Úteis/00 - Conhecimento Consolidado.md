@@ -68,6 +68,10 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
   Evolution caiu para ~275 CCU em 4 meses sem update. Os que vivem lançam **um mundo novo a cada 1–2 semanas** com
   admin abuse. Monetização típica: estações de treino pagas, 2x vitórias, slots extras e muitos produtos baratos
   (Venom: 5 passes, 36 produtos, Top Earning #91). (#11)
+- **Rebirth fraco, estação forte:** em Eyes e Avengers Evolution o rebirth dá só **+1× linear** e pede **nível**; o
+  crescimento forte vem das **estações de treino liberadas por número de rebirths** (Avengers: 50× com 10 rebirths,
+  400× com 25, 900× com 32). O jogador rebirtha para alcançar a próxima estação. Avengers fecha o Mundo 1 com ~12
+  rebirths; Eyes com ~50 (auto rebirth). (#14)
 - **Loja estilo cardápio de fast food / loja mobile:** pouca escolha, hierarquia clara, cada item mostra o que faz, o
   preço e por que vale. (@momentumcash #05)
 
@@ -148,3 +152,8 @@ Premissa: girar pets e traits, usar armas fortes para farmar bosses cada vez mai
 ## Justice League Evolution — estudos novos (25/11/2026)
 
 QxIJF52JiaI e Yu2feBEzlFU foram estudados por meio de transcrições automáticas, com análise dos trechos relevantes e resumos por timestamp em [[12 - YouTube - BayoBlox - Evolui de Noob a Venom]] e [[13 - YouTube - Venom Evolution - Novo Mundo 3]]. Ambos são Venom Evolution: um mostra o início, outro começa após Mundos 1 e 2. Sustentam qualitativamente nível + Vitórias, mudanças visuais e alternância treino/etapas. Eventos, boosts e esteiras pagas impedem copiar os números como economia-base. Painel recomendado de Gotham: [[T07.1 - Catálogo de Heróis]].
+**Rebirths e esteiras (25/11, pedido do Théo):** [[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]
+— 4 vídeos (2 Eyes, 2 Avengers). Nos dois jogos o rebirth pede nível e soma só +1× (mult = rebirths + 1); as estações
+liberadas por número de rebirths dão os saltos (Avengers 50×/R10, 400×/R25, 600×/R26, 900×/R32). O pad de Vitórias pega
+no pisar e o jogador desvia dele para seguir lutando (confirma a regra de um pad por corrida). 💡 O Config do JLE hoje usa
+rebirth ×3 geométrico com requisito ×4: considerar rebirth linear + estações por marco de rebirth, simulando antes.

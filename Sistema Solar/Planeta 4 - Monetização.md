@@ -26,6 +26,7 @@ Princípios: [[00 - Conhecimento Consolidado#4. Progressão e monetização]] ·
 ## 🌙 Luas — Justice League Evolution
 - [[Design - Core Loop e Sistemas]] (seção 9): passes e produtos **propostos** (não aprovados).
 - [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]: estações pagas, 2x vitórias, 5 passes e 36 produtos no Venom.
+- [[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]: x2 Vitórias (pass), x2 stage wins, poções, auto clicker, skip de rebirth, morph limitado com estoque.
 
 ## ☄️ Cometas
 - [[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]: loja no estilo cardápio de fast food / loja mobile; debate de 3 agentes sobre monetização.
