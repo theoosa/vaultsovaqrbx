@@ -4,7 +4,7 @@ projeto: Justice League Evolution
 task: T04
 responsavel: Théo
 atualizado_em: 2026-11-25
-estado: integrada-falta-combo-som-animacao
+estado: integrada-pendente-limpeza-combo-legado-som-animacao
 tags: [roblox, justice-league-evolution, combate, t04, sistema-solar/lua, orbita/p7]
 orbita: lua
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
@@ -280,7 +280,7 @@ cadência do auto. Não rebalanceei: é decisão do Théo (ex.: intervalo do man
 | 11 | Plataformas | **PARCIAL** | PC ✅; controle ✅ (teclas simuladas pelo Studio, sem controle físico); **toque NÃO TESTADO** (precisa do emulador de dispositivo). Feedback legível sem som ✅ (captura de tela: barra 6/30, "COMBO x6") |
 | 12 | Regressão | **PASSOU** | treino 2,502/s; rebirth OK; **etapa 1 limpa só lutando (auto) e o pad pagou**; console sem erros |
 
-### 10.7 Caixas (status registrado na 2ª execução; decisão posterior na seção 13)
+### 10.7 Caixas (status registrado na 2ª execução; decisão posterior na seção 14) (status registrado na 2ª execução; decisão posterior na seção 13)
 - **Marcadas:** T04.1, T04.2, T04.4.
 - **Abertas:** T04.3 (o combo existe, mas a "variação de dano configurável" está desligada por decisão do Théo,
   `ComboAffectsGameplay = false`; falta decidir se ela vai existir), T04.5 (nenhum som aprovado no place) e T04.6
@@ -345,3 +345,13 @@ jogador real clica menos, e o playtest é que vai dizer.
 - **T04.3 encerrada**: a sequência visual do combo já foi implementada e passou na verificação registrada na seção 10.6; a variação de dano foi removida do escopo, não está aguardando decisão.
 - **T04.5 continua aberta** apenas para feedback sonoro progressivo após aprovação de áudio. T04.6 continua dependente da animação/T06. O toque em dispositivo/emulador permanece não testado.
 - `Config.Combat.ComboAffectsGameplay = false` permanece coerente; não foi necessário alterar Config ou código. Place atual segue conforme relatório v29, sem nova edição do jogo nesta atualização.
+---
+
+## 14. Correção de escopo: sem combo; ataque único repetido (25/11/2026, Théo)
+Esta decisão substitui a seção 13 e as descrições anteriores de “combo visual”.
+- **Não haverá combo**: sem sequência de golpes, combo de quatro ataques, índice de combo, contador “COMBO xN”, pitch progressivo ou efeito de dano por combo.
+- Cada personagem terá **uma única animação de ataque**, reproduzida novamente a cada golpe. A variação entre personagens vem de cada um ter sua própria animação de golpe, não de sequências combinadas.
+- O dano permanece baseado na Força atual e no multiplicador fixo do Config. Não haverá variação de dano.
+- **Limpeza pendente no place:** o relatório da v29 registra estado/feedback legado de combo em `CombatService`/`CombatClient` e no payload `AtaqueAcerto`. Remover o contador/estado e o campo `combo` quando o Studio estiver disponível. Esta atualização foi documental; não alterou o place.
+- **T04.3 volta a ficar aberta** até essa limpeza do código/UI legado. T06.2 passa a significar uma animação de ataque por personagem, repetida a cada golpe. T04.5 fica sem requisito de pitch de combo e aguarda apenas decisão/aprovação de SFX para o golpe repetido.
+- A conexão com o Studio está indisponível nesta atualização; não há confirmação de limpeza ou save no place.
