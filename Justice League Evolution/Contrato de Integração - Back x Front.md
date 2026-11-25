@@ -229,6 +229,10 @@ usar os mesmos cinco `tipo` (ou acrescentar um novo, registrando aqui).
 notifica a liberação) e `RebirthService.petSlots(player)` (T09).
 
 
+### Regra de compra de heróis (25/11, decisão do Théo)
+- Herói **não** é bloqueado por etapa. `RequiredStage` no Config é só referência de preço. Para comprar: saldo, ordem dentro do mundo, mundo liberado e `Available`.
+- **Pedro:** a `LojaHeroisController` (linha 57) ainda habilita o botão só com `etapa >= RequiredStage - 1`; tirar essa condição para bater com o servidor.
+
 ### Galeria de heróis provisória (T07, 25/11)
 Detalhes em [[T07 - Heróis - Execução 25-11]].
 - `Workspace.Mundos.Mundo<n>.Lobby.Herois.<HeroId>` (Model, `Placeholder = true`): `Pedestal` com `ProximityPrompt` **"Prompt"**, `Boneco` (R15 cinza) e `Placa` (BillboardGui com TextLabels `Mult`, `Preco`, `Status`).
