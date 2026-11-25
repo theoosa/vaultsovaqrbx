@@ -30,6 +30,7 @@ os heróis da Liga da Justiça.
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
 | [[T02 - Fórmula de Treino e Handoff para Claude]] | Fórmula e handoff testável para a task T02 — Treino |
 | [[T04 - Prompt Mestre de Combate v2]] | Prompt vigente para Claude: decisões, fontes permitidas, integração, execução e aceite de T04 |
+| [[T05 - Prompt Mestre de Etapas e Recompensas]] | Prompt vigente para construir 30 etapas, sessões privadas, inimigos placeholder, Vitórias e integração real com T04 |
 | [[T04 - Prompt Mestre de Combate]] | Estudo de referências, decisões e prompt v1 mantido como histórico |
 | [[T04 - Combate - Execução 25-11]] | Execução de T04 em 25/11: lógica pura feita e testada, bloqueio pela T05, decisões que faltam |
 | [[Regra de trabalho - Obsidian como segundo cérebro]] | Regra geral: consultar o vault antes e registrar atividades, decisões e aprendizados depois | 
