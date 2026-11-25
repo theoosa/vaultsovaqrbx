@@ -113,3 +113,12 @@ sobram e falta nível (Venom, 13:19). O jogo alterna o gargalo para nunca ficar 
 - [[03 - Jay - Como faria 100k no Roblox do zero]] e [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]] (escada de retenção)
 - [[02 - Tap - Psicologia Nintendo aplicada ao Roblox]] (suspense, parede no mid game, produtos baratos)
 - [[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]] (saturação, timing, comunidade)
+
+## Complemento: vídeos enviados pelo Théo em 25/11/2026
+
+- [Avengers Evolution — NTqvb_SFcPo](https://www.youtube.com/watch?v=NTqvb_SFcPo): “Noob VS Max Level in Roblox Avengers Evolution”. Referência de combate do JLE: em 4:28–4:36, Doom ataca automaticamente quando o jogador entra em combate; o vídeo também distingue ataques M1/clique de habilidades acionadas por botão. Usar como referência geral para auto-ataque e input manual adicional, sem copiar fórmulas de dano ou cooldown.
+- [Venom Evolution — 86PHizYsueU](https://www.youtube.com/watch?v=86PHizYsueU&t=3s): “GASTEI 999 MIL ROBUX ATÉ ZERAR O VENOM EVOLUTION!”, Canal Clash War (~21:13), legenda automática em português. O endereço anteriormente anotado, 86PHizYsuU, tinha erro de digitação; a afirmação anterior de indisponibilidade se referia ao endereço incorreto.
+  - Usar o vídeo para entender o modelo de jogo e sua progressão: etapas e mundos, evolução visual, chefes, recompensas e treino na esteira. Em 19:51–20:10, o jogador fala de farm na esteira e autoclique para progressão/ranking.
+  - **Não usar Venom como referência de combate de JLE.** O estilo de combate não é o desejado e, conforme esclarecido pelo Théo, Venom não tem combate automático. A cena em que uma habilidade ativada faz Venom sair do avatar é uma habilidade acionada pelo jogador, não auto-ataque por proximidade. Avengers é a referência para o combate automático próximo do inimigo e o ataque manual extra.
+  - A Hive Queen (12:04–12:55) tem objetivos em fases envolvendo Tesla, útil como observação geral de design de chefes, fora da decisão de combate T04.
+- As definições de JLE — auto-ataque por proximidade, clique manual como ataque extra e ganho de Força uma vez por evento aceito — vêm das decisões explícitas do Théo, não de fórmulas demonstradas nesses vídeos. Estudo registrado em paráfrase e timestamps, sem transcrição integral.
