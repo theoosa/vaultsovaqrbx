@@ -254,3 +254,29 @@ que o código do Théo chama.
 - O contrato original não enumera remotes/campos para ataque, compra de pets, códigos, grupo/fila/estado/resultado do Abismo e eventos de analytics. Théo deve especificar as assinaturas e validações do servidor em T01.3/T08/T09/T10/T12 antes de Pedro conectar as telas correspondentes. Atualizar este contrato com os nomes escolhidos, evitando implementações paralelas incompatíveis.
 - Passagem: produtor declara tarefa pronta com IDs/nomes finais; consumidor integra usando o contrato e registra qualquer divergência como bloqueio, sem inventar nomes silenciosamente.
 
+
+
+## Telas da UI (Pedro, 25/11) — padrão UIKit v3
+Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir()` / `fechar()` / `atualizar(dados)`. Telas com atributo `Tela = true` abrem uma de cada vez. O menu do HUD abre cada uma pelo nome.
+
+| ScreenGui | Lê | Envia |
+|---|---|---|
+| `HUD` | `Forca`, `Vitorias`, `Rebirths`, `MultTotal`, `RebirthRequisito` | — (`BotaoTreinar` é usado pelo TrainingClient) |
+| `Rebirth` | `Rebirths`, `MultRebirth`, `MultRebirthProximo`, `Forca`, `RebirthRequisito` | `Rebirth` |
+| `LojaHerois` | `Config.Heroes`, `Inventario.Herois`, `HeroiAtual`, `Vitorias`, `EtapaMax` | `ComprarHeroi(heroId)` |
+| `LojaPets` | `Config.Pets/Eggs`, `Inventario.Pets` (+ atributo `Equipado`), `SlotsPet`, `Mundo` | `AbrirOvo(ovoId, 1)`, `EquiparPet(uid, bool)` |
+| `AberturaOvo` | `ResultadoOvo {petId, raridade}` (um ou lista) | — |
+| `Presentes` | `Config.Rewards.TimePlayed`, `SegundosJogados`, `Presente_<id>` | `ResgatarPresente(id)` / `ResgatarPresente("Diaria")` |
+| `Codigos` | — | `ResgatarCodigo` (RemoteFunction) **ou** `ResgatarPresente("Codigo:" .. codigo)` |
+| `Mundos` | `Config.Worlds`, `Mundo`, `Rebirths`, `EtapaMax` | `IrParaMundo(n)` (se existir) |
+| `LojaRobux` | preços de exemplo | ⏳ `Config.Products` (T11) |
+| `Notificacoes` | `Notificar {texto, tipo}` — tipos: sucesso, erro, aviso, info, raro | — |
+| `BarraChefe` | `ChefeVida {nome, vida, max}` | — |
+
+### ⏳ Pedidos para o Théo (o que a UI já espera)
+1. **Presentes:** publicar o atributo `Presente_<id> = true` no Player quando um marco for resgatado (hoje a UI só marca localmente depois do clique). Definir o id do resgate diário (a UI envia `"Diaria"`) e publicar `DiaDiaria` / `DiariaDisponivel` para pintar os 7 dias.
+2. **Códigos:** escolher entre `ResgatarCodigo` (RemoteFunction devolvendo `ok, mensagem`) ou o `ResgatarPresente("Codigo:XYZ")`.
+3. **Mundos:** remote `IrParaMundo(n)` se for possível viajar pelo menu (senão só pelo portal).
+4. **Loja Robux:** IDs dos produtos/passes em `Config.Products`.
+5. **Pets:** o servidor de pets (T09) ainda não responde a `AbrirOvo`; a animação já está pronta para o `ResultadoOvo`.
+6. **Rebirth:** conferir multiplicador do 1º rebirth (a tela mostra x1 → x3; o Design diz 1 + n = x2).
