@@ -26,7 +26,7 @@ Hub: [[Projeto - Justice League Evolution]] · [[Tasks - Pedro]] · [[Tasks - Th
 | **Metrópolis** | `#A8DADC` céu · `#F1FAEE` prédios claros · `#457B9D` vidro/aço · `#E63946` vermelho Superman · `#F4A261` pôr do sol |
 | **Contorno/texto** | Texto branco + contorno preto `#111111` (padrão de todos os textos) |
 
-- Fundo do painel: **escuro `#2B2D42` como padrão** (decisão do Pedro, 25/11: os botões e itens já colorem a tela). O creme será testado; se não funcionar no painel, vira cor de um contador ou do botão da loja.
+- Fundo do painel: ✅ **escuro `#2B2D42`** (Pedro escolheu após o teste, 25/11). Creme não é usado no painel.
 - **Estilo de UI, ícones e objetos:** ⏳ classificação a partir da imagem de referência do Pedro (categorias abaixo).
 
 ## 🖼️ Referências de UI no Figma (só leitura)
@@ -52,7 +52,7 @@ Botão "RETRY" com ícone de seta:
 - **Botão-base** = estrutura do "Fuja Diabetes" (arredondado, degradê, brilho diagonal, lábio escuro, contorno preto) com a **textura de stud no lugar da retícula** (✅ só studs).
 - **Painéis** = estrutura da Stud Shop: header em bloco stud + X no mesmo estilo, studs só nos blocos coloridos.
 - **Cores dos blocos** saem da paleta Quadrinho pop: Força amarelo, Vitórias azul, Rebirth roxo, perigo/fechar vermelho; botão de compra/confirmar fica a decidir.
-- **Fundo do painel:** escuro (`#2B2D42`) como padrão. ⏳ **Testar o creme `#FFF4D6`**; se não ficar bom no painel, usar o creme em um contador do HUD ou no botão da loja.
+- **Fundo do painel:** ✅ escuro (`#2B2D42`).
 
 ## ✅ Classificação de estilo (referências do Pedro, 25/11)
 Imagens em `Referencias/`: ![[ref-ui-menu-icones.png]] ![[ref-ui-barra-nivel.png]] ![[ref-objetos-estacoes.png]] ![[ref-ui-painel-mundos.png]]
@@ -103,5 +103,15 @@ Ideia central: **studs só no topo (header) e nos botões/ícones**, nunca no pa
 - [x] Classificar estilos de UI/ícones/objetos com a imagem de referência (25/11)
 - [x] Textura: só studs (25/11)
 - [x] Analisar a UI "Fuja Diabetes" (somente leitura) e definir o botão-base stud (25/11)
-- [ ] Testar painel creme vs. escuro no primeiro exemplo
-- [ ] Exemplo de UI, mapa e modelo seguindo o guia, legível no celular (critério do P01)
+- [x] Testar painel creme vs. escuro → **escuro** (25/11)
+- [x] Exemplo de UI: HUD v2 + tela de Rebirth no Studio (25/11)
+- [ ] Exemplo de mapa e modelo seguindo o guia, legível no celular (critério do P01)
+
+## 📐 Proporções e acabamento (estudo dos vídeos Venom/Avengers Evolution, 25/11)
+- **UI pequena:** botões do menu ≈ 10% da altura da tela (72×68 px numa tela de 720 px). Nada maior que isso no HUD; o mundo tem que aparecer.
+- **Menu à esquerda** em grade 2 colunas (Loja larga em cima), contador de Vitórias logo abaixo, sem caixa.
+- **Barra de progresso embaixo, no centro**, com ícone sobreposto à esquerda, "Multiplicador: xN" pequeno em cima à esquerda (amarelo) e "Rebirth N" em cima à direita.
+- **Contorno preto fino (2 px)**, cantos pouco arredondados (5 px), **studs pequenos (16 px)**, brilho claro fino em cima e **lábio escuro de 5 px embaixo** dentro do bloco (não sombra separada).
+- **Texto** Fredoka One branco com contorno preto 2 px; rótulo do botão **sobreposto na base** do bloco; selos ("!", "27%") no canto.
+- **Painéis:** fundo escuro `#2B2D42`, contorno preto 3 px, header stud azul `#457B9D` com ícone + título à esquerda, **X rosa pequeno** dentro do header; conteúdo em blocos stud; botão de ação verde `#2BB673` e botão Robux amarelo lado a lado. Abre com um "pop" (escala 0,7 → 1).
+- Receita técnica: textura `rbxassetid://3014551673`, `ScaleType = Tile`, `TileSize = 16×16`, `ImageTransparency = 0.15`, `UICorner 5`, `UIStroke` preto 2, `Labio` = cor × 0,62, `Brilho` = cor clareada 55%.

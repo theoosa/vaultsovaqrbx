@@ -48,14 +48,13 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** as 15 arenas estão acessíveis e o código encontra cada ponto esperado.
 
 ### P04 · HUD e feedback visual
-- [x] P04.1 Criar HUD permanente para Força, Vitórias, Rebirth e multiplicador. *(25/11 — `StarterGui.HUD`, lê os atributos `Forca`/`Vitorias`/`Rebirths`/`MultTotal`; testado em Play: Força sobe ao vivo na estação)*
+- [x] P04.1 Criar HUD permanente para Força, Vitórias, Rebirth e multiplicador. *(25/11, v2 no estilo Venom/Avengers — `StarterGui.HUD`: menu 2×3 à esquerda, Vitórias, barra de Força embaixo enchendo até o `RebirthRequisito`, "%" no botão Rebirth. Lê `Forca`/`Vitorias`/`Rebirths`/`MultTotal`/`RebirthRequisito`; testado em Play)*
 - [ ] P04.2 Criar sistema visual de notificações/toasts.
 - [ ] P04.3 Criar barra de vida e nome do chefe.
-- [x] P04.4 Adicionar estados de hover, clique e feedback visual dos botões. *(hover cresce 5%, clique afunda no "lábio")*
+- [x] P04.4 Adicionar estados de hover, clique e feedback visual dos botões. *(hover cresce 6%, clique encolhe 8%; botões do menu abrem a tela do Contrato se ela existir)*
 - [ ] P04.5 Ajustar escala e disposição para celular primeiro e desktop depois. *(UIScale automática pela altura da tela, base 720 px; ⏳ falta testar no Device Emulator e num celular de verdade)*
 - ⏳ Ícones do HUD são **emoji provisórios** (`Icone.Placeholder`): trocar pelos ícones finais no estilo Glossy Cartoon.
-- 🔧 **Para o Théo:** `TrainingClient` alterado em 1 linha — `FindFirstChild("HUD")` → `WaitForChild("HUD", 5)`. Antes ele procurava o HUD cedo demais e sempre criava o placeholder. Agora usa `HUD.Treinar.BotaoTreinar` (ImageButton stud). O grupo visual do botão segue o `Visible` que o TrainingClient define.
-- 🗑️ `StarterGui._P01_ComparaPainel` é só para comparar painel escuro × creme: **apagar antes da build dos testers**.
+- 🔧 **Para o Théo:** `TrainingClient` alterado em 1 linha — `FindFirstChild("HUD")` → `WaitForChild("HUD", 5)`. Antes ele procurava o HUD cedo demais e sempre criava o placeholder. Agora usa `HUD.BotaoTreinar` (ImageButton stud).
 **Pronto quando:** valores legíveis atualizam por atributos/remotes e telas não cobrem controles essenciais no celular.
 
 ## Terça 24/11 — personagens, lojas e Abismo
@@ -82,7 +81,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] P07.1 Construir loja de heróis com próximo desbloqueio em destaque e estados bloqueado/comprável/possuído/equipado.
 - [ ] P07.2 Construir loja de pets com ovos, custo, raridades e estado de compra.
 - [ ] P07.3 Construir animação de ovo: suspense, tremer, rachar e revelar resultado.
-- [ ] P07.4 Construir painel de rebirth com requisito e comparação antes/depois.
+- [x] P07.4 Construir painel de rebirth com requisito e comparação antes/depois. *(25/11 — `StarterGui.Rebirth` + `RebirthController` (abrir/fechar/atualizar). Lê `Rebirths`, `MultRebirth`, `MultRebirthProximo`, `Forca`, `RebirthRequisito` do RebirthService; botão chama `Remotes.Rebirth`. "Pular Rebirth" espera o produto de Robux (T11). ⚠️ Théo: conferir — o painel mostrou x1 → x3 no rebirth 0→1, o Design diz 1+n = x2)*
 - [ ] P07.5 Ligar atualização de tela aos eventos/atributos definidos no Contrato.
 **Pronto quando:** cada tela mostra dados reais e reflete compra, equipar, rebirth e resultado de ovo.
 
