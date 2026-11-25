@@ -48,11 +48,14 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 **Pronto quando:** as 15 arenas estão acessíveis e o código encontra cada ponto esperado.
 
 ### P04 · HUD e feedback visual
-- [ ] P04.1 Criar HUD permanente para Força, Vitórias, Rebirth e multiplicador.
+- [x] P04.1 Criar HUD permanente para Força, Vitórias, Rebirth e multiplicador. *(25/11 — `StarterGui.HUD`, lê os atributos `Forca`/`Vitorias`/`Rebirths`/`MultTotal`; testado em Play: Força sobe ao vivo na estação)*
 - [ ] P04.2 Criar sistema visual de notificações/toasts.
 - [ ] P04.3 Criar barra de vida e nome do chefe.
-- [ ] P04.4 Adicionar estados de hover, clique e feedback visual dos botões.
-- [ ] P04.5 Ajustar escala e disposição para celular primeiro e desktop depois.
+- [x] P04.4 Adicionar estados de hover, clique e feedback visual dos botões. *(hover cresce 5%, clique afunda no "lábio")*
+- [ ] P04.5 Ajustar escala e disposição para celular primeiro e desktop depois. *(UIScale automática pela altura da tela, base 720 px; ⏳ falta testar no Device Emulator e num celular de verdade)*
+- ⏳ Ícones do HUD são **emoji provisórios** (`Icone.Placeholder`): trocar pelos ícones finais no estilo Glossy Cartoon.
+- 🔧 **Para o Théo:** `TrainingClient` alterado em 1 linha — `FindFirstChild("HUD")` → `WaitForChild("HUD", 5)`. Antes ele procurava o HUD cedo demais e sempre criava o placeholder. Agora usa `HUD.Treinar.BotaoTreinar` (ImageButton stud). O grupo visual do botão segue o `Visible` que o TrainingClient define.
+- 🗑️ `StarterGui._P01_ComparaPainel` é só para comparar painel escuro × creme: **apagar antes da build dos testers**.
 **Pronto quando:** valores legíveis atualizam por atributos/remotes e telas não cobrem controles essenciais no celular.
 
 ## Terça 24/11 — personagens, lojas e Abismo
