@@ -46,7 +46,7 @@ Depois, atualize esta nota, o Contrato e o hub. Não marque checkbox como pronto
 - Etapas locais 5, 10 e 15 de cada mundo são encontro de chefe: somente o chefe, sem waves ou capangas.
 - A Força recomendada é informativa e não bloqueia entrada. A entrada deve validar mundo desbloqueado e progressão/etapa permitida usando as regras atuais; não use Força recomendada como portão.
 - Vitórias por etapa vêm do Config. Na corrida, a recompensa pendente é apenas a da etapa mais alta concluída; etapas anteriores não somam. Ao coletar, soma uma vez ao saldo persistente existente, encerra a corrida e retorna ao lobby.
-- Morte encerra a corrida e não concede Vitórias nem remove Força/Vitórias já possuídas. Não pague a recompensa pendente. Atualize EtapaMax somente conforme a regra persistente aprovada para clears; use o progresso para a liberação do Mundo 2 e chame RebirthService.refreshProgression quando indicado pelo contrato.
+- EtapaMax no schema T01 é a maior etapa global concluída. Ao limpar uma etapa, atualize EtapaMax imediatamente se ela for maior e chame RebirthService.refreshProgression conforme o Contrato; isso não depende de coletar Vitórias. Morte não aumenta nem reduz EtapaMax: clears já concluídos permanecem, a corrida termina e o prêmio ainda pendente não é pago. Essa leitura combina schema T01, gate do Mundo 2 e T05.8; se o place real contradisser, registre a divergência antes de escolher.
 - O Abismo é outro modo PvE, de 1–4 jogadores, da T08. Não o implemente nesta task; deixe a identidade da sessão extensível sem criar matchmaking/grupo/escala de HP.
 - Mapa P03 e modelos finais P06 não bloqueiam o código: use geometria graybox e inimigo placeholder de rig padrão válido conforme o Contrato. Marque placeholders claramente e permita troca dos modelos sem mudar a lógica.
 
@@ -86,7 +86,7 @@ Se estiver faltando mapa/modelos:
 - Só avanço de HP para zero por aplicação server-side válida conta como derrota. Duplicatas, entidade removida e callback concorrente não podem limpar duas vezes.
 - Limpar wave 1 gera wave 2 da mesma etapa. Limpar wave 2 ou chefe marca etapa limpa, atualiza o clear persistente aprovado, define a recompensa pendente da maior etapa concluída e mostra PadVitorias. Não pagar automaticamente.
 - O jogador pode seguir para etapa permitida sem coletar. A recompensa pendente é substituída pela maior etapa limpa; nunca soma as recompensas desta corrida.
-- Pad valida no servidor que a corrida está claimable, que a recompensa pertence ao jogador e ainda não foi paga. Use operação atômica/claimOnce e perfil T01 para impedir pagamento duplicado. Ao pagar, atualizar Vitorias, fechar a corrida e retornar ao lobby.
+- Pad valida no servidor estado claimable e prêmio pendente do dono da corrida. O pagamento é repetível em corridas diferentes: não use claimOnce com chave permanente por etapa, pois isso impediria futuras recompensas legítimas e pode crescer o registro de resgates. Use o mutador de perfil server-side real do DataService e um estado de claim idempotente da sessão; serializar duplicatas sem yield entre validação, incremento de Vitorias e marcação de claim. Só feche a corrida e retorne ao lobby depois do incremento confirmado. Não escreva direto no DataStore. Se o DataService atual não oferecer um caminho seguro de mutação, documente a menor extensão necessária antes de codificar.
 - Morte/abandono/respawn encerra estado temporário e remove entidades/timers. Morte não paga prêmio e não altera saldo prévio. Desconexão limpa memória; não criar prêmio offline.
 
 ## 6. Integração necessária para T04
@@ -96,7 +96,7 @@ T04 executado em 25/11 criou Shared.CombatRules puro e teve 31/31 verificações
 O servidor T04 precisa consultar, por jogador:
 - sessão ativa real ou nil;
 - sessionId, mundo/etapa/wave;
-- todos os inimigos elegíveis daquela sessão, com id estável, posição server-side, hitRadius, HP/maxHP e estados alive/invulnerable;
+- todos os inimigos elegíveis daquela sessão com o shape aceito por CombatRules: id estável, position server-side, hitRadius, health, authorized e invulnerable (mais maxHealth/alive se a arquitetura atual precisar); authorized=true é preenchido pelo servidor somente após confirmar o dono/sessão;
 - autorização calculada no servidor para o dono da sessão;
 - método síncrono e server-only que aplique dano limitado ao HP restante e devolva o resultado/HP atual.
 
