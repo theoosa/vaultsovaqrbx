@@ -112,3 +112,17 @@ Segurança (cliente): `PegarVitorias` com argumentos → recusado (3); spam de 2
 ## 7. Caixas
 T05.1–T05.9 marcadas: cada critério passou acima. O **"Pronto quando"** da T05 (um jogador completa do começo ao fim
 lutando) só fecha quando a T04 estiver ligada; isso está anotado no quadro.
+
+## Pad de Vitórias visível com "+X Vitórias" (25/11/2026, pedido do Théo)
+Referência: print do Théo (pad no chão ao fim da etapa com "+1 Vitória!" em cima).
+- **No fim de cada uma das 30 etapas** o `PadVitorias` agora fica **visível** (amarelo, fraco) com um BillboardGui
+  `Premio` mostrando **"+X Vitórias!"** (singular "+1 Vitória!"). O valor vem do Config (`Config.Stages.ByNumber[n].WinsReward`),
+  escrito pelo `StageService` quando o servidor sobe; nada escrito à mão no mapa.
+- O pad **acende** (opaco) só para o dono quando a etapa dele está limpa e pronta para coletar (`StageClient`).
+- O pagamento não mudou: continua do servidor, só com a etapa limpa, e paga só a maior etapa da corrida.
+- **Testado no Play:** textos conferem com o Config (etapa 1 +1, 2 +3, 3 +6, 15 +372.529, 30 +346.944.695.195); depois de
+  limpar as etapas 1 e 2, o pad da 2 acendeu (o da 3 ficou fraco) e pisar nele pagou **3** (não 1+3) e levou ao lobby;
+  captura de tela com o pad e "+1 Vitória!". Console sem erros.
+- **Mudou:** `Server.StageService` (texto e transparência do pad), `StarterPlayerScripts.StageClient` (pad aceso/fraco) e
+  a transparência dos 30 pads no mapa. Place salvo no Team Create **versão 46**, sem publicar.
+- Apresentação final (cor, efeito, "x2" de passe) fica com o Pedro (P04) e com a T11 (passe de 2x Vitórias).

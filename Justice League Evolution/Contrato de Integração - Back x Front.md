@@ -84,6 +84,7 @@ Detalhes, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
   detectar abandono. Ao trocar pelo mapa do Pedro (P03/P09), basta manter os nomes e a `Area`.
 - **Muro:** no servidor fica `CanCollide = false`. O `StageClient` deixa sólidos, **só para aquele jogador**, os muros
   à frente da etapa permitida. A placa (`Muro.Placa.Texto`) é preenchida pelo servidor com o número e a Força do Config.
+- **PadVitorias (25/11):** visível no fim de cada etapa, com BillboardGui `Premio` > TextLabel `Texto` = "+X Vitórias!" vindo do Config (escrito pelo servidor). O cliente do dono acende o pad quando a etapa está limpa. O Pedro pode trocar a aparência mantendo o nome `PadVitorias`.
 - **Entrada / PadVitorias:** Parts invisíveis. O servidor confere a **posição** do personagem a cada 0,1 s; o cliente não
   inicia nada. O `PadVitorias` fica invisível no servidor e o cliente do dono o mostra quando a etapa está limpa.
 - **Inimigos privados:** o servidor não cria inimigos no Workspace. O cliente do dono desenha os modelos em
