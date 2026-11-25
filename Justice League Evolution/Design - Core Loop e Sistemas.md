@@ -258,3 +258,16 @@ Metas de playtest: 1ª vitória abaixo de 60 s; primeiro herói por volta de 3 m
 Uma observação anterior dizia que o clique dobraria o ritmo e não tornaria a luta trivial. Isso era uma estimativa anterior ao teste integrado e não descreve a medição v27. A execução real mediu, sem deslocamento: etapa normal raio 2 = 13,0 s no auto e 3,8 s com clique no limite; raio 10 = 7,2 s e 1,8 s; chefe = 18,9 s e 5,2 s. Use a tabela da execução T04 v27 como evidência atual. A recomendação agora é avaliar esses tempos junto à curva dos primeiros 10 minutos antes de mudar cooldown, HP ou raio.
 
 > **Nota de Claude (25/11):** a medição limpa da etapa normal só no auto (raio 2) deu **15,0 s**, não 13,0 s (que veio de uma medição contaminada); os demais tempos acima continuam valendo. Detalhes em [[T04 - Combate - Execução 25-11]] §11–12.
+
+## Onboarding e ritmo do Mundo 1 (decisões do Théo, 25/11/2026)
+
+Meta atual de Gotham: **30–45 min**. O primeiro herói (Robin) custa **0 Vitórias** e é desbloqueado ao interagir com ele após a primeira vitória; os outros preços do painel Gotham permanecem iguais. O tutorial ensina o core loop por ações: (1) seta leva à primeira etapa; (2) após receber a primeira Vitória, guia ao Robin grátis; (3) guia à estação de treino; (4) se o Rebirth ficar disponível antes ou durante isso, destacar o botão/ação de Rebirth sem interromper o caminho essencial. Depois, o jogador segue treino → etapa → Vitórias → herói → treino.
+
+Recompensa diária, presente por tempo de jogo e recompensa de grupo são opcionais e não bloqueiam nem atrasam o tutorial/core loop. Começam a contar/ficam visíveis enquanto o jogador joga. Depois que o jogador tiver Vitórias suficientes para o primeiro pet, mostrar uma orientação curta para o ovo/pet. Quando puder comprar um herói ainda não possuído, destacar o próximo herói disponível com seta; evitar setas concorrentes ou repetição que impeça jogar.
+
+**Estação inicial:** proposta atual do Théo é estação normal **2×** e estação de grupo **4×**, como recompensa gratuita e opcional por entrar no grupo. Isso atualiza a hipótese anterior 1×/2× desta nota. O balanceamento-base deve ser medido sem a estação de grupo; fazer também playtest com 4×, pois esse bônus acelera treino e pode reduzir o tempo de Gotham. Não obrigar o jogador a entrar em grupo para progredir.
+
+A dificuldade pode começar a subir nas etapas 6–7, mas como aumento gradual para nível médio: uma pequena volta de treino deve permitir progresso; sem parede abrupta. Compatibilizar com a regra existente de começo acessível nos primeiros ~10 min. Meta de 30–45 min substitui para o alvo atual a antiga hipótese de 45–60 min. Medir checkpoints, não ajustar apenas a Força base: também considerar recompensas de Vitórias, preços, força recomendada, ganhos por estação e bônus/heróis.
+
+Referências de gancho: [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]] sugere tutorial/primeira sessão curtos, 20–30 min de conteúdo convincente, engajar nos primeiros 5 min; [[09 - TikTok - Jaymeal - Bounce rate e playtime]] recomenda tutorial por ação com recompensa em cada passo; [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] registra recompensas por tempo/diárias e objetivos a poucos minutos. Essas referências apoiam o formato, não comprovam tempos ou valores finais para JLE.
+

@@ -173,3 +173,13 @@ Registrar por conta nova: segundos até primeira vitória, cada herói, primeiro
 ## Estudos novos: Venom Evolution (25/11/2026)
 
 [[12 - YouTube - BayoBlox - Evolui de Noob a Venom]] e [[13 - YouTube - Venom Evolution - Novo Mundo 3]] foram conferidos em transcrições automáticas com timestamps. Evidência: evoluir combina nível e Vitórias; formas mudam visual; treino alterna com etapas. O primeiro fala em formas 4×/8×/32× antes do Mundo 2 e 99× depois; o segundo mostra esteiras 8×/10× em sessão avançada. Não são fórmulas de herói ou custos copiáveis. Proposta limpa de Gotham em [[T07.1 - Catálogo de Heróis]]; não aplicada, Config v37 ainda 1.08^GlobalOrder.
+## Atualização: tutorial de entrada e estação de grupo (Théo, 25/11/2026)
+
+- Gotham deve durar cerca de **30–45 min** (alvo novo; substitui 45–60 min).
+- Robin é gratuito (preço 0); compra guiada logo após a primeira etapa/Vitória.
+- Tutorial por ações na ordem etapa → Robin → treino; orientar Rebirth se elegível; apresentar o primeiro pet quando houver Vitórias suficientes; destacar o próximo herói comprável sem sobrecarregar a tela.
+- Recompensa diária, recompensa por tempo e recompensa de grupo são opcionais e não devem bloquear o core loop.
+- Nova proposta de treino: estação inicial 2×; estação opcional de grupo 4×. Antes constava 1×/2×; essa hipótese antiga está substituída. Balancear/testar a curva primeiro sem bônus do grupo e medir também o efeito com 4×.
+- Dificuldade começa a subir perto das etapas 6–7, gradualmente para nível médio e sem parede; preservar primeiros ~10 min acessíveis.
+- Não aumentar a Força base para consertar duração sem simular a curva completa: isso pode reduzir o tempo até clears/rebirth, enquanto os prêmios, preços e Força recomendada determinam também o ritmo.
+
