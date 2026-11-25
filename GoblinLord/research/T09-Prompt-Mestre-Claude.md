@@ -39,6 +39,7 @@ Para o JLE, faça odds exibidas, dados de Config e sorteio de servidor derivarem
 - Compra de ovo com **Vitórias**; os pets dão bônus de Força/treino segundo o Config e o Contrato atuais.
 - Design aprovado registra **um ovo por mundo**, cinco pets por mundo (10 no total); pesos Comum 60%, Incomum 25%, Raro 10%, Épico 4%, Lendário 1%; suspense de abertura. Atribuir um pet a cada tier é a hipótese atual para calcular chance por pet, a confirmar ao fechar os dez IDs; 1 slot inicial e +1 slot nos rebirths 2 e 5.
 - Design/Economia dizem que pets devem ser mais fracos que heróis e nunca obrigatórios para vencer. Economia prefere bônus de pets somados primeiro: `MultPet = 1 + soma(bônus equipados)`, depois o grupo compõe com herói, rebirth, mundo/estação e boosts conforme regras centrais atuais. Evite exponenciação por pet ou dano duplicado.
+- **Decisão do Théo (25/11): duplicatas podem ser equipadas tranquilamente.** Cada cópia é uma instância do inventário, usa um slot e adiciona seu bônus; três cópias Lendárias podem preencher os três slots. A soma proposta resulta em 2,2× com três Gotham Lendários e 2,8× com três Metrópolis Lendários. Não multiplicar os pets entre si.
 - Nomes/IDs de espécie ainda são provisórios; P10.1/P10 precisa da lista final. Não invente uma aprovação do Théo nem mude nomes finais silenciosamente. Se as espécies finais ainda não estiverem no vault/Config, mantenha IDs estáveis necessários ao sistema e registre escolha nominal como pendente antes de pedir assets.
 
 ### Proposta para parâmetros ainda sem aprovação
@@ -47,7 +48,7 @@ Confirme se já há aprovação posterior no vault antes de usar. Se não houver
 
 1. Odds base 60/25/10/4/1 e um pet por raridade em cada ovo. Se o pool tiver múltiplos pets por raridade, atribua chance **por pet final**; as probabilidades individuais precisam totalizar 100%.
 2. Pity simples: 1% base para lendário e garantia na 25ª abertura consecutiva sem lendário do mesmo EggId. Persistir contador separado por ovo e resetar quando sair lendário. Mostrar sempre odds e contador reais; na abertura garantida, UI diz 100% para lendário. Sem boosts de sorte na v1.
-3. Duplicatas permanecem como cópias no inventário; uma espécie única pode ser equipada no máximo uma vez e duplicatas não enchem slots nem empilham bônus. Não introduza fusão, shards ou segunda moeda sem aprovação.
+3. Duplicatas podem ser equipadas (decisão do Théo): cada cópia ocupa um slot e soma uma vez ao bônus total. Três Lendários repetidos são válidos com três slots; não multiplicar pet por pet. Não introduza fusão, shards ou segunda moeda sem aprovação.
 4. Bônus de treino como hipótese para balanceamento/playtest: Gotham +5/+10/+15/+25/+40%; Metrópolis +10/+15/+25/+40/+60%. Cada é uma fração aditiva no grupo de pets, não um multiplicador independente. Teste contra heróis e slots; reequilibre a proposta se ultrapassar o papel de apoio, mas peça aprovação para valores finais.
 5. Definir custo de cada ovo em Vitórias por tabela Config. Simular preço equivalente a 2–3 clears da primeira etapa do mundo e medir se abrir um ovo compete de forma justa com a próxima compra de herói. Não deixe o item de 1% ser necessário para vencer.
 6. Limite inicial de 30 cópias configurável. Se o inventário estiver cheio, falhar antes de cobrar, avançar pity ou sortear; informar como liberar espaço.
@@ -81,7 +82,7 @@ Nunca conclua que odds são falsas por um ou poucos hatchings. Para chance p ap�
 
 **T09.3 — abrir:** sucesso cobra uma vez, adiciona exatamente o resultado e envia o resultado; duplicata de remote não cria outro hatch nem cobrança; falta de saldo, mundo fechado, egg inválido, perfil carregando, inventário cheio, spam e falha não alteram estado.
 
-**T09.4 — equipar:** não possuído recusa; posse permite equipar/desequipar; sem passar slots; IDs duplicados não empilham; multiplicador real muda treino uma vez; combat damage não recebe um segundo bônus; “equip best” é determinístico.
+**T09.4 — equipar:** não possuído recusa; posse permite equipar/desequipar; sem passar slots; duplicatas equipadas ocupam slots e somam bônus aditivamente; multiplicador real muda treino uma vez por cópia; combat damage não recebe um segundo bônus; “equip best” é determinístico.
 
 **T09.5 — save:** cópias, equipamentos e pity sobrevivem reentrada; reenvio não cobra nem concede item a mais; resultados registrados fazem save com tratamento de erro; documentar se DataStore foi teste simulado ou real.
 
@@ -90,4 +91,7 @@ Feche T09 só quando os cinco critérios passarem. Se o nome/modelo de pets depe
 ### Resposta final
 
 Em português, apresente por subtarefa o que foi alterado e o que foi provado; mostre as odds efetivamente usadas e publicadas, bônus/preço, cálculo do pity, resultados do teste e limites estatísticos; confirme a versão salva e que não publicou; liste arquivos/notas Obsidian e qualquer dependência P10/aprovação do Théo. Não alegue odds verificadas por vídeo nem diga T09 fechada se algum teste/decisão essencial estiver pendente.
+
+
+
 

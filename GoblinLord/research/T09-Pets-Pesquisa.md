@@ -104,7 +104,7 @@ Proposta desta pesquisa, sujeita a aprovação do Théo:
 
 - Manter odds 60/25/10/4/1 em cada ovo de mundo, um pet individual por tier; sem luck boosts na v1.
 - Implementar pity transparente: 1% base para Lendário e garantia na 25ª abertura consecutiva sem Lendário do mesmo ovo. Persistir contador separado por ovo; resetar ao receber Lendário. Mostrar `Lendário: 1% base · garantido na abertura N/25`; quando N=25, a chance real da próxima abertura é 100%. Pity não pode alterar o resultado sem aparecer na descrição do usuário.
-- Duplicatas ficam guardadas como cópias contadas; uma única cópia de cada espécie pode ser equipada de cada vez; não permitir que duplicatas ocupem slots nem empilhem o mesmo ID em vários slots. Não adicionar fusão/fragmentos sem uma decisão de escopo.
+- **Decisão do Théo (25/11): duplicatas podem ser equipadas normalmente.** Cada cópia ocupa um slot e seu bônus soma como cópia independente; três Lendários repetidos cabem nos três slots. Com os buffs propostos, isso dá 2,2× em Gotham (1 + 0,4 + 0,4 + 0,4) e 2,8× em Metrópolis (1 + 0,6 + 0,6 + 0,6). Isso é decisão do JLE, não algo comprovado pelos vídeos. Cópias não se multiplicam entre si.
 - Bônus-base de treino como primeira hipótese para simular (não aprovado ainda): Gotham +5%, +10%, +15%, +25%, +40%; Metrópolis +10%, +15%, +25%, +40%, +60%. Composição aditiva dentro de pets: `MultPet = 1 + soma(BonusTreino dos pets equipados)`, e depois MultPet compõe com os outros grupos conforme o sistema central. Um único pet equipado não deve superar os heróis de progressão equivalentes; slots de rebirth são 1, 2, 3.
 - O preço do ovo deve ser expresso em Vitórias e alvo de clears, não arbitrado sem medida. Simular um preço de aproximadamente 2–3 clears da primeira etapa de cada mundo; comparar contra comprar heróis, e ajustar em Play para a primeira abertura cedo e o ciclo lendário não consumir a economia inteira. O número final deve ficar explícito em Config.
 - Limite inicial de inventário de 30 cópias, alinhado ao espaço mostrado em referências da categoria; tornar configurável. O hatch só é iniciado se há espaço para qualquer resultado. Full inventory: não cobrar, não incrementar pity, não sortear. Mostrar motivo e atalho para gestão de pets.
@@ -122,11 +122,12 @@ Proposta desta pesquisa, sujeita a aprovação do Théo:
 - **T09.1:** dois ovos (um por mundo), pool com dez IDs, raridades/odds/bônus/preços/modelos explícitos e compatíveis com slots/economia.
 - **T09.2:** regra pura de seleção testável; servidor chama RNG; cliente jamais envia raridade/pet/chance; weights totalizam exatamente 100%; simulação estatística e caso determinístico de pity.
 - **T09.3:** comprar/abrir com cobrança única e resultado replicado em `ResultadoOvo`; UI anima apenas o resultado recebido do servidor. Falha não cobra nem dá item.
-- **T09.4:** equipar/desequipar server-side, validar posse e slots por rebirth, bonus efetivo e não cumulativo por cópias da mesma espécie. Inventário cheio falha antes do custo.
+- **T09.4:** equipar/desequipar server-side, validar posse e slots por rebirth, bonus efetivo e duplicatas equipadas ocupam slots e somam bônus aditivamente, sem multiplicar o próprio pet. Inventário cheio falha antes do custo.
 - **T09.5:** sair/entrar mantém posse, equipamentos e pity; replay/reenvio não dá hatch grátis, item duplicado por race, nem cobrança dupla. Save falho não é “persistência testada”.
 
 ### Referências ao projeto
 
 [[Projeto - Justice League Evolution]] · [[Tasks - Théo]] · [[Design - Core Loop e Sistemas]] · [[Economia e Fórmulas - Config v0]] · [[Contrato de Integração - Back x Front]] · [[Noob to Max Stage In +1 Anime Eyes - Codex]] · [[Noob to Master in +1 Anime Eyes - Codex]] · [[I Went From Noob to MASTER in Roblox +1 Avengers Evolution - Codex]] · [[Noob to Master in Avengers Evolution - Codex]]
+
 
 

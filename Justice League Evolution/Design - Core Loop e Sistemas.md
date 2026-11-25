@@ -135,6 +135,7 @@ O rebirth:
 - Comprados com **Vitórias** (ovos). Dão bônus de Força.
 - 💡 1 ovo por mundo, 5 raridades (Comum 60% · Incomum 25% · Raro 10% · Épico 4% · Lendário 1%), abertura com
   suspense (tremer → rachar → revelar, Tap #02). 1 slot no início, +1 nos rebirths 2 e 5.
+- **Decisão do Théo (25/11): duplicatas podem ser equipadas.** Cada cópia ocupa um slot e soma seu bônus; três Lendários repetidos podem ocupar os três slots. Os bônus somam entre si, não multiplicam pet por pet.
 - 💡 Pets com tema DC (Krypto, Ace, Streaky...): a licença cobre.
 
 ## 7. Sistema inovador ❓ (do Théo)
@@ -270,4 +271,5 @@ Recompensa diária, presente por tempo de jogo e recompensa de grupo são opcion
 A dificuldade pode começar a subir nas etapas 6–7, mas como aumento gradual para nível médio: uma pequena volta de treino deve permitir progresso; sem parede abrupta. Compatibilizar com a regra existente de começo acessível nos primeiros ~10 min. Meta de 30–45 min substitui para o alvo atual a antiga hipótese de 45–60 min. Medir checkpoints, não ajustar apenas a Força base: também considerar recompensas de Vitórias, preços, força recomendada, ganhos por estação e bônus/heróis.
 
 Referências de gancho: [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]] sugere tutorial/primeira sessão curtos, 20–30 min de conteúdo convincente, engajar nos primeiros 5 min; [[09 - TikTok - Jaymeal - Bounce rate e playtime]] recomenda tutorial por ação com recompensa em cada passo; [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] registra recompensas por tempo/diárias e objetivos a poucos minutos. Essas referências apoiam o formato, não comprovam tempos ou valores finais para JLE.
+
 

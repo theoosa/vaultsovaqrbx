@@ -184,6 +184,7 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 - [ ] T09.4 Implementar inventário, equipar/desequipar, limite de slots por rebirth e multiplicadores.
 - [ ] T09.5 Persistir pets, equipamentos e resultados; tratar espaço cheio.
 **Pronto quando:** compra, sorteio, resultado, equipar e reentrada preservam o pet sem permitir sorteio pelo cliente.
+🟢 25/11 — Decisão do Théo: duplicatas podem ser equipadas; cada cópia usa um slot e soma seu bônus. Detalhes e impacto no balanceamento em [[T09 - Pets - Evidências e Probabilidades]].
 📚 25/11 (Codex): reanálise dos quatro vídeos não encontrou odds observáveis; taxas de terceiros para +1 Anime Eyes são conflitantes e não oficiais. Proposta de odds/pity e auditoria está em [[T09 - Pets - Evidências e Probabilidades]]. T09.1–T09.5 continuam abertas; não marcar como concluída antes do Playtest e save.
 
 ## Fase 3 — Sensação
@@ -286,4 +287,5 @@ Só com tudo acima pronto.
 **Pronto quando:** experiência publicada abre e o fluxo central funciona na versão pública.
 
   🟡 25/11 (Théo): painel de Metrópolis proposto com multiplicadores 40× → 500× e preços arredondados em relação aos prêmios das etapas; ver [[T07.1 - Catálogo de Heróis]]. Ainda não aplicado/testado. T07.1 só fecha após Claude atualizar Config e validar compra, equipamento e efeito exclusivo no treino.
+
 

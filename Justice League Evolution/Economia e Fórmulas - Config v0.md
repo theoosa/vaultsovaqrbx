@@ -120,7 +120,8 @@ Ovo   = { Id, Mundo, PrecoVitorias, ChancesPorRaridade, Conteudo }
 - **Atualização (25/11, v43):** Gotham agora usa os **valores explícitos do painel do Théo** (multiplicadores 1,5×, 2×, 2,5×, 3×, 4×, 5×, 7×, 10×, 13×, 18×, 24×, 32× e preços arredondados); a curva 1,08ⁿ abaixo ficou como histórico. Metrópolis aguarda balanceamento. Ver [[T07.1 - Catálogo de Heróis]]. **Robin custa 0** desde a v44 (decisão do Design).
 - ~~**Heróis (decisão do Théo, 25/11; implementado no Config em 25/11, v37):**~~ 12 por mundo; multiplicador de treino por posição global `1.08 ^ GlobalOrder` (`Config.Heroes.MultiplierGrowthFactor`) (1,08× no primeiro até ~6,34× no 24º). O incremento percentual é constante, sem reiniciar no Mundo 2. Custos atuais não mudam nesta alteração; medir custo em clears e confrontar com o tempo-alvo do primeiro herói (~3 min) e a curva de dificuldade/recompensa.
 - **Pets:** 5 por mundo; bônus menor que herói, com raridade e custo legíveis. Definir limite e regra de composição antes de escolher valores. Evitar que ovos aleatórios sejam obrigatórios para vencer.
-- Definir o que acontece com duplicatas, e se ovo pode ser comprado repetidamente antes de fechar as chances.
+- **Decisão do Théo (25/11): duplicatas podem ser equipadas.** Cada cópia ocupa slot; bônus equipados são somados, sem multiplicar pets entre si.
+- Continua em aberto se o ovo pode ser comprado repetidamente antes de fechar as chances.
 - Em cada mundo, oferecer custo de herói e ovo como escolhas concorrentes: medir se o jogador consegue comprar ambos em ritmo razoável ou se a escolha cria uma espera excessiva.
 
 ### 6. Recompensas e preços de loja
@@ -182,4 +183,5 @@ Registrar por conta nova: segundos até primeira vitória, cada herói, primeiro
 - Nova proposta de treino: estação inicial 2×; estação opcional de grupo 4×. Antes constava 1×/2×; essa hipótese antiga está substituída. Balancear/testar a curva primeiro sem bônus do grupo e medir também o efeito com 4×.
 - Dificuldade começa a subir perto das etapas 6–7, gradualmente para nível médio e sem parede; preservar primeiros ~10 min acessíveis.
 - Não aumentar a Força base para consertar duração sem simular a curva completa: isso pode reduzir o tempo até clears/rebirth, enquanto os prêmios, preços e Força recomendada determinam também o ritmo.
+
 
