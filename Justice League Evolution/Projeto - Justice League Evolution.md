@@ -29,7 +29,8 @@ os heróis da Liga da Justiça.
 | [[Contrato de Integração - Back x Front]] | Nomes de atributos, remotes, pastas do mapa e telas, para os dois trabalharem em paralelo |
 | [[Tasks - Théo]] | Back-end, mecânicas, animação, sistema inovador |
 | [[T02 - Fórmula de Treino e Handoff para Claude]] | Fórmula e handoff testável para a task T02 — Treino |
-| [[T04 - Prompt Mestre de Combate]] | Contrato de T04, decisões de auto-ataque, ganho de Força e estudos de referência |
+| [[T04 - Prompt Mestre de Combate v2]] | Prompt vigente para Claude: decisões, fontes permitidas, integração, execução e aceite de T04 |
+| [[T04 - Prompt Mestre de Combate]] | Estudo de referências, decisões e prompt v1 mantido como histórico |
 | [[Regra de trabalho - Obsidian como segundo cérebro]] | Regra geral: consultar o vault antes e registrar atividades, decisões e aprendizados depois | 
 | [[Tasks - Pedro]] | Interface, mapa, modelos de personagem |
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |

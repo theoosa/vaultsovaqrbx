@@ -69,7 +69,9 @@ Estudo interno já guardado em [[Vídeos Úteis/00 - Conhecimento Consolidado]] 
 
 ---
 
-## Prompt mestre — copiar o bloco abaixo para executar T04
+> **Histórico:** este arquivo contém o prompt v1. A versão vigente é [[T04 - Prompt Mestre de Combate v2]]. O estudo e as decisões abaixo continuam como contexto.
+
+## Prompt mestre v1 — histórico, substituído pelo v2 (não usar para execução)
 
 ```text
 Você está implementando T04 — Combate e sensação de impacto — de Justice League Evolution no Roblox.
