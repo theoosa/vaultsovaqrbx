@@ -4,7 +4,7 @@ projeto: Justice League Evolution
 task: T04
 responsavel: Théo
 atualizado_em: 2026-11-25
-estado: parcial-bloqueado-por-T05
+estado: integrada-falta-combo-som-animacao
 tags: [roblox, justice-league-evolution, combate, t04, sistema-solar/lua, orbita/p7]
 orbita: lua
 planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
@@ -14,7 +14,9 @@ planeta: ["[[Planeta 7 - Produção - Arte e Técnica]]"]
 
 Hub: [[Projeto - Justice League Evolution]] · Prompt vigente: [[T04 - Prompt Mestre de Combate v2]] · Estudo: [[T04 - Prompt Mestre de Combate]] · [[Tasks - Théo]] · [[Contrato de Integração - Back x Front]]
 
-> **Resumo:** a T04 está **parcial**. A lógica pura do combate foi feita e testada (31/31). Ela **não foi ligada ao jogo**
+> **Atualização (25/11, 2ª execução):** o combate foi **ligado ao jogo** depois da T05. Ver a seção **10** no fim desta nota. O resumo abaixo é da 1ª execução e fica como histórico.
+>
+> **Resumo (1ª execução):** a T04 está **parcial**. A lógica pura do combate foi feita e testada (31/31). Ela **não foi ligada ao jogo**
 > porque a T05 (etapas, inimigos, HP e dono da corrida) não existe no place, e o prompt v2 (§7.5) proíbe criar inimigos ou
 > sessões fictícias para isso. Faltam também 3 números sem decisão (ver "Decisões mínimas que faltam"). Nenhuma
 > subtarefa T04 foi marcada. Place salvo no Team Create (**versão 23**), **sem publicar**.
@@ -202,3 +204,88 @@ então o Contrato recebe a interface.
 Ondas, spawn, conclusão e recompensa (T05); animações, reações e morte dos inimigos (T06); Abismo (T08); remote de
 ataque, servidor de combate, controller de input, números de dano, hit-stop e pitch (dependem da T05 e das decisões
 acima); assets de som/animação (nenhum aprovado no place).
+
+---
+
+## 10. 2ª execução — integração com a T05 (25/11/2026, Claude)
+Prompt: "PROMPT MESTRE T04 — COMBATE PvE AUTO + MANUAL" (Théo, 25/11), com os valores provisórios aprovados.
+Place: "+1 Evolução da Liga da Justiça" (placeId 119550478220837), salvo no Team Create **versão 27**, **sem publicar**,
+DataStore simulado.
+
+### 10.1 Dependências conferidas no place antes de editar
+`StageService.getCombatSnapshot` / `applyEnemyDamage` (T05), `Shared.CombatRules`, DataService/PlayerState e
+TrainingServer: todos presentes. Nenhuma `Animation` e nenhum `Sound` no place.
+
+### 10.2 O que mudou
+| Instância | Mudança |
+|---|---|
+| `Shared.Config` → `Combat` | **provisórios aprovados:** `AttackRadius = 2`, `ManualAttackMinIntervalSeconds = 0.25`, `StrengthGainPerHitEvent = 0.625`, `ComboAffectsGameplay = false`. O intervalo do auto continua sendo o campo existente `AttackIntervalSeconds = 0.65` (o prompt o chama de `AutoAttackIntervalSeconds`; não dupliquei) |
+| `Shared.RemoteNames` + `Remotes.Atacar` / `Remotes.AtaqueAcerto` | novos (nomes em português, no padrão do projeto) |
+| `Server.CombatService` + `CombatBootstrap` | **novo**: auto-ataque (um Heartbeat para todos), manual pelo remote, evento AoE, ganho único, combo visual, `CombatDebug` só no Studio |
+| `Server.PlayerState` | `stationMultiplier` + `setStation` (esteira válida, só no servidor) |
+| `Server.TrainingServer` | informa a esteira válida ao PlayerState ao trocar de estação (1 linha) |
+| `StarterPlayerScripts.CombatClient` | **novo**: input discreto (mouse, toque, controle) e feedback |
+| `StageService`, `CombatRules` | **sem mudança** (o HP continua só na T05) |
+
+### 10.3 Como funciona
+- **Evento:** perfil confiável + personagem vivo + corrida ativa → **um snapshot da Força** → `CombatRules.planEvent`
+  com a posição do personagem no servidor → `StageService.applyEnemyDamage` para cada alvo → se ao menos um dano foi
+  aplicado, **um** `PlayerState.addForca(0,625 × esteira)` → combo visual +1 → `AtaqueAcerto` só para o dono. Tudo
+  síncrono: o Heartbeat e os remotes rodam um de cada vez, e não há yield no evento.
+- **Auto:** `CombatRules.autoTick` ataca na hora em que um inimigo entra no alcance e depois a cada 0,65 s; sem alvo,
+  para e esquece o tempo.
+- **Manual:** `Atacar` sem argumentos; `CombatRules.manualRequest` com 0,25 s; não mexe no auto. Teto total de
+  segurança: 7 eventos por segundo (as duas cadências somam ~5,5).
+- **Esteira:** o `TrainingServer` informa a estação **validada no servidor**; fora dela, ×1. O atributo `EstacaoAtual` não é usado.
+- **Combo:** contador por corrida (zera em corrida nova, morte e respawn); **não mexe em dano, Força nem cadência**. Não
+  há janela de reset no Design/Config, então ficou só como apresentação (o texto some 1,5 s depois do último acerto, mas
+  o contador do servidor continua).
+- **Cliente:** PC = clique esquerdo no mundo (clique em UI não conta); celular = botão "ATACAR" (ContextActionService) e
+  toque rápido no mundo; controle = R2 ou X. Uma pressão = um pedido; segurar não repete. Só envia durante uma corrida ativa.
+- **Feedback:** número de dano sobre o inimigo, flash branco de 0,08 s (impacto local; nada pausa a simulação) e
+  "COMBO xN" no alto à direita (fora da faixa das barras de vida). Sem som (nenhum SFX aprovado) e sem animação de
+  ataque (nenhuma animação aprovada; T06).
+
+### 10.4 Achado de geometria (medido, não presumido)
+A raiz do jogador fica em y ≈ 3,69 e o centro do inimigo placeholder em y ≈ 2,59 (1,1 stud de diferença). Como o alcance
+é uma esfera, **raio 2 + hitbox 2 = 4 studs em 3D ≈ 3,85 studs no chão**. Os inimigos estão a 8 studs uns dos outros, então
+**com raio 2 cada golpe pega 1 inimigo** (parado exatamente no meio de dois, não pega nenhum). Com **raio 10**, o máximo
+é 3 por golpe (os das pontas ficam a 24 studs um do outro), com média medida de **2,0 alvos por golpe**. A conta da T05
+("~2 pega os 2 do meio, ~10 pega os 4") era no plano e não vale na altura real.
+
+### 10.5 Ritmo medido (Força = recomendada; o bot vai para a melhor posição na hora, sem tempo de caminhada)
+| Encontro | Raio | Só auto | Auto + manual a 4/s |
+|---|---|---|---|
+| Etapa 1 (8 comuns, HP 30) | 2 | **13,0 s** (21 golpes, 1,0 alvo/golpe) | **3,8 s** |
+| Etapa 1 | 10 (comparação, não aplicado) | **7,2 s** (12 golpes, 2,0 alvos/golpe) | **1,8 s** |
+| Etapa 5, chefe (HP 11.718) | 2 | **18,9 s** (30 golpes) | **5,2 s** |
+
+Meta histórica de 15–20 s: o **chefe só no auto bate**; a etapa normal no auto com raio 2 fica um pouco abaixo (13 s,
+sem contar a caminhada entre inimigos); **clicando no limite, tudo cai para 2–5 s**, porque o manual a 4/s dá ~2,6× a
+cadência do auto. Não rebalanceei: é decisão do Théo (ex.: intervalo do manual, HP, ou aceitar etapas rápidas).
+
+### 10.6 Testes (Studio)
+| # | Critério | Resultado | Evidência |
+|---|---|---|---|
+| 1 | Auto-ataque | **PASSOU** | longe: 0 golpes; entrou no alcance: 1º golpe em 0,005 s; +2 golpes em 1,304 s; alvo morto e nada perto: parou; morte: parou |
+| 2 | Manual | **PASSOU** (PC e controle) | mouse real (input do Studio): 3 cliques + 1 segurado por 2 s = **4 pedidos** e 4 golpes no servidor. Controle (teclas simuladas): R2 ×2 + X segurado = **3**. Spam de 60 em 2,15 s: **8 aceitos**, 52 barrados |
+| 3 | Canais | **PASSOU** | no mesmo spam, 3 golpes auto no ritmo de 0,65 s (o manual não reiniciou o auto); ganho = 0,625 × 11 eventos, exato |
+| 4 | Área | **PASSOU** | raio 2: só o inimigo em x=−4 (30→20), os outros intactos; raio 10 comparado (2,0 alvos/golpe); nenhum alvo vem do cliente |
+| 5 | Dano | **PASSOU** | Força 100 → 10 por golpe (×0,1); chefe 11.718 em 30 golpes na Força recomendada; Força 1000 mata comum com 1 golpe; HP só pela `applyEnemyDamage` |
+| 6 | Ganho | **PASSOU** | +0,625 por evento; `ganho` enviado pelo servidor: 0,625 fora → **1,25 na estação 2×** validada → 0,625 de novo |
+| 7 | Sem acerto / recusas | **PASSOU** | sem corrida → `noSession`; fora do alcance → `noHit` sem mudar Força, HP nem combo; 3 payloads forjados recusados; morto → recusado |
+| 8 | Combo | **PASSOU** (visual) | só sobe com acerto; dano ×1; sem som/animação aprovados → registrado |
+| 9 | Privacidade, 2 jogadores | **PASSOU** | servidor + 2 clientes: A (Força 1000) e B (Força 1) **no mesmo ponto** → A matou o próprio inimigo com 1 golpe; o inimigo de B ali tomou só o dano de B (30→29,512). Feedback: cada cliente só recebeu ids da própria corrida. Pedido forjado de B com id de inimigo de A → recusado; inimigos de A intactos |
+| 10 | Persistência / ciclo | **PASSOU** | `saveNow` gravou a Força do combate; morte: auto parado, combo 0, Força igual; respawn limpo |
+| 11 | Plataformas | **PARCIAL** | PC ✅; controle ✅ (teclas simuladas pelo Studio, sem controle físico); **toque NÃO TESTADO** (precisa do emulador de dispositivo). Feedback legível sem som ✅ (captura de tela: barra 6/30, "COMBO x6") |
+| 12 | Regressão | **PASSOU** | treino 2,502/s; rebirth OK; **etapa 1 limpa só lutando (auto) e o pad pagou**; console sem erros |
+
+### 10.7 Caixas
+- **Marcadas:** T04.1, T04.2, T04.4.
+- **Abertas:** T04.3 (o combo existe, mas a "variação de dano configurável" está desligada por decisão do Théo,
+  `ComboAffectsGameplay = false`; falta decidir se ela vai existir), T04.5 (nenhum som aprovado no place) e T04.6
+  (nenhuma animação aprovada; T06).
+
+### 10.8 Lacunas fora da T04
+Inimigos atacarem o jogador; viagem entre mundos (portal, `Mundo`, spawn do lobby de Metrópolis); Abismo (T08); toque
+no emulador; ajuste de ritmo (seção 10.5).

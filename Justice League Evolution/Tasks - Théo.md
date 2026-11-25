@@ -120,22 +120,23 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 - [x] T05.8 Ao coletar, retornar ao lobby; ao morrer, retornar sem perder nem ganhar progresso/recompensa.
 - [x] T05.9 Configurar 15 etapas por mundo (Mundo 1 etapas 1–15; Mundo 2 etapas 16–30).
 🟡 25/11 (Claude): T05.1–T05.9 testadas no Studio (DataStore simulado), **isolamento provado com 2 jogadores reais**; place versão 25, sem publicar. Detalhes em [[T05 - Etapas - Execução 25-11]].
-⏳ O "Pronto quando" fecha quando a T04 estiver ligada (o jogador ainda não ataca; nos testes o dano usou a API que a T04 vai usar).
+✅ 25/11: "Pronto quando" cumprido depois da integração da T04: o jogador limpou a etapa **só lutando** (auto-ataque), coletou o prêmio certo, e o outro jogador não vê nem acerta os inimigos dele (teste com 2 clientes). ~~⏳ fechava quando a T04 estivesse ligada.~~
 ⚠️ lacunas sem dono: ataque dos inimigos contra o jogador; viagem entre mundos (portal, `Mundo` do perfil, spawn do lobby de Metrópolis).
 **Pronto quando:** um jogador completa começo ao fim, recolhe a recompensa correta e outro jogador não vê seus inimigos.
 
 ### T04 · Combate e sensação de impacto
 **Depende de:** **T05** (inimigos com HP no servidor e dono da corrida) + decisões de combate do Théo (ganho de Força por golpe, raio, intervalo manual, combo). Lógica pura já pronta em `Shared.CombatRules`
 **Destrava:** T06.2, T08, T13 (loop completo treinar → lutar → Vitórias)
-- [ ] T04.1 Receber pedido de ataque e validar estado, alvo, alcance e intervalo no servidor.
-- [ ] T04.2 Calcular e aplicar dano exclusivamente no servidor.
+- [x] T04.1 Receber pedido de ataque e validar estado, alvo, alcance e intervalo no servidor.
+- [x] T04.2 Calcular e aplicar dano exclusivamente no servidor.
 - [ ] T04.3 Implementar sequência de combo e variação de dano configurável.
-- [ ] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
+- [x] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
 - [ ] T04.5 Ajustar pitch/feedback progressivo do combo e variação prevista no Design.
 - [ ] T04.6 Integrar animação de ataque ao estado do personagem.
 🟡 25/11 (Claude): lógica pura do combate feita e testada (`Shared.CombatRules`, 31/31), **não ligada ao jogo**. Place salvo (versão 23), sem publicar. Detalhes em [[T04 - Combate - Execução 25-11]].
 ✅ 25/11: a T05 já fornece inimigos reais, HP no servidor e dono da corrida (`StageService.getCombatSnapshot` / `applyEnemyDamage`). ~~⚠️ bloqueio: a T05 não existe no place.~~
-⏳ aguardando decisão do Théo: ganho de Força por evento, raio da área, intervalo do ataque manual e regra do combo.
+✅ 25/11 (2ª execução, Claude): combate **ligado ao jogo** com os provisórios aprovados (raio 2, manual 0,25 s, auto 0,65 s, +0,625 Força por evento × esteira, combo só visual). Auto + manual (PC e controle), AoE, dano no HP da T05, ganho único, recusas e **isolamento com 2 jogadores** testados; uma etapa foi limpa só lutando. Place versão 27, sem publicar. Detalhes na seção 10 de [[T04 - Combate - Execução 25-11]].
+⏳ Abertas: T04.3 (variação de dano do combo desligada por decisão; falta decidir se existirá), T04.5 (sem som aprovado), T04.6 (sem animação aprovada; T06). Toque no emulador NÃO TESTADO. Ritmo medido: etapa normal 13 s só no auto, 2–5 s clicando no limite (decisão de balanceamento pendente).
 **Pronto quando:** ataque válido causa dano sincronizado; spam, alvo inválido e dano adulterado são rejeitados.
 
 ### T07 · Personagens jogáveis

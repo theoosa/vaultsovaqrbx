@@ -52,6 +52,8 @@ replicados).
 | `EquiparPet` | C → S | petId, bool | |
 | `PegarVitorias` | C → S | — | pad da etapa (o servidor confere se a etapa foi limpa). **Implementado (T05, 25/11):** pedido com argumento é recusado; limite de 1 a cada 0,5 s; só paga com a etapa limpa e o personagem em cima do `PadVitorias` (pisar no pad também paga) |
 | `EtapaEstado` | S → C | ver "Etapas (T05)" | **novo (T05, 25/11):** estado da corrida e dos inimigos, enviado **só ao dono** |
+| `Atacar` | C → S | — | **novo (T04, 25/11):** ataque manual. Pedido com argumento é recusado; o servidor aceita no máximo 1 a cada 0,25 s. O auto-ataque não usa remote |
+| `AtaqueAcerto` | S → C | {canal, combo, ganho, alvos = {{id, dano, vida, derrotado}}} | **novo (T04, 25/11):** feedback de um ataque que acertou, **só ao dono** (números de dano, flash, combo) |
 | `Notificar` | S → C | {texto, tipo} | toast: "Etapa 5 limpa!", "Novo herói!" |
 | `ChefeVida` | S → C | {nome, vida, max} | barra de vida do chefe |
 | `ResgatarPresente` | C → S | presenteId | presentes por tempo, diária, like/favorito |
@@ -95,6 +97,21 @@ Detalhes, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
   `aviso` "Você saiu da etapa. A corrida acabou sem prêmio."
 - **API do servidor (T04):** `StageService.getCombatSnapshot(player)` e
   `StageService.applyEnemyDamage(player, sessionId, enemyId, amount)` (ver a nota da T05).
+
+### Combate (T04, implementado em 25/11)
+Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25-11]].
+- **Config.Combat (provisórios aprovados pelo Théo):** `AttackIntervalSeconds = 0.65` (auto), `AttackRadius = 2`,
+  `ManualAttackMinIntervalSeconds = 0.25`, `StrengthGainPerHitEvent = 0.625`, `ComboAffectsGameplay = false`,
+  `DamagePerHitPerStrength = 0.1`.
+- **Servidor:** `ServerScriptService.Server.CombatService`. Auto-ataque por proximidade (alcance = `AttackRadius` +
+  hitbox do inimigo, medido em 3D a partir da raiz do personagem) e ataque manual pelo `Atacar`. Todo ataque é em área,
+  com dano = Força antes do golpe × 0,1, aplicado só pelo `StageService`. Cada ataque que acerta dá **uma vez**
+  +0,625 de Força × multiplicador da esteira válida (×1 fora dela).
+- **Cliente:** `StarterPlayerScripts.CombatClient`. PC = clique esquerdo no mundo; celular = botão "ATACAR"
+  (ContextActionService, ação `JLE_Atacar`, só aparece durante a corrida) e toque rápido no mundo; controle = R2 ou X.
+  Se o Pedro fizer um botão próprio no HUD (P04), basta ele chamar `Remotes.Atacar:FireServer()` uma vez por toque.
+- **Feedback para a UI do Pedro:** `AtaqueAcerto` traz `combo` (só visual, sem efeito no jogo), `ganho` e os `alvos`
+  atingidos. Hoje o `CombatClient` mostra número de dano, flash de 0,08 s e "COMBO xN"; o P04/T06 podem substituir.
 
 ### Zonas de treino (T02, implementado em 22/11)
 - A `Zona` de cada estação é uma **Part invisível** (`Anchored`, `CanCollide = false`) que cobre a área onde o jogador
