@@ -105,3 +105,8 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 ## T07 — execução
 - Prompt mestre consolidado: [[T07 - Prompt Mestre Claude]].
 
+
+## T09 — Pets
+- Pesquisa de odds, análise dos vídeos e proposta do sistema: [[T09 - Pets - Evidências e Probabilidades]].
+- Prompt de implementação para Claude: [[T09 - Prompt Mestre Claude]].
+
