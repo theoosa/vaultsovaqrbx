@@ -342,3 +342,45 @@ Nesta tabela, Metrópolis é medida desde a troca de mundo, que fica ~50 s antes
   - **Opção B:** a Força continua crescendo, com save e ranking em escala logarítmica.
 
 **Nota.** A busca anterior desta seção usou uma leitura errada da meta: 20 min para Metrópolis, como tempo acumulado. Os scripts `refine2/3/4.js` e a viabilidade com Patrulha ficam como estudo: com Patrulha, Metrópolis chega a ~17 min.
+
+## 12. Aplicação (26/11, aprovado pelo Théo)
+
+**O que mudou no place (versão 63, salvo e não publicado):**
+
+| Script | Mudança |
+|---|---|
+| Config | `Config.Rebirth`: requisito 60 × 2,5ⁿ e multiplicador de treino 1,45ⁿ. `Training.Stations` ganhou 13 entradas: o grupo (sem mundo) e 6 por mundo, com o campo `Mundo`. As zonas do mapa não mudaram: o par (StationId, Mundo da zona) escolhe a entrada. |
+| TrainingFormula | Novas `stationInWorld` e `findStation(cfg, id, mundo)`. |
+| TrainingServer | Procura a estação pelo mundo da zona e confere esse mundo. |
+| RebirthRules | `nextStation` e `stationsUnlockedAt` filtram pelo mundo. |
+| RebirthService | Publica `ProximaEstacao*` do mundo atual e republica quando o estado muda. Os avisos de multiplicador mostram até 2 casas e sufixo. |
+
+**Simulação com o Config exportado do Studio** (`config_aplicado_2611.json`):
+
+| Perfil | Gotham | Metrópolis (da 1ª etapa até a 15) |
+|---|---|---|
+| Base | 46:13 | 58:52 |
+| Sem pets | 49:12 | 76:33 |
+| Sorte alta | 44:21 | 52:33 |
+
+É igual ao candidato aprovado.
+
+**Playtest controlado (Play no Studio, perfil simulado):**
+
+- O treino só vale na zona do mundo atual.
+- **Gotham:**
+  - E03 bloqueada no R0 e liberada no R2, com 10,51/s (2,5 × 2 × 2,1025).
+  - E07 liberada no R13.
+- **Metrópolis:**
+  - E01 com 10× no R15, a 16.459/s (= 2,5 × 2,5 × 10 × 263,34).
+  - E03 bloqueada até o R19.
+- **Próxima estação:** `ProximaEstacao*` segue o mundo: R2 2× → R5 3,5× → R8 7×; em Metrópolis, R19 25× → R21 55×; no fim, 0.
+- **Rebirth:** passa com 60 de Força, depois pede 150 e recusa 149. O aviso de estação nova aparece só no mundo certo.
+- **Console:** sem erros.
+
+**A única rodada de correção:** os avisos arredondavam o multiplicador ("×1 (antes ×1)", e 3,5× virava "4×"). Agora aparecem como ×1,45, 3,5× e ×1,16K. Repeti o teste depois da correção.
+
+**Pendências:**
+
+- **Viagem entre mundos:** sem dono, como já estava registrado nas Tasks. Nenhum script do servidor muda `data.Mundo`, e o remote `IrParaMundo`, que a tela Mundos do Pedro espera, não existe. Sem isso, as estações de Metrópolis não valem em jogo real. O teste acima forçou `Mundo = 2` pelo debug.
+- **Abismo:** continua com o bloqueio de design da seção 11.

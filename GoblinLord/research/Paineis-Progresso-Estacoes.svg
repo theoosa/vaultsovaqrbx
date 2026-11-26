@@ -7,7 +7,7 @@
   </defs>
   <rect width="1600" height="900" fill="url(#bg)"/>
   <text x="800" y="76" fill="#f4f6fb" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">PROGRESSÃO DAS ESTAÇÕES</text>
-  <text x="800" y="116" fill="#aebbd0" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">CANDIDATO (metas por conteúdo, 26/11) · aguardando aprovação do Théo · NÃO está no Config</text>
+  <text x="800" y="116" fill="#aebbd0" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">APROVADO pelo Théo (26/11) · aplicado no Config, place v63 (não publicado)</text>
   <g filter="url(#shadow)"><rect x="70" y="165" rx="28" width="700" height="620" fill="url(#gotham)" stroke="#5aa0ad" stroke-width="2"/></g>
   <g filter="url(#shadow)"><rect x="830" y="165" rx="28" width="700" height="620" fill="url(#metro)" stroke="#8bb9e5" stroke-width="2"/></g>
   <text x="420" y="225" fill="#e8f7fb" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">MUNDO 1 · GOTHAM</text>
@@ -25,5 +25,5 @@
   </g>
   <text x="420" y="742" fill="#b9d8df" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">Rebirth: requisito 60 × 2,5ⁿ · multiplicador 1,45ⁿ</text>
   <text x="1180" y="742" fill="#c9d9ec" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">Entrada: 1 rebirth + etapa 15 · estações só valem no próprio mundo</text>
-  <text x="800" y="840" fill="#f0c979" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">CANDIDATO · coluna amarela = rebirths para liberar · simulado F2P 3 cliques/s, pets plausíveis · não aplicado</text>
+  <text x="800" y="840" fill="#f0c979" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">APROVADO · coluna amarela = rebirths para liberar · simulado F2P 3 cliques/s, pets plausíveis · aplicado</text>
 </svg>
