@@ -235,6 +235,12 @@ Precisam do loop completo para ter o que recompensar e reaproveitar.
 - [ ] T16.3 Implementar módulo e integração de servidor.
 - [ ] T16.4 Integrar a representação visual do Pedro e validar o ciclo completo.
 **Pronto quando:** proposta aprovada pelo Théo está jogável, integrada e coberta por critérios de aceitação antes do lançamento.
+📌 26/11 (Théo): o diferencial é o **Abismo + sistema de cartas** (buffs com contrapartidas). "Poderes de Campo" dos heróis: **não** por agora.
+
+### Backlog pós-lançamento
+- [ ] **Expedições da Liga** (✅ Théo 26/11: só **depois do lançamento**): heróis comprados e não equipados saem em missões de
+  tempo real (1–8 h) e voltam com Vitórias/tickets de ovo, com limite de acúmulo. Loop validado fora do Roblox (AFK Journey,
+  Hero Wars); **não é inédito no Roblox** (Arise Crossover, Anime Expeditions). Desenhar valores e regras na época.
 
 ## Fase 5 — Monetização, medição e eventos
 Ligam-se a sistemas que já precisam existir.
