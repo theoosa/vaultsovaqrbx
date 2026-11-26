@@ -122,7 +122,7 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 **Destrava:** T06.2, T08, T13 (loop completo treinar → lutar → Vitórias)
 - [x] T04.1 Receber pedido de ataque e validar estado, alvo, alcance e intervalo no servidor.
 - [x] T04.2 Calcular e aplicar dano exclusivamente no servidor.
-- [ ] T04.3 Remover contador/estado de combo legado do combate; combo e variação de dano não existirão (decisão do Théo, 25/11).
+- [x] T04.3 Remover contador/estado de combo legado do combate; combo e variação de dano não existirão (decisão do Théo, 25/11).
 - [x] T04.4 Exibir números de dano e feedback de hit-stop/impacto.
 - [ ] T04.5 Definir feedback sonoro de um golpe repetido (sem pitch progressivo de combo; depende de SFX aprovado).
 - [ ] T04.6 Integrar animação de ataque ao estado do personagem.
