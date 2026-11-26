@@ -97,20 +97,6 @@ Base que tudo usa: dados, Força e rebirth.
 ⏳ Ficam com outras tasks: portal do Mundo 2 (mapa do Pedro), T05 chamar `RebirthService.refreshProgression` ao vencer etapa, tela de Rebirth (P04) e o significado do "×" do HUD (`MultTotal`).
 **Pronto quando:** rebirth válido aplica todas as mudanças uma vez; inválido não altera dados.
 
-## Fase 1 — Destravar o Pedro e as decisões
-Primeiro o que bloqueia outra pessoa ou outra task: prompts para o Pedro gerar os modelos, e as decisões do Théo (sistema inovador T16.1–T16.2, na Fase 4, e as 4 decisões de combate da T04).
-
-### T17 · Pacotes de prompts e especificações para produção do Pedro
-**Depende de:** Design (lista final de heróis/vilões) ✅, P01 guia visual ✅; **T17.4 aguarda P10.1** (espécies dos pets)
-**Destrava:** Pedro: P05 heróis, P06 inimigos/chefes, P10 pets → assets reais para T05, T06, T07, T09
-- [ ] T17.1 Definir guia visual comum: estilo, proporções, materiais, paleta, nível de detalhe e restrições etárias.
-- [ ] T17.2 Escrever prompts individuais para os 24 heróis usando a lista aprovada no Design; nomes de saída iguais aos IDs do Config.
-- [ ] T17.3 Escrever prompts para famílias de inimigos e os seis chefes, com variações legíveis por mundo/etapa.
-- [ ] T17.4 Escrever prompts dos dez pets após Pedro definir e registrar a lista de espécies em P10.1.
-- [ ] T17.5 Entregar para Pedro pacote com prompt, referência, nome de arquivo/ID, rig, escala e checklist de importação por ativo.
-🟢 25/11 — Théo confirma que a T17 está alinhada e pede para tirá-la da fila imediata. Não reabrir como próxima task. Os itens acima ficam preservados como histórico/checklist; isso não comprova que os modelos P05/P06/P10 já foram entregues no place.
-**Pronto quando:** Pedro consegue gerar cada ativo sem adivinhar estilo, nome, rig ou destino; listas e IDs batem com Config e Contrato.
-
 ## Fase 2 — Loop jogável (treinar → lutar → Vitórias → gastar)
 Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o combate; com Vitórias reais, T07 e T09 dão onde gastá-las.
 
@@ -180,15 +166,17 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 **Destrava:** T10 (ovo nos presentes), T11, T13
 - [x] T09.1 Configurar ovos por mundo, catálogo, raridade, custo e multiplicador.
   ✅ 26/11 (Claude, v58): 8 ovos (4 por mundo) × 6 pets = 48 únicos, chances do painel do Théo, preços em Vitórias medidos por tempo (Gotham 10/100, Metrópolis 3 M/250 M). 🟡 bônus do Mítico (+60%/+90%) ainda proposta.
+  ✅ 26/11 (Théo → Claude, v59): **ovo caro de Gotham = 500** (barato 10).
 - [x] T09.2 Sortear no servidor com pesos do Config.
   ✅ 26/11: `PetRules` + `PetService`; limites testados; 1.000.000 de sorteios por ovo, χ² < 11,07 nos 8.
 - [ ] T09.3 Comprar/abrir ovo e enviar `ResultadoOvo` para animação da UI.
   🟡 26/11: ovos de Vitórias completos e testados (cobra 1×, spam, saldo, mundo, inventário cheio). Ovos Robux e ampliação prontos e testados com **recibo simulado** (3x = 3 pets, recibo repetido não dá nada); **faltam os 5 produtos de Robux** (IDs 0 no Config) para testar a compra real.
+  ✅ 26/11 (v59): **5 produtos criados** (ovos 39/399/49/499 e ampliação 39; IDs no Config e na nota T09). Recibos com os IDs reais: +1/+3/+1/+3 pets, repetido não dá nada, ampliação 75→125; janela de compra abre. 🟡 Falta só clicar em "Comprar" com uma conta/região sem restrição de itens aleatórios pagos (a do Théo vem restrita no Studio).
 - [x] T09.4 Implementar inventário, equipar/desequipar, limite de slots por rebirth e multiplicadores.
   ✅ 26/11: duplicatas somam (3 Lendários = 2,2×, treino ×2,2 medido), slots 1/3 por rebirth, equipar melhores determinístico, combate sem bônus.
 - [x] T09.5 Persistir pets, equipamentos e resultados; tratar espaço cheio.
   ✅ 26/11: save + saída/volta simulada preservam pets, equipados, ampliações e recibos (DataStore simulado; real depende do universo de teste).
-🟡 26/11 (Claude): **T09 aberta só pela T09.3 Robux** (produtos), pela aprovação do Mítico/pity e pelos modelos P10 (hoje 48 cachorros-cubo cinza). Relatório: [[T09 - Pets - Execução 25-11]].
+🟡 26/11 (Claude, v59): **T09 aberta só pelo teste de compra real com conta liberada**, pela aprovação do Mítico/pity e pelos modelos P10 (hoje 48 cachorros-cubo cinza). Relatório: [[T09 - Pets - Execução 25-11]].
 **Pronto quando:** compra, sorteio, resultado, equipar e reentrada preservam o pet sem permitir sorteio pelo cliente.
 🟢 25/11 — Decisão do Théo: duplicatas podem ser equipadas; cada cópia usa um slot e soma seu bônus. Detalhes e impacto no balanceamento em [[T09 - Pets - Evidências e Probabilidades]].
 📚 25/11 (Codex): reanálise dos quatro vídeos não encontrou odds observáveis; taxas de terceiros para +1 Anime Eyes são conflitantes e não oficiais. Proposta de odds/pity e auditoria está em [[T09 - Pets - Evidências e Probabilidades]]. T09.1–T09.5 continuam abertas; não marcar como concluída antes do Playtest e save.

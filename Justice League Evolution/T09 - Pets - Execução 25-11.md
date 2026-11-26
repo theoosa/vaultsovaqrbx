@@ -99,3 +99,21 @@ passes, sem boosts. Conta zerada (Força 0, Vitórias 0, R0, só o Robin grátis
    os 6 resultados com chance de cada pet e os botões `EquiparMelhoresPets`, `ApagarPet`, `AmpliarInventario`
    (ver Contrato). Modelos P10: 48 pets em `ReplicatedStorage.Assets.Pets.<PetId>` (hoje cachorros-cubo cinza).
 5. Repetir a medição de Metrópolis com jogador humano e com uma chegada real (depende do portal de mundos).
+
+## Atualização 26/11 (Théo) — preço do ovo caro de Gotham e produtos Robux criados (place v59)
+- **Ovo caro de Gotham = 500 Vitórias** (decisão do Théo; o medido era 100). Barato continua 10. Placa e cobrança conferidas (abrir cobrou 500).
+- **Produtos criados via Open Cloud** (ícones provisórios em `GoblinLord/art/produtos/`), IDs no Config:
+
+| Produto | Preço | ProductId |
+|---|---:|---:|
+| Ovo Robux de Gotham (1 abertura) | 39 | 3736622603 |
+| Ovo Robux 3x de Gotham (3 aberturas) | 399 | 3736622611 |
+| Ovo Robux de Metrópolis (1 abertura) | 49 | 3736622617 |
+| Ovo Robux 3x de Metrópolis (3 aberturas) | 499 | 3736622621 |
+| Ampliar Inventário de Pets (até 3×) | 39 | 3736622628 |
+
+- **Testado (Play):** recibos com os IDs reais → +1, +3, +1, +3 pets; recibo repetido não dá nada; ampliação 75 → 125; a janela de
+  compra do Roblox abre para o ovo Robux (com a política liberada). Console limpo.
+- **Não testado:** clicar em "Comprar" na janela. A conta do Théo vem do PolicyService com `ArePaidRandomItemsRestricted = true`
+  no Studio, então os ovos Robux são recusados para ela; testar com uma conta/região liberada (a ampliação de inventário não
+  é aleatória e abre normalmente).
