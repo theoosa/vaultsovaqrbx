@@ -57,7 +57,8 @@ replicados).
 | `AtaqueAcerto` | S → C | {canal, ganho, alvos = {{id, dano, vida, derrotado}}} | feedback de ataque válido, **só ao dono** (número de dano e flash; sem combo) |
 | `Notificar` | S → C | {texto, tipo} | toast: "Etapa 5 limpa!", "Novo herói!" |
 | `ChefeVida` | S → C | {nome, vida, max} | barra de vida do chefe |
-| `ResgatarPresente` | C → S | presenteId | presentes por tempo, diária, like/favorito |
+| `ResgatarPresente` | C → S | `"Play05"`…`"Play60"` \| `"Diaria"` \| `"Grupo"` \| `"Codigo:XYZ"` | **T10 (26/11):** presentes por tempo, diária, grupo (like/favorito não são verificáveis: a tela pede, só o grupo conta) e códigos |
+| `ResgatarCodigo` | C → S (RemoteFunction) | codigo → `(ok, mensagem)` | **T10 (26/11):** resgate de código; maiúsculas/espaços ignorados |
 
 ## Mapa (`Workspace`) — o Pedro monta, o Théo lê
 ```
@@ -291,8 +292,15 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 | `BarraChefe` | `ChefeVida {nome, vida, max}` | — |
 
 ### ⏳ Pedidos para o Théo (o que a UI já espera)
-1. **Presentes:** publicar o atributo `Presente_<id> = true` no Player quando um marco for resgatado (hoje a UI só marca localmente depois do clique). Definir o id do resgate diário (a UI envia `"Diaria"`) e publicar `DiaDiaria` / `DiariaDisponivel` para pintar os 7 dias.
-2. **Códigos:** escolher entre `ResgatarCodigo` (RemoteFunction devolvendo `ok, mensagem`) ou o `ResgatarPresente("Codigo:XYZ")`.
+1. ✅ **Presentes (T10, 26/11):** o servidor publica `Presente_<id>` (bool), `DiariaDisponivel` (bool), `DiaDiaria` (1..7),
+   `DiariaRequerEtapa` (bool: falta vencer a Etapa 1), `GrupoResgatado` (bool) e os boosts em `Boost_Vitorias2x` /
+   `Boost_Forca2x` (segundos). O resgate diário é `ResgatarPresente("Diaria")`; o do grupo, `ResgatarPresente("Grupo")`.
+   **Para o Pedro:** a tela da diária hoje só recebe `atualizar({diaAtual, diariaDisponivel})`; ler os atributos acima. O botão
+   do grupo deve chamar `GroupService:PromptJoinAsync(777088137)` no cliente antes de pedir o resgate (atualiza o cache da
+   verificação) e o texto pede "entre no grupo, curta e favorite".
+2. ✅ **Códigos (T10, 26/11):** `ResgatarCodigo` (RemoteFunction → `ok, mensagem`) — a tela já usa; `ResgatarPresente("Codigo:XYZ")` também funciona.
+- **Ranking (T10.5, 26/11):** `ReplicatedStorage.Ranking.Forca` / `.Vitorias` (StringValue com JSON `[{r, id, nome, v}]`, top 50
+  global, atributos `Titulo` e `AtualizadoEm`). Placas provisórias em `Workspace.Mundos.Mundo1.Lobby.Ranking` (`Placeholder`).
 3. **Mundos:** remote `IrParaMundo(n)` se for possível viajar pelo menu (senão só pelo portal).
 4. **Loja Robux:** IDs dos produtos/passes em `Config.Products`.
 5. **Pets:** ~~o servidor de pets (T09) ainda não responde a `AbrirOvo`~~ **respondido desde 26/11 (T09, v58)** — ver abaixo.

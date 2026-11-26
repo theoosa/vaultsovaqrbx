@@ -201,11 +201,18 @@ Precisam do loop completo para ter o que recompensar e reaproveitar.
 ### T10 · Presentes, códigos, diária e ranking
 **Depende de:** DataService ✅ (`claimOnce`, diária, boosts); T05 (diária paga pela melhor etapa); T09 (presentes que dão ovo)
 **Destrava:** T11, T12, T13
-- [ ] T10.1 Recompensas por tempo de sessão com temporizador e resgate único.
-- [ ] T10.2 Recompensa diária com janela/estado persistido.
-- [ ] T10.3 Recompensas de like, favorito e grupo conforme verificações disponíveis.
-- [ ] T10.4 Resgate de códigos com validação no servidor, expiração e uso único.
-- [ ] T10.5 Ranking com fonte de dados definida e atualização segura.
+- [x] T10.1 Recompensas por tempo de sessão com temporizador e resgate único.
+  ✅ 26/11 (Claude, v62): `Server.RewardService`. Tempo **total online da conta** (`SegundosJogados` do DataService), cada marco 1× por conta (Config `TimePlayed`). Testado: antes do tempo recusa; 5/30 min = 2x Vitórias 15 min (soma tempo), 10/45 = +1 Revive, 20 = ovo Gotham, 60 = ovo do mundo atual (Metrópolis em M2), ovo entregue com inventário cheio (Théo); repetido/spam 10× não dá nada.
+- [x] T10.2 Recompensa diária com janela/estado persistido.
+  ✅ 26/11: `DailyRule` existente (UTC, 7 dias, perder 1 dia volta ao 1); paga `WinsReward[EtapaMax] × 1,1,2,2,3,3,5`; **exige a Etapa 1** (Théo). Testado com dias simulados: EtapaMax 0 recusa; mesmo dia recusa; dias 2–7 = 624 (39 × 16); pulo zera; ciclo recomeça; Etapa 20 = 36.379.788.
+- [x] T10.3 Recompensas de like, favorito e grupo conforme verificações disponíveis.
+  ✅ 26/11: só o **grupo** (777088137) é verificado no servidor (`Player:IsInGroupAsync`); like não tem API e favorito só no cliente → a tela pede os três, mas só o grupo conta (Théo). Prêmio 1× por conta: 2x Vitórias 15 min (`claimOnce("Grupo")`). Testado: API real = membro; erro e fora do grupo não dão nada; 5 pedidos simultâneos = 1 ok. Limite: entrar no grupo pelo site com o jogo aberto só conta ao voltar (cache da API).
+- [x] T10.4 Resgate de códigos com validação no servidor, expiração e uso único.
+  ✅ 26/11: `ResgatarCodigo` (RemoteFunction → ok, mensagem) e `ResgatarPresente("Codigo:X")`. UPDATE1/GOTHAMCITY: sem validade e sem limite global, 1× por conta; prêmio = poção 2x Vitórias 15 min + 2x Força 15 min **ativadas na hora** (Théo). Testado: maiúsc./espaços ignorados, repetido/inexistente/expirado recusados, 8 simultâneos = 1 ok.
+- [x] T10.5 Ranking com fonte de dados definida e atualização segura.
+  ✅ 26/11: `Server.RankingService`, **global** (Théo): OrderedDataStore `RankForca_v1`/`RankVitorias_v1`, valor atual arredondado para baixo, grava a cada 2 min e ao sair só se mudou e só de perfil confiável; top 50 a cada 1 min em `ReplicatedStorage.Ranking` + placas provisórias no lobby. Testado no armazenamento **simulado** (o real não é usado no Studio deste place): ordem, falha = mantém e tenta de novo, perfil não confiável não grava.
+- Boosts: 2x Força liga `PlayerState.boostMultiplier` (treino 2,5 → 5/s); 2x Vitórias dobra o pad (1 → 2) e acumula com o pad Robux (2 → 4, Théo). Reentrada simulada: marcos, código, grupo, diária e boosts relidos; todos os resgates recusados depois de voltar.
+⏳ Não testado: DataStore/OrderedDataStore reais (universo de teste) e dois servidores reais. Pedro: a tela da diária precisa ler `DiariaDisponivel`/`DiaDiaria`; botão de grupo deve usar `GroupService:PromptJoinAsync` (ver Contrato).
 **Pronto quando:** cada recompensa cumpre elegibilidade e não pode ser repetida por reenvio ou reentrada.
 
 ### T08 · Abismo cooperativo opcional (escopo de lançamento)
