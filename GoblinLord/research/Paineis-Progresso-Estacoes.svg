@@ -7,21 +7,21 @@
   </defs>
   <rect width="1600" height="900" fill="url(#bg)"/>
   <text x="800" y="76" fill="#f4f6fb" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">PROGRESSÃO DAS ESTAÇÕES</text>
-  <text x="800" y="116" fill="#aebbd0" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">CANDIDATO EM REVISÃO · Metrópolis simulada em ~52 min, meta nova ~20 min · NÃO está no Config</text>
+  <text x="800" y="116" fill="#aebbd0" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">CANDIDATO (metas por conteúdo, 26/11) · aguardando aprovação do Théo · NÃO está no Config</text>
   <g filter="url(#shadow)"><rect x="70" y="165" rx="28" width="700" height="620" fill="url(#gotham)" stroke="#5aa0ad" stroke-width="2"/></g>
   <g filter="url(#shadow)"><rect x="830" y="165" rx="28" width="700" height="620" fill="url(#metro)" stroke="#8bb9e5" stroke-width="2"/></g>
   <text x="420" y="225" fill="#e8f7fb" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">MUNDO 1 · GOTHAM</text>
   <text x="1180" y="225" fill="#edf4ff" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">MUNDO 2 · METRÓPOLIS</text>
-  <text x="420" y="267" fill="#b9d8df" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Candidato · fim do mundo ~46 min</text>
-  <text x="1180" y="267" fill="#c9d9ec" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Candidato · Metrópolis ~52 min</text>
+  <text x="420" y="267" fill="#b9d8df" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Candidato · Gotham ~46 min (meta ~40; piso ~42)</text>
+  <text x="1180" y="267" fill="#c9d9ec" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Candidato · Metrópolis ~59 min (meta ~60)</text>
   <g font-family="Arial,sans-serif" text-anchor="middle">
     <g fill="#10212a"><rect x="105" y="310" rx="14" width="630" height="57"/><rect x="105" y="378" rx="14" width="630" height="57"/><rect x="105" y="446" rx="14" width="630" height="57"/><rect x="105" y="514" rx="14" width="630" height="57"/><rect x="105" y="582" rx="14" width="630" height="57"/><rect x="105" y="650" rx="14" width="630" height="57"/></g>
     <g fill="#dcecf0" font-size="20"><text x="165" y="347">ESTAÇÃO 01</text><text x="165" y="415">ESTAÇÃO 02</text><text x="165" y="483">ESTAÇÃO 03</text><text x="165" y="551">ESTAÇÃO 04</text><text x="165" y="619">ESTAÇÃO 05</text><text x="165" y="687">ESTAÇÃO 06</text></g>
     <g fill="#79d6dd" font-size="27" font-weight="700"><text x="655" y="349">1×</text><text x="655" y="417">2×</text><text x="655" y="485">3,5×</text><text x="655" y="553">7×</text><text x="655" y="621">13×</text><text x="655" y="689">25×</text></g>
     <g fill="#142033"><rect x="865" y="310" rx="14" width="630" height="57"/><rect x="865" y="378" rx="14" width="630" height="57"/><rect x="865" y="446" rx="14" width="630" height="57"/><rect x="865" y="514" rx="14" width="630" height="57"/><rect x="865" y="582" rx="14" width="630" height="57"/><rect x="865" y="650" rx="14" width="630" height="57"/></g>
     <g fill="#e3eaf5" font-size="20"><text x="925" y="347">ESTAÇÃO 01</text><text x="925" y="415">ESTAÇÃO 02</text><text x="925" y="483">ESTAÇÃO 03</text><text x="925" y="551">ESTAÇÃO 04</text><text x="925" y="619">ESTAÇÃO 05</text><text x="925" y="687">ESTAÇÃO 06</text></g>
-    <g fill="#a8d2ff" font-size="27" font-weight="700"><text x="1455" y="349">16×</text><text x="1455" y="417">35×</text><text x="1455" y="485">75×</text><text x="1455" y="553">170×</text><text x="1455" y="621">375×</text><text x="1455" y="689">800×</text></g>
-    <g fill="#f0c979" font-size="21"><text x="420" y="347">R0</text><text x="1180" y="347">ao entrar</text><text x="420" y="415">R2</text><text x="1180" y="415">R17</text><text x="420" y="483">R5</text><text x="1180" y="483">R20</text><text x="420" y="551">R8</text><text x="1180" y="551">R23</text><text x="420" y="619">R11</text><text x="1180" y="619">R25</text><text x="420" y="687">R13</text><text x="1180" y="687">R27</text></g>
+    <g fill="#a8d2ff" font-size="27" font-weight="700"><text x="1455" y="349">10×</text><text x="1455" y="417">25×</text><text x="1455" y="485">55×</text><text x="1455" y="553">120×</text><text x="1455" y="621">280×</text><text x="1455" y="689">650×</text></g>
+    <g fill="#f0c979" font-size="21"><text x="420" y="347">R0</text><text x="1180" y="347">ao entrar</text><text x="420" y="415">R2</text><text x="1180" y="415">R19</text><text x="420" y="483">R5</text><text x="1180" y="483">R21</text><text x="420" y="551">R8</text><text x="1180" y="551">R23</text><text x="420" y="619">R11</text><text x="1180" y="619">R25</text><text x="420" y="687">R13</text><text x="1180" y="687">R27</text></g>
   </g>
   <text x="420" y="742" fill="#b9d8df" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">Rebirth: requisito 60 × 2,5ⁿ · multiplicador 1,45ⁿ</text>
   <text x="1180" y="742" fill="#c9d9ec" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">Entrada: 1 rebirth + etapa 15 · estações só valem no próprio mundo</text>

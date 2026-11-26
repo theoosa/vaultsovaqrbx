@@ -1,6 +1,6 @@
 # Progressão do JLE: relatório de decisão (26/11/2026)
 
-Status: **CANDIDATO**. Nada foi aplicado no Config, no place ou no Obsidian. Este relatório aguarda a aprovação do Théo.
+Status: **CANDIDATO**. A recomendação vigente está na **seção 11** (metas por conteúdo); a seção 5 ficou como histórico. Nada foi aplicado no Config, no place ou no Obsidian. Este relatório aguarda a aprovação do Théo.
 
 ## 1. Verdade ativa (Config do place, exportado em `config_ativo.json`)
 
@@ -254,37 +254,91 @@ Cada estação vale só no mundo dela. A M1 abre ao entrar em Metrópolis.
 5. **Depois:** rodar a simulação de novo, fazer um playtest controlado no Studio e no máximo uma rodada de correção.
 6. **Fora do escopo:** não publicar e não mexer no Obsidian.
 
-## 11. Adendo: meta global do Théo (26/11)
+## 11. Metas por conteúdo (Théo, 26/11): substitui a recomendação da seção 5
 
-Meta nova: Gotham com cerca de 40 min, Gotham + Metrópolis com cerca de 1 h acumulada, e cerca de 4 h com o Abismo (o Abismo dá cerca de 3 h a mais). Com essa meta, o candidato da seção 5 fica **reprovado** para Metrópolis: ele dá cerca de 52 min, contra a meta de cerca de 20.
+**Metas.** Cada tempo é medido só dentro do próprio conteúdo. Os tempos não são acumulados.
 
-### Viabilidade (`refine2/3/4.js`, F2P, 3 cliques/s, pets plausíveis)
+| Conteúdo | Meta |
+|---|---|
+| Gotham, da etapa 1 à 15 | ~40 min |
+| Metrópolis, do início da 1ª etapa de Metrópolis até concluir a 15 dela | ~60 min |
+| Abismo, da entrada até a condição de conclusão | ~3 h |
 
-| Estrutura da corrida | Simulações | Menor Metrópolis com Gotham entre 34 e 46 min | Melhor encaixe |
+A soma estimada da campanha é de ~4 h.
+
+**Método.**
+
+- A função de erro agora usa um termo `metro`: 4·ln²(t_Metrópolis / 60 min), no lugar do antigo termo `total`.
+- O relógio de Metrópolis começa no início da 1ª corrida no mundo (`firstRunT` no `sim.js`).
+- O estado de entrada em Metrópolis é o que a própria simulação deixa ao fim de Gotham: R15, heróis até 18×, pets de Gotham e Vitórias.
+- `refine5.js` rodou 86.400 simulações. As variantes arredondadas estão em `variants.js`.
+
+### Recomendação única (candidato)
+
+**Rebirth.**
+
+- Requisito: 60 × 2,5ⁿ.
+- Multiplicador: 1,45ⁿ (Base 1, PerRebirth 0, Growth 1,45).
+
+**Estações.** Cada estação vale só no próprio mundo.
+
+| | E1 | E2 | E3 | E4 | E5 | E6 |
+|---|---|---|---|---|---|---|
+| Gotham | 1× (R0) | 2× (R2) | 3,5× (R5) | 7× (R8) | 13× (R11) | 25× (R13) |
+| Metrópolis | 10× (ao entrar) | 25× (R19) | 55× (R21) | 120× (R23) | 280× (R25) | 650× (R27) |
+
+### Resultado por conteúdo (F2P, 3 cliques/s, pets plausíveis)
+
+| Conteúdo | Simulado | Meta | Rebirths |
 |---|---|---|---|
-| Sequencial (hoje) | 87.480 | **39,3 min** (Gotham 41,2) | Gotham 51 + Metrópolis 57 min |
-| Com Patrulha Rápida (começa na maior etapa com Força ≥ 3× o Rec) | 87.480 | **16,6 min** (Gotham 35,4) | Gotham 29 + Metrópolis 25 min (busca grossa, ainda não calibrada) |
+| Gotham | **46:13** | ~40 min | R0 → R14 |
+| Metrópolis (desde a 1ª etapa) | **58:52** | ~60 min | R15 → R30 |
+| Abismo | **não simulado (bloqueio, ver abaixo)** | ~3 h | — |
+| Soma estimada | 46 + 59 + 180 (meta) ≈ **4 h 05** | ~4 h | — |
 
-**Por que a corrida sequencial não chega a 1 h:** em toda a grade, cada etapa nova custa cerca de um rebirth e cerca de uma corrida inteira desde a 1ª etapa do mundo. Refazer as etapas custa cerca de 19 s por etapa, então só as corridas de Metrópolis somam Σk × 19 s ≈ 38 min. Nenhum número de estação ou de rebirth fura esse piso sem fazer o jogador pular etapas.
+### Sensibilidade por perfil
 
-**Caminhos que alcançam cerca de 20 min:**
+| Perfil | Gotham | Metrópolis |
+|---|---|---|
+| F2P sem pets | 49:12 | 77:59 |
+| F2P com pets plausíveis (base) | 46:13 | 59:41 |
+| Sorte alta | 44:21 | 53:08 |
+| Sem clicar | 51:01 | 74:56 |
+| 4 cliques/s | 45:25 | 57:08 |
+| Grupo 2× (comparação) | 45:29 | 59:41 |
+| Boost 2× (comparação) | 42:30 | 47:32 |
 
-1. Patrulha Rápida ou outro atalho de corrida.
-2. Etapas de Metrópolis bem mais curtas: menos inimigos ou menos caminhada.
-3. Deixar o jogador pular 2 ou 3 etapas por corrida, aceitando os "pulos".
+Nesta tabela, Metrópolis é medida desde a troca de mundo, que fica ~50 s antes da 1ª etapa.
 
-Qualquer um deles pede decisão do Théo. A calibração fina vem depois dessa decisão.
+### Erros residuais e conflitos
+
+- **Gotham tem um piso de ~42 min com a corrida sequencial.**
+  - Com estações até 120×, Gotham cai só para 42:27, e o treino vira ~10% do tempo.
+  - O motivo é o custo de refazer as etapas: ~19 s por etapa, somando Σk sobre as 15 etapas.
+  - Chegar a 40 min exige mudar a corrida: Patrulha Rápida, etapas mais curtas ou pulos.
+  - Recomendo manter 46 min, que preserva ~17% de treino. É uma decisão do Théo.
+- **Entrada em Metrópolis.**
+  - A estação mostrada cai de 25× para 10×, mas o mundo multiplica por 2,5, então o ganho efetivo fica igual.
+  - A UI pode parecer uma perda. Sugestão: o painel da estação mostra o ganho efetivo, ou Metrópolis começa em 12–16×. Com 16×, Metrópolis cai para ~52 min.
+- **O ciclo de rebirth cai na entrada de Metrópolis** (razão 0,26), porque a corrida recomeça curta. Isso é estrutural, como explicado na seção 5.
+- **A 2ª estação de Metrópolis só abre aos ~13 min dentro do mundo** (R19). O intervalo ideal pela meta seria ~10 min.
 
 ### Abismo: bloqueio de design
 
-O Design (§10) diz "**Andares (ex.: 12)**, cada um com 3 câmaras", com estrelas de 1 a 3, ciclo semanal com modificador e grupo de 1 a 4. O número de andares é um **exemplo**, não aprovado. Também não existe definição de "Abismo completo", e o ciclo semanal reseta o progresso, o que conflita com "completo". A T08 não foi implementada. Por isso não simulei o Abismo.
+- **O que o Design define (§10):** "Andares (ex.: 12), cada um com 3 câmaras", 1–3 estrelas por cronômetro, ciclo semanal com modificador e grupo de 1–4.
+- **O que está em aberto:**
+  - O número 12 é um exemplo, não um valor aprovado.
+  - Não existe definição de "Abismo completo".
+  - O reset semanal conflita com a ideia de "completo".
+  - A T08 não foi implementada.
+- **Proposta de condição mensurável (não aprovada):**
+  - O Abismo está completo quando o jogador vence todas as câmaras de todos os andares ao menos uma vez, com ≥1 estrela, sozinho e em rota F2P.
+  - O progresso de conclusão fica salvo e não é afetado pelo reset semanal. O reset afeta só estrelas, ranking e modificador.
+  - Ainda faltam definir: número de andares e câmaras, cronômetro e vida das câmaras.
+- **Decisão numérica que vem junto:**
+  - Se o Abismo crescer pela Força e pelos rebirths, 3 h a mais em ciclos de ~6 min dão ~30 rebirths extras.
+  - O requisito chegaria a ≈ 5e13 × 2,5³⁰ ≈ 5e25, acima de 2⁵³ (~9e15) e do limite inteiro do ranking.
+  - **Opção A:** o Abismo tem progressão própria (cartas, moeda do Abismo, estrelas), com a vida das câmaras atrelada à Força do fim de Metrópolis.
+  - **Opção B:** a Força continua crescendo, com save e ranking em escala logarítmica.
 
-**Proposta de definição mensurável (não aprovada):**
-
-- **Condição de "Abismo completo":** vencer todas as câmaras de todos os andares ao menos uma vez, com 1 estrela ou mais, jogando sozinho em rota F2P, num único ciclo.
-- **Números a definir:** quantidade de andares e de câmaras, cronômetro por câmara, vida da câmara e o eixo de progressão.
-
-**Impacto numérico a decidir:** se o Abismo continuar crescendo pela Força e pelos rebirths, 3 h a mais de ciclos de cerca de 6 min dão cerca de 30 rebirths a mais. O requisito iria a 5e13 × 2,5³⁰ ≈ 5e25, acima de 2⁵³ (cerca de 9e15) e do limite inteiro do ranking. Há duas saídas:
-
-- **Opção A:** o Abismo tem o próprio eixo de progressão (cartas, moeda do Abismo, estrelas). A vida das câmaras fica atrelada à Força do fim de Metrópolis, e a Força não precisa crescer 3 h a mais.
-- **Opção B:** continuar pela Força, guardando os números em escala logarítmica ou como mantissa + expoente. Isso exige mudar o save e o ranking.
+**Nota.** A busca anterior desta seção usou uma leitura errada da meta: 20 min para Metrópolis, como tempo acumulado. Os scripts `refine2/3/4.js` e a viabilidade com Patrulha ficam como estudo: com Patrulha, Metrópolis chega a ~17 min.

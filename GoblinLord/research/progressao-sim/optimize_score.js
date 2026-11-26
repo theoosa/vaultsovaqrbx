@@ -1,7 +1,8 @@
 'use strict';
 const ln2 = (x) => Math.log(x) * Math.log(x);
 // Metas do Théo (26/11): Gotham ~40 min; Gotham+Metrópolis ~1 h acumulada (antes: proposta de 100 min).
-const TARGET = { firstRebirth: 60, gotham: 40 * 60, total: Number(process.env.TOTAL_MIN || 60) * 60, stage6By: 10 * 60, gapGotham: 6 * 60, gapMetro: Number(process.env.GAP_METRO_MIN || 4) * 60 };
+// Metas do Théo (26/11), POR CONTEÚDO (não acumuladas): Gotham ~40 min; Metrópolis ~60 min desde a 1ª etapa de Metrópolis; Abismo ~3 h (fora daqui).
+const TARGET = { firstRebirth: 60, gotham: 40 * 60, metro: 60 * 60, stage6By: 10 * 60, gapGotham: 6 * 60, gapMetro: 10 * 60 };
 const PROFILE = { clicks: 3, pets: 'plausible', maxMinutes: 240, trainCap: 300 }; // jogador real: treina até conseguir a próxima etapa (teto 5 min)
 
 
@@ -53,7 +54,7 @@ function score(r, part, p) {
   }
   if (part === 'full') {
     const e = L.stages[30];
-    add('total', e ? 4 * ln2(e.t / TARGET.total) : 50);
+    add('metro', e && L.world2 ? 4 * ln2((e.t - L.world2.t) / TARGET.metro) : 50);
     if (L.world2) {
       const rM = L.rebirths.length ? L.rebirths[L.rebirths.length - 1].R : 0;
       if (rM < p.mg[5]) add('estacoes', 4 * (p.mg[5] - rM) / Math.max(1, p.mg[5]));

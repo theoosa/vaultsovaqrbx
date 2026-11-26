@@ -131,6 +131,7 @@ function simulate(cfg, profile, timing) {
   const run = () => {
     const w = W(st.world);
     let cleared = null;
+    if (st.world === 2 && log.world2 && log.world2.firstRunT == null) log.world2.firstRunT = st.t; // relógio de Metrópolis: início da 1ª etapa
     st.t += T.firstStageExtra;
     let start = w.first;
     if (P.patrulha) for (let n = w.first; n <= Math.min(st.etapaMax, w.last); n++) if (st.F >= P.patrulha * stageList[n - 1].rec) start = n; // Patrulha Rápida (proposta)
