@@ -178,11 +178,17 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 ### T09 · Pets
 **Depende de:** T05 (Vitórias), T03 ✅ (slots por rebirth); modelos P10 + T17.4 para a parte visual
 **Destrava:** T10 (ovo nos presentes), T11, T13
-- [ ] T09.1 Configurar ovos por mundo, catálogo, raridade, custo e multiplicador.
-- [ ] T09.2 Sortear no servidor com pesos do Config.
+- [x] T09.1 Configurar ovos por mundo, catálogo, raridade, custo e multiplicador.
+  ✅ 26/11 (Claude, v58): 8 ovos (4 por mundo) × 6 pets = 48 únicos, chances do painel do Théo, preços em Vitórias medidos por tempo (Gotham 10/100, Metrópolis 3 M/250 M). 🟡 bônus do Mítico (+60%/+90%) ainda proposta.
+- [x] T09.2 Sortear no servidor com pesos do Config.
+  ✅ 26/11: `PetRules` + `PetService`; limites testados; 1.000.000 de sorteios por ovo, χ² < 11,07 nos 8.
 - [ ] T09.3 Comprar/abrir ovo e enviar `ResultadoOvo` para animação da UI.
-- [ ] T09.4 Implementar inventário, equipar/desequipar, limite de slots por rebirth e multiplicadores.
-- [ ] T09.5 Persistir pets, equipamentos e resultados; tratar espaço cheio.
+  🟡 26/11: ovos de Vitórias completos e testados (cobra 1×, spam, saldo, mundo, inventário cheio). Ovos Robux e ampliação prontos e testados com **recibo simulado** (3x = 3 pets, recibo repetido não dá nada); **faltam os 5 produtos de Robux** (IDs 0 no Config) para testar a compra real.
+- [x] T09.4 Implementar inventário, equipar/desequipar, limite de slots por rebirth e multiplicadores.
+  ✅ 26/11: duplicatas somam (3 Lendários = 2,2×, treino ×2,2 medido), slots 1/3 por rebirth, equipar melhores determinístico, combate sem bônus.
+- [x] T09.5 Persistir pets, equipamentos e resultados; tratar espaço cheio.
+  ✅ 26/11: save + saída/volta simulada preservam pets, equipados, ampliações e recibos (DataStore simulado; real depende do universo de teste).
+🟡 26/11 (Claude): **T09 aberta só pela T09.3 Robux** (produtos), pela aprovação do Mítico/pity e pelos modelos P10 (hoje 48 cachorros-cubo cinza). Relatório: [[T09 - Pets - Execução 25-11]].
 **Pronto quando:** compra, sorteio, resultado, equipar e reentrada preservam o pet sem permitir sorteio pelo cliente.
 🟢 25/11 — Decisão do Théo: duplicatas podem ser equipadas; cada cópia usa um slot e soma seu bônus. Detalhes e impacto no balanceamento em [[T09 - Pets - Evidências e Probabilidades]].
 📚 25/11 (Codex): reanálise dos quatro vídeos não encontrou odds observáveis; taxas de terceiros para +1 Anime Eyes são conflitantes e não oficiais. Proposta de odds/pity e auditoria está em [[T09 - Pets - Evidências e Probabilidades]]. T09.1–T09.5 continuam abertas; não marcar como concluída antes do Playtest e save.

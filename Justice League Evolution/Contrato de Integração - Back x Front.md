@@ -295,5 +295,21 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 2. **Códigos:** escolher entre `ResgatarCodigo` (RemoteFunction devolvendo `ok, mensagem`) ou o `ResgatarPresente("Codigo:XYZ")`.
 3. **Mundos:** remote `IrParaMundo(n)` se for possível viajar pelo menu (senão só pelo portal).
 4. **Loja Robux:** IDs dos produtos/passes em `Config.Products`.
-5. **Pets:** o servidor de pets (T09) ainda não responde a `AbrirOvo`; a animação já está pronta para o `ResultadoOvo`.
+5. **Pets:** ~~o servidor de pets (T09) ainda não responde a `AbrirOvo`~~ **respondido desde 26/11 (T09, v58)** — ver abaixo.
+
+### Pets e ovos (T09, servidor pronto em 26/11)
+- **Dados (Config):** `Config.Eggs.List` / `Config.Eggs.All[id]` = os **8 ovos** (`Id, DisplayName, WorldNumber, Kind = "Wins"|"Robux",
+  PriceWins | PriceRobux, ProductId, Rolls (1 ou 3), Pool = {{PetId, Rarity, Weight}}, WeightTotal = 10000`). Chance de cada pet =
+  `Weight / WeightTotal` (use `PetRules.odds(egg)` em `Shared.PetRules`). `Config.Eggs.ById` ficou só com os 2 ovos baratos
+  (compatibilidade da loja atual). Raridades: `Config.Pets.RarityOrder` = Common, Uncommon, Rare, Epic, Legendary, **Mythic**;
+  nomes em `Config.Pets.RarityNames`. Pet: `Config.Pets.ById[PetId]` (`DisplayName, Rarity, TrainingBonus, EggId, ModelName`).
+- **Remotes:** `AbrirOvo(ovoId, 1)` (Vitórias: cobra e sorteia; Robux: abre a compra) · `ResultadoOvo` S→C `{petId, raridade, uid, ovoId}`
+  ou **lista de 3** (ovo 3x) · `EquiparPet(uid, bool)` · **novos:** `EquiparMelhoresPets()`, `ApagarPet(uid)`, `AmpliarInventario()`.
+- **Atributos no Player:** `PetsMultiplicador`, `PetsQuantidade`, `PetsCapacidade` (75/125/200/275), `PetsEquipadosIds` ("id1,id2"),
+  `SlotsPet`. Inventário continua em `Inventario.Pets.<uid>` (StringValue = PetId, atributo `Equipado`).
+- **Para a loja P07.2 (Pedro):** mostrar os 4 ovos do mundo com os 6 resultados e a chance de cada um (obrigatório nos ovos Robux,
+  antes da compra); incluir Mítico (`M.RARIDADE`/`EMOJI` hoje não têm); botões de equipar melhores, apagar e ampliar.
+- **Modelos P10:** `ReplicatedStorage.Assets.Pets.<PetId>` (48; hoje cachorros-cubo cinza `Placeholder = true`). O
+  `PetFollowClient` desenha os equipados seguindo o jogador; trocar o modelo não muda código.
+- **Ovos no lobby (provisórios):** `Workspace.Mundos.Mundo<n>.Lobby.Ovos.<EggId>` (`Pedestal.Prompt` + `Ovo.Placa.Chances`).
 6. **Rebirth:** conferir multiplicador do 1º rebirth (a tela mostra x1 → x3; o Design diz 1 + n = x2).
