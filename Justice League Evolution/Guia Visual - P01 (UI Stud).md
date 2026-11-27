@@ -128,3 +128,25 @@ Pedido do Pedro: UI igual à da comunidade no Figma, só trocando as cores. Tudo
 ### Ajustes 25/11 (tarde)
 - **Degradê mais forte:** `UIKit.gradiente(claro, escuro)` — claro em cima, meio em 45%, e a ponta de baixo escurece mais 22% (`UIKit.FORCA_DEGRADE = 0.78`; menor = mais forte). A **borda clara interna continua igual**.
 - **Brilho animado:** as 2 faixas diagonais de cada bloco atravessam da esquerda para a direita e voltam ao lugar a cada ~3,5 s (`UIKit.BRILHO_INTERVALO`), em onda pela tela, só com a tela aberta (`UIKit.ligarBrilho`).
+
+## 🎨 Ícones finais (27/11)
+Gerados com a IA de imagem do Figma (arquivo **JLE - Ícones UI**) no estilo Glossy Cartoon: contorno azul-marinho grosso, formas gordinhas, sombreado em 3 tons e brilho branco. Fundo removido, 512 px. PNGs em `D:\CASA\Documents\+1 Justice League Evolution\Icones UI`. No código: `UIKit.ICONES.<nome>` e `UIKit.icone(pai, "<nome>", ...)`.
+
+| Ícone | Uso | Asset ID |
+|---|---|---|
+| trofeu | Vitórias, 2x Vitórias | 99051332532763 |
+| loja | botão/título Loja | 80528294272895 |
+| herois | Heróis (máscara genérica, sem logo de herói real) | 100601902228583 |
+| rebirth | Rebirth | 119748002865995 |
+| pets | Pets (cachorrinho) | 89973163629364 |
+| presentes | Presentes (caixa ciano, contrasta com o botão magenta) | 96081398333786 |
+| codigos | Códigos | 114299572142333 |
+| mundos | Mundos | 108264843870287 |
+| forca | barra de Força, 2x Força | 90749988931894 |
+| ovo | aba de ovos, animação de abrir ovo | 71881402965498 |
+| estrela | aba Ofertas | 108150056743438 |
+| passe | aba Passes | 128902723927274 |
+| diamante | preço (Robux) | 123835091906810 |
+| pacote | baú — reservado (ainda sem uso) | 93847279635787 |
+
+Ainda em emoji: pets por raridade (🐱🦊🐺🦇🐉) até os modelos dos pets ficarem prontos.
