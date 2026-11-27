@@ -57,8 +57,7 @@ replicados).
 | `AtaqueAcerto` | S → C | {canal, ganho, alvos = {{id, dano, vida, derrotado}}} | feedback de ataque válido, **só ao dono** (número de dano e flash; sem combo) |
 | `Notificar` | S → C | {texto, tipo} | toast: "Etapa 5 limpa!", "Novo herói!" |
 | `ChefeVida` | S → C | {nome, vida, max} | barra de vida do chefe |
-| `ResgatarPresente` | C → S | `"Play05"`…`"Play60"` \| `"Diaria"` \| `"Grupo"` \| `"Codigo:XYZ"` | **T10 (26/11):** presentes por tempo, diária, grupo (like/favorito não são verificáveis: a tela pede, só o grupo conta) e códigos |
-| `ResgatarCodigo` | C → S (RemoteFunction) | codigo → `(ok, mensagem)` | **T10 (26/11):** resgate de código; maiúsculas/espaços ignorados |
+| `ResgatarPresente` | C → S | presenteId | presentes por tempo, diária, like/favorito |
 
 ## Mapa (`Workspace`) — o Pedro monta, o Théo lê
 ```
@@ -85,7 +84,6 @@ Detalhes, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
   detectar abandono. Ao trocar pelo mapa do Pedro (P03/P09), basta manter os nomes e a `Area`.
 - **Muro:** no servidor fica `CanCollide = false`. O `StageClient` deixa sólidos, **só para aquele jogador**, os muros
   à frente da etapa permitida. A placa (`Muro.Placa.Texto`) é preenchida pelo servidor com o número e a Força do Config.
-- **PadVitorias (25/11):** visível no fim de cada etapa, com BillboardGui `Premio` > TextLabel `Texto` = "+X Vitórias!" vindo do Config (escrito pelo servidor). O cliente do dono acende o pad quando a etapa está limpa. O Pedro pode trocar a aparência mantendo o nome `PadVitorias`.
 - **Entrada / PadVitorias:** Parts invisíveis. O servidor confere a **posição** do personagem a cada 0,1 s; o cliente não
   inicia nada. O `PadVitorias` fica invisível no servidor e o cliente do dono o mostra quando a etapa está limpa.
 - **Inimigos privados:** o servidor não cria inimigos no Workspace. O cliente do dono desenha os modelos em
@@ -122,11 +120,6 @@ Detalhes, ritmo medido e testes na seção 10 de [[T04 - Combate - Execução 25
 - Compra é reivindicada uma vez por ID (`DataService.claimOnce`); depois de compra/equipamento, perfil e multiplicador são replicados e `DataService.saveNow` tenta persistir. O cooldown vem de `Config.Heroes.RequestCooldownSeconds` (0,35 s nesta implementação).
 - O multiplicador de treino vem de `Config.Heroes.ById[HeroiAtual].StrengthMultiplier`; o servidor atualiza `HeroiMultiplicador`, `MultTotal` e `ForcaPorSegundo` via `PlayerState`. Força e dano de combate não são multiplicados por herói.
 - Place ainda sem modelos de heróis P05 em `ReplicatedStorage.Assets`; a troca visual do avatar e reconexão precisam de integração/playtest. Não tratar esta nota como task concluída.
-- **Atualização 25/11 (v55):** servidor testado em Play (compra, ordem, duplicata, spam, treino, persistência simulada).
-  **A etapa NÃO bloqueia compra** (só saldo, ordem no mundo, mundo liberado e `Available`). Os 24 heróis estão disponíveis
-  (Metrópolis 40× → 500×). **Para a loja do Pedro (`LojaHeroisController`):** a linha 57 ainda pinta o preço de cinza por
-  `etapa >= RequiredStage - 1` (tirar essa condição), e o multiplicador usa `%.1f` (×500 aparece "x500.0"; ×1.5 precisa de
-  1 casa, inteiros sem casa). Modelos P05 continuam no formato `Herois.<HeroiId>` descrito abaixo, para fechar a T07.3.
 
 ### Zonas de treino (T02, implementado em 22/11)
 - A `Zona` de cada estação é uma **Part invisível** (`Anchored`, `CanCollide = false`) que cobre a área onde o jogador
@@ -235,17 +228,6 @@ usar os mesmos cinco `tipo` (ou acrescentar um novo, registrando aqui).
 `RebirthService.refreshProgression(player)` (a T05 chama depois de subir `EtapaMax`; publica `Mundo2Liberado` e
 notifica a liberação) e `RebirthService.petSlots(player)` (T09).
 
-
-### Regra de compra de heróis (25/11, decisão do Théo)
-- Herói **não** é bloqueado por etapa. `RequiredStage` no Config é só referência de preço. Para comprar: saldo, ordem dentro do mundo, mundo liberado e `Available`.
-- **Pedro:** a `LojaHeroisController` (linha 57) ainda habilita o botão só com `etapa >= RequiredStage - 1`; tirar essa condição para bater com o servidor.
-
-### Galeria de heróis provisória (T07, 25/11)
-Detalhes em [[T07 - Heróis - Execução 25-11]].
-- `Workspace.Mundos.Mundo<n>.Lobby.Herois.<HeroId>` (Model, `Placeholder = true`): `Pedestal` com `ProximityPrompt` **"Prompt"**, `Boneco` (R15 cinza) e `Placa` (BillboardGui com TextLabels `Mult`, `Preco`, `Status`).
-- **Para o Pedro trocar a aparência sem quebrar nada:** manter o **nome do Model = HeroId**, o `Pedestal.Prompt` e a `Placa` com esses três TextLabels (ou avisar para ajustarmos o `HeroGalleryClient`). O `Boneco` pode ser trocado pelo modelo do P05 à vontade.
-- O servidor (`HeroGalleryServer`) escreve `Mult`/`Preco` a partir do Config e liga o prompt a `HeroService.request(player, heroId)` (mesma validação do `ComprarHeroi`). O cliente (`HeroGalleryClient`) escreve o `Status` e o `ActionText` de cada jogador.
-
 ## Modelos (`ServerStorage.Assets`) — o Pedro entrega, o Théo spawna
 > **Mudança 25/11 (T05):** inimigos e chefes agora ficam em **`ReplicatedStorage.Assets`** (não em `ServerStorage`),
 > porque o cliente do dono precisa deles para desenhar os inimigos privados. Heróis e pets continuam como abaixo até as
@@ -292,32 +274,9 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 | `BarraChefe` | `ChefeVida {nome, vida, max}` | — |
 
 ### ⏳ Pedidos para o Théo (o que a UI já espera)
-1. ✅ **Presentes (T10, 26/11):** o servidor publica `Presente_<id>` (bool), `DiariaDisponivel` (bool), `DiaDiaria` (1..7),
-   `DiariaRequerEtapa` (bool: falta vencer a Etapa 1), `GrupoResgatado` (bool) e os boosts em `Boost_Vitorias2x` /
-   `Boost_Forca2x` (segundos). O resgate diário é `ResgatarPresente("Diaria")`; o do grupo, `ResgatarPresente("Grupo")`.
-   **Para o Pedro:** a tela da diária hoje só recebe `atualizar({diaAtual, diariaDisponivel})`; ler os atributos acima. O botão
-   do grupo deve chamar `GroupService:PromptJoinAsync(777088137)` no cliente antes de pedir o resgate (atualiza o cache da
-   verificação) e o texto pede "entre no grupo, curta e favorite".
-2. ✅ **Códigos (T10, 26/11):** `ResgatarCodigo` (RemoteFunction → `ok, mensagem`) — a tela já usa; `ResgatarPresente("Codigo:XYZ")` também funciona.
-- **Ranking (T10.5, 26/11):** `ReplicatedStorage.Ranking.Forca` / `.Vitorias` (StringValue com JSON `[{r, id, nome, v}]`, top 50
-  global, atributos `Titulo` e `AtualizadoEm`). Placas provisórias em `Workspace.Mundos.Mundo1.Lobby.Ranking` (`Placeholder`).
+1. **Presentes:** publicar o atributo `Presente_<id> = true` no Player quando um marco for resgatado (hoje a UI só marca localmente depois do clique). Definir o id do resgate diário (a UI envia `"Diaria"`) e publicar `DiaDiaria` / `DiariaDisponivel` para pintar os 7 dias.
+2. **Códigos:** escolher entre `ResgatarCodigo` (RemoteFunction devolvendo `ok, mensagem`) ou o `ResgatarPresente("Codigo:XYZ")`.
 3. **Mundos:** remote `IrParaMundo(n)` se for possível viajar pelo menu (senão só pelo portal).
 4. **Loja Robux:** IDs dos produtos/passes em `Config.Products`.
-5. **Pets:** ~~o servidor de pets (T09) ainda não responde a `AbrirOvo`~~ **respondido desde 26/11 (T09, v58)** — ver abaixo.
-
-### Pets e ovos (T09, servidor pronto em 26/11)
-- **Dados (Config):** `Config.Eggs.List` / `Config.Eggs.All[id]` = os **8 ovos** (`Id, DisplayName, WorldNumber, Kind = "Wins"|"Robux",
-  PriceWins | PriceRobux, ProductId, Rolls (1 ou 3), Pool = {{PetId, Rarity, Weight}}, WeightTotal = 10000`). Chance de cada pet =
-  `Weight / WeightTotal` (use `PetRules.odds(egg)` em `Shared.PetRules`). `Config.Eggs.ById` ficou só com os 2 ovos baratos
-  (compatibilidade da loja atual). Raridades: `Config.Pets.RarityOrder` = Common, Uncommon, Rare, Epic, Legendary, **Mythic**;
-  nomes em `Config.Pets.RarityNames`. Pet: `Config.Pets.ById[PetId]` (`DisplayName, Rarity, TrainingBonus, EggId, ModelName`).
-- **Remotes:** `AbrirOvo(ovoId, 1)` (Vitórias: cobra e sorteia; Robux: abre a compra) · `ResultadoOvo` S→C `{petId, raridade, uid, ovoId}`
-  ou **lista de 3** (ovo 3x) · `EquiparPet(uid, bool)` · **novos:** `EquiparMelhoresPets()`, `ApagarPet(uid)`, `AmpliarInventario()`.
-- **Atributos no Player:** `PetsMultiplicador`, `PetsQuantidade`, `PetsCapacidade` (75/125/200/275), `PetsEquipadosIds` ("id1,id2"),
-  `SlotsPet`. Inventário continua em `Inventario.Pets.<uid>` (StringValue = PetId, atributo `Equipado`).
-- **Para a loja P07.2 (Pedro):** mostrar os 4 ovos do mundo com os 6 resultados e a chance de cada um (obrigatório nos ovos Robux,
-  antes da compra); incluir Mítico (`M.RARIDADE`/`EMOJI` hoje não têm); botões de equipar melhores, apagar e ampliar.
-- **Modelos P10:** `ReplicatedStorage.Assets.Pets.<PetId>` (48; hoje cachorros-cubo cinza `Placeholder = true`). O
-  `PetFollowClient` desenha os equipados seguindo o jogador; trocar o modelo não muda código.
-- **Ovos no lobby (provisórios):** `Workspace.Mundos.Mundo<n>.Lobby.Ovos.<EggId>` (`Pedestal.Prompt` + `Ovo.Placa.Chances`).
+5. **Pets:** o servidor de pets (T09) ainda não responde a `AbrirOvo`; a animação já está pronta para o `ResultadoOvo`.
 6. **Rebirth:** conferir multiplicador do 1º rebirth (a tela mostra x1 → x3; o Design diz 1 + n = x2).
