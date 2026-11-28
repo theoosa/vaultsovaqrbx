@@ -259,14 +259,14 @@ Detalhes: [[Idioma - Jogo em inglês 28-11]].
 **Depende de:** T04, T05, T06 (reaproveita inimigos, chefes e animações); P08 mapa/UI do Abismo
 **Destrava:** T13
 - [x] T08.1 Definir acesso pelo portal e requisito de entrada.
-- [ ] T08.2 Criar grupo de 1–4 por convite. ✅ Théo 28/11: **sem matchmaking**. Implementado; falta testar com 2 jogadores reais.
+- [x] T08.2 Criar grupo de 1–4 por convite. ✅ Théo 28/11: **sem matchmaking**. Testado com 2 jogadores (28/11).
 - [x] T08.3 Criar ciclo de andar/câmara/ondas reutilizando inimigos e chefes existentes.
 - [x] T08.4 Controlar o cronômetro. ~~Vida escalada por tamanho do grupo~~ ✅ Théo 28/11: o grupo **não muda nada** (vida, tempo, estrelas e prêmios iguais com 1–4).
 - [x] T08.5 Calcular estrelas (1–3), conclusão e recompensa.
 - [x] T08.6 Implementar modificador semanal, ranking, loja/moeda e reset do ciclo.
 - [x] T08.7 Salvar progresso e validar resultado/recompensas no servidor.
 **Pronto quando:** dois jogadores entram juntos, limpam uma câmara, recebem o mesmo resultado válido e a recompensa persiste.
-🟡 28/11 (Claude): implementado e testado **solo** no Studio. Falta o teste **co-op com 2 jogadores** (critério de pronto). Place não salvo. Detalhes em [[T08 - Abismo - Execução 28-11]].
+🟡 28/11 (Claude): testado solo e **co-op com 2 jogadores**: mesma arena, inimigos compartilhados, mesmo resultado, prêmio persistido nos dois, saída no meio e grupos isolados. Um bug do botão NEXT foi corrigido, mas falta rejogar. Place não salvo. Detalhes em [[T08 - Abismo - Execução 28-11]].
 
 ### T16 · Sistema inovador
 **Depende de:** **T16.1–T16.2: decisão do Théo, fazer cedo** (destrava P15 do Pedro); T16.3–T16.4 dependem do loop jogável (T04, T05) e de P15
