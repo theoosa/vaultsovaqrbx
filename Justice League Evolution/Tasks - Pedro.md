@@ -94,6 +94,7 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] P08.5 Criar resultado, ranking e loja da moeda do Abismo.
 - [ ] P08.6 Checar layout para jogador solo e grupo no celular.
 **Pronto quando:** UI acompanha entrada, progresso, resultado e recompensa do fluxo cooperativo.
+➕ 28/11: o Claude deixou um portal stud com vórtice espiral, uma arena e uma UI **provisórios** (sem matchmaking: só convite). Contrato e nomes em [[T08 - Abismo - Execução 28-11]] §3.
 
 ## Quarta 25/11 — Metrópolis, pets e telas de retenção
 

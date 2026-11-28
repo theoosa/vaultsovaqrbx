@@ -112,3 +112,5 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 - Prompt de implementação para Claude: [[T09 - Prompt Mestre Claude]].
 ## T12 — Analytics
 - Prompt: [[T12 - Prompt Mestre Claude]] · pesquisa: [[T12 - Analytics e funil - Pesquisa]] · execução: [[T12 - Analytics - Execução 28-11]] · guia dos funis: [[Funil de Progresso - Guia de leitura e conserto]].
+## T08 — Abismo
+- Prompt: [[T08 - Prompt Mestre Abismo]] · pesquisa: [[T08 - Abismo - Pesquisa]] · execução: [[T08 - Abismo - Execução 28-11]].

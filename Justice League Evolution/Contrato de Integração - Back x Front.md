@@ -347,6 +347,9 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 - **UI provisória (Claude):** `StarterPlayerScripts.AuraClient` monta em runtime três ScreenGuis, todas com atributo `Provisoria`: `AurasBotao`, `Auras` e `AuraNova`. O Pedro pode apagar o script e fazer a final no padrão das outras telas; só o contrato acima precisa continuar.
 - **Efeito no personagem:** pasta `Character.AuraVFX` (atributo `AuraId`), criada pelo servidor. Usa partículas provisórias; um VFX final pode trocar o conteúdo e manter o nome.
 
+### Abismo (T08, 28/11)
+Remotes `AbismoAcao` (C→S) / `AbismoEstado` (S→C), atributos `AbyssShards` / `AbyssCycleStars`, `ReplicatedStorage.Ranking.Abismo`, portal `Lobby.AbismoPortal` (ProximityPrompt + `Vortex`), arena opcional `ServerStorage.Abismo.Arena`. Detalhes em [[T08 - Abismo - Execução 28-11]] §3.
+
 ### Analytics (T12, 28/11)
 - **Só servidor:** o `Server.Analytics` é o único que chama o `AnalyticsService`. **A UI não manda nada:** nenhum remote novo, nenhum evento do cliente.
 - **Funil de 1ª jornada (fixo):** 1 ExperienceJoined → 2 FirstStageEntered → 3 FirstStageCleared → 4 FirstVictoryClaimed → 5 FirstTrainingGranted.

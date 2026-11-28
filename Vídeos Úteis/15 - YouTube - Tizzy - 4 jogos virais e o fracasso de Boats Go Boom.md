@@ -89,4 +89,4 @@ O vídeo é um pós-mortem pessoal. Tizzy diz que *Boats Go Boom* levou seis mes
 - [[Planeta 2 - Core Loop, Onboarding e Retenção]]
 - [[Planeta 6 - Métricas e Processo]]
 - [[Projeto - Justice League Evolution]]
-- [[T08-Prompt-Mestre-Abismo]]
+- [[T08 - Prompt Mestre Abismo]]
