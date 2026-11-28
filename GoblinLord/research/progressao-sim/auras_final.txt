@@ -1,0 +1,92 @@
+cenário | Gotham | Metrópolis | R | 10 min (h/a/o/r) | 15 min (h/a/o/r/e) | maior vazio 15 min | treino Gotham | treino ≤15→15-fim
+v63 (antes, sem auras) | 46:13 | 58:52 | 14→30 | 3h/0a/2o/5r | 5h/0a/3o/7r/2e | 2:39 | 17% | 22%→15%
+v63 + auras, sem ajuste | 42:41 | 41:27 | 14→30 | 4h/2a/3o/6r | 5h/2a/3o/7r/2e | 2:39 | 10% | 17%→7%
+FINAL base | 41:36 | 58:26 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:41 | 8% | 15%→4%
+FINAL sem pets | 42:05 | 60:23 | 14→30 | 5h/2a/0o/6r | 6h/3a/0o/7r/2e | 2:45 | 9% | 15%→6%
+FINAL sorte alta | 41:13 | 57:58 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:38 | 7% | 13%→3%
+FINAL sem clicar | 42:56 | 59:41 | 14→30 | 4h/2a/2o/5r | 6h/3a/5o/7r/2e | 2:30 | 11% | 20%→6%
+FINAL 4 cliques/s | 41:23 | 58:13 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:40 | 7% | 14%→4%
+FINAL grupo 2× | 40:50 | 58:26 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/2e | 2:41 | 7% | 13%→4%
+FINAL boost 2× | 40:27 | 57:18 | 14→30 | 6h/3a/3o/6r | 8h/4a/9o/8r/3e | 2:36 | 5% | 9%→3%
+
+--- Linha do tempo FINAL (base) até o fim de Gotham ---
+0:00 herói RobinDamianWayne ×1.5 (0 V)
+0:24 etapa 1
+1:11 rebirth R1
+2:16 etapa 2
+2:22 herói BatgirlBarbaraGordon ×2 (3 V)
+2:22 AURA Batgirl ×1.5
+2:22 rebirth R2
+2:22 estação M1 ×2
+3:36 etapa 3
+3:42 herói NightwingDickGrayson ×2.5 (8 V)
+3:42 rebirth R3
+5:19 etapa 4
+5:25 ovo EggGotham → Common
+5:25 rebirth R4
+7:20 etapa 5
+7:26 herói BatwomanKateKane ×3 (20 V)
+7:26 AURA Batwoman ×2
+7:26 ovo EggGotham → Epic
+7:26 rebirth R5
+7:26 estação M1 ×3.5
+9:28 etapa 6
+9:34 herói RedHoodJasonTodd ×4 (50 V)
+9:34 ovo EggGotham → Uncommon
+9:34 rebirth R6
+11:57 etapa 7
+12:03 herói CatwomanSelinaKyle ×5 (120 V)
+12:03 AURA Catwoman ×3
+12:03 ovo EggGotham → Common
+12:03 ovo EggGotham → Rare
+12:03 rebirth R7
+14:44 etapa 8
+14:50 herói HarleyQuinn ×7 (300 V)
+14:50 herói GreenArrowOliverQueen ×10 (450 V)
+14:50 AURA GreenArrow ×4
+14:50 rebirth R8
+14:50 estação M1 ×7
+17:45 etapa 9
+17:51 rebirth R9
+20:60 etapa 10
+21:06 herói FlashBarryAllen ×13 (3000 V)
+21:06 rebirth R10
+24:32 etapa 11
+24:38 ovo EggGothamCaro → Uncommon
+24:38 ovo EggGothamCaro → Common
+24:38 ovo EggGothamCaro → Rare
+24:38 ovo EggGothamCaro → Common
+24:38 ovo EggGothamCaro → Epic
+24:38 ovo EggGothamCaro → Uncommon
+24:38 rebirth R11
+24:38 estação M1 ×13
+28:22 etapa 12
+28:28 herói WonderWomanDiana ×18 (12000 V)
+28:28 AURA WonderWoman ×5.5
+28:28 ovo EggGothamCaro → Common
+28:28 rebirth R12
+32:30 etapa 13
+32:36 herói SupermanClassic ×24 (40000 V)
+32:36 rebirth R13
+32:36 estação M1 ×25
+36:56 etapa 14
+37:02 ovo EggGothamCaro → Rare
+37:02 ovo EggGothamCaro → Common
+37:02 ovo EggGothamCaro → Legendary
+37:02 ovo EggGothamCaro → Uncommon
+37:02 ovo EggGothamCaro → Common
+37:02 ovo EggGothamCaro → Epic
+37:02 rebirth R14
+41:36 etapa 15
+41:42 herói BatmanClassic ×32 (250000 V)
+41:42 AURA Batman ×7
+41:42 ovo EggGothamCaro → Uncommon
+41:42 ovo EggGothamCaro → Common
+41:42 ovo EggGothamCaro → Rare
+41:42 ovo EggGothamCaro → Common
+41:42 ovo EggGothamCaro → Legendary
+41:42 ovo EggGothamCaro → Uncommon
+41:42 rebirth R15
+41:42 estação M2 ×10
+42:16 etapa 16
+42:22 rebirth R16

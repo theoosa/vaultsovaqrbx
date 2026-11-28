@@ -69,7 +69,9 @@ function simulate(cfg, profile, timing) {
     const top = st.pets.map((p) => p.bonus).sort((a, b) => b - a).slice(0, n);
     return 1 + top.reduce((a, b) => a + b, 0);
   };
-  const rate = () => tr.base * tr.worldMult[st.world - 1] * stationMult(st.world, st.R) * rmult(st.R) * st.heroMult * petMult() * boost;
+  // Auras (28/11): 1 aura a cada 2 heróis possuídos (contagem global); só a melhor (equipada) conta; multiplica o treino.
+  const auraMult = () => { let m = 1; for (const a of (cfg.auras || [])) if (st.heroes.size >= a.at) m = Math.max(m, a.mult); return m; };
+  const rate = () => tr.base * tr.worldMult[st.world - 1] * stationMult(st.world, st.R) * rmult(st.R) * st.heroMult * auraMult() * petMult() * boost;
   const trainRate = () => rate() * (1 + P.clicks * tr.clickSec); // passivo + cliques
   const dmg = () => Math.max(st.F * cb.dmgPerF, cb.minDmg);
   const stageList = cfg.stages;
@@ -99,6 +101,7 @@ function simulate(cfg, profile, timing) {
       if (st.wins >= h.price) {
         st.wins -= h.price; st.heroes.add(h.id); st.heroMult = Math.max(st.heroMult, h.mult);
         log.heroes.push({ t: st.t, id: h.id, mult: h.mult, price: h.price, R: st.R });
+        const au = (cfg.auras || []).find((a) => a.at === st.heroes.size); if (au) (log.auras = log.auras || []).push({ t: st.t, id: au.id, mult: au.mult });
       } else break; // em ordem
     }
   };
@@ -126,7 +129,7 @@ function simulate(cfg, profile, timing) {
     const goal = Math.min(target == null ? Infinity : target, req(st.R));
     if (goal > st.F) need = Math.min(seconds, (goal - st.F) / r);
     else need = 0;
-    st.F += r * need; st.t += need; st.trainT += need + T.stationWalk; (st.world === 1 ? (st.trainT1 = (st.trainT1 || 0) + need + T.stationWalk) : (st.trainT2 = (st.trainT2 || 0) + need + T.stationWalk));
+    st.F += r * need; st.t += need; (log.train = log.train || []).push({ t: st.t, dur: need + T.stationWalk, w: st.world }); st.trainT += need + T.stationWalk; (st.world === 1 ? (st.trainT1 = (st.trainT1 || 0) + need + T.stationWalk) : (st.trainT2 = (st.trainT2 || 0) + need + T.stationWalk));
   };
   const run = () => {
     const w = W(st.world);
@@ -144,7 +147,7 @@ function simulate(cfg, profile, timing) {
       st.t += time;
       st.F += cb.gainPerHit * stationMult(st.world, st.R) * hits; // CombatService: um ganho por golpe que acertou
       cleared = n;
-      if (n > st.etapaMax) { st.etapaMax = n; if (!log.stages[n]) log.stages[n] = { t: st.t, R: st.R, F: st.F, rec: s.rec, heroMult: st.heroMult, petMult: petMult(), station: stationMult(st.world, st.R) }; }
+      if (n > st.etapaMax) { st.etapaMax = n; if (!log.stages[n]) log.stages[n] = { t: st.t, R: st.R, F: st.F, rec: s.rec, heroMult: st.heroMult, auraMult: auraMult(), petMult: petMult(), station: stationMult(st.world, st.R) }; }
     }
     if (cleared) {
       st.t += T.padWalk;

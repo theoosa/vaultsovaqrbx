@@ -168,16 +168,20 @@ Agenda: [[Cronograma - Testers 25-11 e Lançamento 26-11]]
 
 ### T08 · Abismo cooperativo
 
-1. [ ] T08.1 — Validar entrada solo/grupo/fila, requisito e limite de 1–4.
-2. [ ] T08.2 — Criar sala isolada; tratar saída e desconexão.
+**Esclarecimento do Théo em 28/11/2026:** manter co-op com vários jogadores (o quadro registra 1–4 pessoas), cada um controlando um único boneco/herói. Não há time de quatro personagens por jogador nem troca de personagens.
+
+1. [ ] T08.1 — Validar entrada solo/grupo/fila, requisito e limite de 1–4 participantes; um boneco por participante.
+2. [ ] T08.2 — Criar sessão/grupo isolado; tratar saída, desconexão e liderança.
 3. [ ] T08.3 — Criar andares/câmaras com inimigos/chefes reciclados e vida escalada pelo grupo.
 4. [ ] T08.4 — Medir cronômetro e conceder 1–3 estrelas via Config.
-5. [ ] T08.5 — Aplicar modificador e reset semanal sem apagar progresso permanente.
-6. [ ] T08.6 — Conceder Vitórias/moeda conforme primeira conquista por estrela/ciclo.
-7. [ ] T08.7 — Publicar ranking e enviar estados para party, fila, resultado e loja.
-8. [ ] T08.8 — Testar solo, 2 jogadores, saída, recompensa e reset.
+5. [ ] T08.5 — Aplicar modificadores/bênçãos e reset de ciclo sem apagar progresso permanente aprovado.
+6. [ ] T08.6 — Conceder Vitórias/moeda do Abismo com claim idempotente e limites econômicos provados.
+7. [ ] T08.7 — Integrar resultado, melhor marca, ranking e loja de moeda conforme sistemas realmente disponíveis.
+8. [ ] T08.8 — Testar solo, co-op, saída, retry, recompensa, reset e isolamento entre grupos.
 
-**Pronto quando:** solo e grupo entram, limpam câmara, recebem resultado e não misturam estado.
+Pesquisa e prompt: [[T08-Abismo-Pesquisa|T08 Abismo — pesquisa]] · [[T08-Prompt-Mestre-Abismo|Prompt mestre T08]].
+
+**Pronto quando:** jogadores concluem as câmaras em solo ou co-op, cada um com um boneco, recebem estrelas/recompensas uma vez e grupos distintos não compartilham estado.
 
 ## Quarta 25/11 — manhã e testers
 
