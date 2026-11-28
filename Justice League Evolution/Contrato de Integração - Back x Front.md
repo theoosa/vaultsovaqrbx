@@ -59,6 +59,7 @@ replicados).
 | `ChefeVida` | S → C | {nome, vida, max} | barra de vida do chefe |
 | `ResgatarPresente` | C → S | `"Play05"`…`"Play60"` \| `"Diaria"` \| `"Grupo"` \| `"Codigo:XYZ"` | **T10 (26/11):** presentes por tempo, diária, grupo (like/favorito não são verificáveis: a tela pede, só o grupo conta) e códigos |
 | `ResgatarCodigo` | C → S (RemoteFunction) | codigo → `(ok, mensagem)` | **T10 (26/11):** resgate de código; maiúsculas/espaços ignorados |
+| `IrParaMundo` | C → S | número do mundo (1..`Config.Worlds.Count`) | **Viagem (26/11, testada no Studio):** o servidor recusa pedido malformado (sem toast) e o mundo sem acesso (toast "🔒 … pede N rebirth(s) e a etapa N"). Limite: 1 pedido/s. Se o pedido for aceito: encerra a corrida, muda só `Mundo`, leva ao `Lobby.Spawn` daquele mundo, toast "🌆 Bem-vindo a …!" e salva. Recusa também com compra do pad 2× pendente (implementado, **não exercitado**). DataStore real **não testado** |
 
 ## Mapa (`Workspace`) — o Pedro monta, o Théo lê
 ```
@@ -76,6 +77,13 @@ Workspace.Mundos.Mundo1
     └── PadVitorias (Part; aparece quando a etapa é limpa)
 ```
 O Mundo 2 é igual, com `Etapa16..Etapa30` (numeração contínua, igual ao balanceamento).
+
+**Spawn por mundo (26/11):**
+- O servidor leva o jogador a `Mundos.Mundo<n>.Lobby.Spawn` ao entrar no jogo, ao renascer e ao viajar.
+- Hoje os dois são provisórios: `SpawnLocation` invisível, `Enabled = false`, `Placeholder = true`. Gotham fica em (0, 0, 0) e Metrópolis em (0, 0, −70).
+- **Pedro:** pode mover ou trocar o visual, desde que mantenha o nome `Spawn` e `Enabled = false`, para o Roblox não sortear entre eles.
+- A etapa só começa no mundo ativo (`Mundo`).
+- O `PortalMundo2` ainda não existe no mapa. Quando existir, deve chamar o mesmo caminho (`IrParaMundo`).
 
 ### Etapas (T05, implementado em 25/11)
 Detalhes, testes e lacunas em [[T05 - Etapas - Execução 25-11]].
@@ -301,7 +309,7 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 2. ✅ **Códigos (T10, 26/11):** `ResgatarCodigo` (RemoteFunction → `ok, mensagem`) — a tela já usa; `ResgatarPresente("Codigo:XYZ")` também funciona.
 - **Ranking (T10.5, 26/11):** `ReplicatedStorage.Ranking.Forca` / `.Vitorias` (StringValue com JSON `[{r, id, nome, v}]`, top 50
   global, atributos `Titulo` e `AtualizadoEm`). Placas provisórias em `Workspace.Mundos.Mundo1.Lobby.Ranking` (`Placeholder`).
-3. **Mundos:** remote `IrParaMundo(n)` se for possível viajar pelo menu (senão só pelo portal).
+3. ✅ **Mundos (26/11):** `IrParaMundo(n)` existe e responde. O botão "IR" da tela `Mundos` foi clicado no Play do Studio: levou a Metrópolis e fechou o painel. Testado com DataStore simulado; DataStore real não testado; place não publicado.
 4. **Loja Robux:** IDs dos produtos/passes em `Config.Products`.
 5. **Pets:** ~~o servidor de pets (T09) ainda não responde a `AbrirOvo`~~ **respondido desde 26/11 (T09, v58)** — ver abaixo.
 

@@ -114,7 +114,28 @@ Nesta ordem exata: a T05 cria os inimigos e a corrida; só então a T04 liga o c
 - [x] T05.9 Configurar 15 etapas por mundo (Mundo 1 etapas 1–15; Mundo 2 etapas 16–30).
 🟡 25/11 (Claude): T05.1–T05.9 testadas no Studio (DataStore simulado), **isolamento provado com 2 jogadores reais**; place versão 25, sem publicar. Detalhes em [[T05 - Etapas - Execução 25-11]].
 ✅ 25/11: "Pronto quando" cumprido depois da integração da T04: o jogador limpou a etapa **só lutando** (auto-ataque), coletou o prêmio certo, e o outro jogador não vê nem acerta os inimigos dele (teste com 2 clientes). ~~⏳ fechava quando a T04 estivesse ligada.~~
-⚠️ lacunas sem dono: ataque dos inimigos contra o jogador; viagem entre mundos (portal, `Mundo` do perfil, spawn do lobby de Metrópolis).
+⚠️ lacunas sem dono: ataque dos inimigos contra o jogador; ~~viagem entre mundos (portal, `Mundo` do perfil, spawn do lobby de Metrópolis)~~ → feita em 26/11, ver abaixo.
+✅ 26/11 (Claude): **viagem Gotham ↔ Metrópolis concluída no Studio** (place v65 salvo no Team Create, **não publicado**).
+- **Remote:** `Remotes.IrParaMundo(n)`, ligado à tela `Mundos` do Pedro, sem mudar a UI.
+- **Servidor:** `WorldService` + `WorldBootstrap`.
+  - Valida o número do mundo e o acesso com `RebirthRules.canAccessWorld`, com limite de 1 pedido/s.
+  - Muda só `Mundo` no perfil, encerra a corrida, leva ao `Mundo<n>.Lobby.Spawn` (posição escolhida só pelo servidor) e salva.
+  - Ao entrar no jogo e ao renascer, o personagem vai ao Spawn do mundo salvo.
+- **Etapas:** a corrida só abre na 1ª etapa do mundo ativo.
+- **Comprovado em Play** (DataStore simulado):
+  - acesso bloqueado recusado nas 3 combinações (R0/E0, R1/E14, R0/E15);
+  - pedidos malformados descartados;
+  - viagem válida salva e reaberta como reconexão: só `Mundo` mudou, além do contador de tempo jogado, que avança sozinho;
+  - corrida aberta encerrada ao viajar;
+  - treino só na estação do mundo ativo;
+  - etapa de Gotham não abre estando em Metrópolis, e a etapa 16 abre;
+  - respawn e carregamento no Spawn do mundo salvo;
+  - perfil em Metrópolis sem acesso volta para Gotham;
+  - clique real no botão "IR" da tela `Mundos`.
+- **Limitações (não validadas):**
+  - **DataStore real não testado.**
+  - **Recusa de viagem com compra do pad 2× pendente: implementada, mas não exercitada no teste.**
+- **Spawns provisórios** (`Placeholder`): Gotham em (0, 0, 0) e Metrópolis em (0, 0, −70). O Pedro pode mover mantendo o nome `Spawn`.
 **Pronto quando:** um jogador completa começo ao fim, recolhe a recompensa correta e outro jogador não vê seus inimigos.
 
 ### T04 · Combate e sensação de impacto
