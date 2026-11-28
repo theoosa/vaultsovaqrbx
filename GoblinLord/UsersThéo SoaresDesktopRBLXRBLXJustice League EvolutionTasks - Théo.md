@@ -211,10 +211,17 @@ Agenda: [[Cronograma - Testers 25-11 e Lançamento 26-11]]
 
 ### T12 · Analytics
 
-1. [ ] T12.1 — Instrumentar: entrou → treino → etapa → Vitória → herói → rebirth → Mundo 2.
-2. [ ] T12.2 — Percorrer funil de teste e verificar ordem/propriedades dos eventos.
+**Depende de:** os eventos medidos precisam existir em T02, T03, T05, T07 e T09.
+**Destrava:** T13 (funil conferido no playtest).
 
-**Pronto quando:** cada evento aparece no ponto certo e sem payload inválido.
+1. [ ] T12.1 — Definir eventos e nomes comuns para entrada, treino, etapa, vitória, herói, rebirth e Mundo 2.
+2. [ ] T12.2 — Registrar o primeiro evento por jogador sem enviar dados pessoais desnecessários.
+3. [ ] T12.3 — Registrar progressão e abandono por etapa para análise do funil.
+4. [ ] T12.4 — Conferir eventos em sessão de teste e consultar a sequência no Analytics.
+
+**Pronto quando:** uma sessão completa produz sequência consultável dos marcos do funil.
+
+Prompt e pesquisa: [[T12-Prompt-Mestre-Claude|T12 Prompt Mestre Claude]] · [[T12-Analytics-Pesquisa|T12 Analytics e funil Pesquisa]].
 
 ### T13 · Build de testers
 
