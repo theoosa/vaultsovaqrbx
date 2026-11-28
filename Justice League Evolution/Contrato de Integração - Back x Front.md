@@ -246,7 +246,7 @@ notifica a liberação) e `RebirthService.petSlots(player)` (T09).
 
 ### Regra de compra de heróis (25/11, decisão do Théo)
 - Herói **não** é bloqueado por etapa. `RequiredStage` no Config é só referência de preço. Para comprar: saldo, ordem dentro do mundo, mundo liberado e `Available`.
-- **Pedro:** a `LojaHeroisController` (linha 57) ainda habilita o botão só com `etapa >= RequiredStage - 1`; tirar essa condição para bater com o servidor.
+- ~~**Pedro:** a `LojaHeroisController` (linha 57) ainda habilita o botão só com `etapa >= RequiredStage - 1`~~ — resolvido em 27/11: a tela virou inventário e não compra mais.
 
 ### Galeria de heróis provisória (T07, 25/11)
 Detalhes em [[T07 - Heróis - Execução 25-11]].
@@ -289,7 +289,7 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 |---|---|---|
 | `HUD` | `Forca`, `Vitorias`, `Rebirths`, `MultTotal`, `RebirthRequisito` | — (`BotaoTreinar` é usado pelo TrainingClient) |
 | `Rebirth` | `Rebirths`, `MultRebirth`, `MultRebirthProximo`, `Forca`, `RebirthRequisito` | `Rebirth` |
-| `LojaHerois` | `Config.Heroes`, `Inventario.Herois`, `HeroiAtual`, `Vitorias`, `EtapaMax` | `ComprarHeroi(heroId)` |
+| `LojaHerois` (Meus Heróis) | `Config.Heroes`, `Inventario.Herois`, `HeroiAtual` | `ComprarHeroi(heroId)` só para herói já possuído (equipar) |
 | `LojaPets` | `Config.Pets/Eggs`, `Inventario.Pets` (+ atributo `Equipado`), `SlotsPet`, `Mundo` | `AbrirOvo(ovoId, 1)`, `EquiparPet(uid, bool)` |
 | `AberturaOvo` | `ResultadoOvo {petId, raridade}` (um ou lista) | — |
 | `Presentes` | `Config.Rewards.TimePlayed`, `SegundosJogados`, `Presente_<id>` | `ResgatarPresente(id)` / `ResgatarPresente("Diaria")` |
@@ -329,3 +329,10 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
   `PetFollowClient` desenha os equipados seguindo o jogador; trocar o modelo não muda código.
 - **Ovos no lobby (provisórios):** `Workspace.Mundos.Mundo<n>.Lobby.Ovos.<EggId>` (`Pedestal.Prompt` + `Ovo.Placa.Chances`).
 6. **Rebirth:** conferir multiplicador do 1º rebirth (a tela mostra x1 → x3; o Design diz 1 + n = x2).
+
+### Tela de Heróis vira inventário (Pedro, 27/11)
+- A tela `LojaHerois` (título **Meus Heróis**) agora é só **inventário**: mostra apenas os heróis que o jogador já possui (`Inventario.Herois`), com o equipado primeiro e os outros do mais forte para o mais fraco. Contador "Heróis: X/24" e "Equipado: …".
+- **A compra de heróis acontece só pelo mapa** (galeria/prompts do `HeroGalleryServer`). Sem abas de mundo e sem preços na tela.
+- Clicar num herói possuído chama `ComprarHeroi:FireServer(heroId)`, que no servidor apenas equipa (já possui).
+- **Sugestão para o Théo (opcional):** um remote `EquiparHeroi` que só equipa e nunca compra, para deixar a intenção explícita. Se criar, me avisa que eu troco na tela.
+
