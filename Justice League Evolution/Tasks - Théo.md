@@ -236,6 +236,17 @@ Precisam do loop completo para ter o que recompensar e reaproveitar.
 ⏳ Não testado: DataStore/OrderedDataStore reais (universo de teste) e dois servidores reais. Pedro: a tela da diária precisa ler `DiariaDisponivel`/`DiaDiaria`; botão de grupo deve usar `GroupService:PromptJoinAsync` (ver Contrato).
 **Pronto quando:** cada recompensa cumpre elegibilidade e não pode ser repetida por reenvio ou reentrada.
 
+### Auras (pedido do Théo, 28/11)
+- [x] Pesquisar o sistema do +1 Slayer Evolution e do +1 Anime Eyes.
+- [x] 12 auras grátis, 1 a cada 2 heróis, nome ligado ao 2º herói do par; só a equipada conta; equipa sozinha a melhor.
+- [x] Servidor (`AuraService`), perfil (`AuraAtual`), treino (`auraMultiplier`), efeito no personagem.
+- [x] UI provisória (botão, lista, popup "NOVA AURA!") com o UIKit.
+- [x] Rebalance simulado e aplicado: preços de Gotham e rampa de Metrópolis ×1 → ×2. Gotham 41:36; Metrópolis 58:26; aos 15 min, 8 heróis e 4 auras.
+- [ ] Théo revisar nomes, cores, multiplicadores e a curva; **salvar o place** só depois.
+- [ ] VFX final das auras (hoje são partículas nativas provisórias).
+- [ ] Testar no DataStore real, no celular e com vários jogadores.
+🟡 28/11 (Claude): testado no Play do Studio, **place NÃO salvo** (pedido do Théo). Detalhes em [[Auras - Sistema e Rebalance 28-11]].
+
 ### T08 · Abismo cooperativo opcional (escopo de lançamento)
 **Depende de:** T04, T05, T06 (reaproveita inimigos, chefes e animações); P08 mapa/UI do Abismo
 **Destrava:** T13

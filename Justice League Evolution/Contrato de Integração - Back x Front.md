@@ -330,6 +330,21 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 - **Ovos no lobby (provisórios):** `Workspace.Mundos.Mundo<n>.Lobby.Ovos.<EggId>` (`Pedestal.Prompt` + `Ovo.Placa.Chances`).
 6. **Rebirth:** conferir multiplicador do 1º rebirth (a tela mostra x1 → x3; o Design diz 1 + n = x2).
 
+### Auras (28/11, provisório)
+**Estado:** testado no Play do Studio com DataStore simulado; **place não salvo**. Regra e números em [[Auras - Sistema e Rebalance 28-11]].
+- **Config:** `Config.Auras.List` (12, na ordem). Cada aura tem `Id`, `DisplayName`, `HeroId`, `HeroName`, `WorldNumber`, `Order`, `Rarity`, `Multiplier`, `Color`, `Color2` e `Style`. Também há `Config.Auras.RarityNames` e `RarityColors`.
+- **Atributos no Player:**
+  - `AuraAtual`: id equipado, ou "".
+  - `AuraMultiplicador`: número.
+  - `AurasLiberadas`: contagem.
+  - `MultTotal` já inclui a aura.
+- **Pasta:** `Player.Inventario.Auras.<auraId>` (BoolValue), uma por aura liberada.
+- **Remotes:**
+  - `EquiparAura` (C → S): `auraId`. O servidor valida e responde com toast.
+  - `NovaAura` (S → C, só ao dono): `{ id, equipada }` quando uma aura é liberada. Serve para o popup.
+- **UI provisória (Claude):** `StarterPlayerScripts.AuraClient` monta em runtime três ScreenGuis, todas com atributo `Provisoria`: `AurasBotao`, `Auras` e `AuraNova`. O Pedro pode apagar o script e fazer a final no padrão das outras telas; só o contrato acima precisa continuar.
+- **Efeito no personagem:** pasta `Character.AuraVFX` (atributo `AuraId`), criada pelo servidor. Usa partículas provisórias; um VFX final pode trocar o conteúdo e manter o nome.
+
 ### Tela de Heróis vira inventário (Pedro, 27/11)
 - A tela `LojaHerois` (título **Meus Heróis**) agora é só **inventário**: mostra apenas os heróis que o jogador já possui (`Inventario.Herois`), com o equipado primeiro e os outros do mais forte para o mais fraco. Contador "Heróis: X/24" e "Equipado: …".
 - **A compra de heróis acontece só pelo mapa** (galeria/prompts do `HeroGalleryServer`). Sem abas de mundo e sem preços na tela.

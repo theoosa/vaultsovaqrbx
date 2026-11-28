@@ -143,6 +143,11 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] P16.3 Listar qualquer ativo ausente e entregar correção ao responsável antes da build.
 **Pronto quando:** Théo consegue integrar cada entrega sem renomear ou completar ativos manualmente.
 
+### P17 · Tela final de Auras (28/11)
+- [ ] Refazer a tela, o botão e o popup "NOVA AURA!" no padrão das outras telas. A UI provisória do Claude está em `StarterPlayerScripts.AuraClient`.
+- [ ] Levar o botão de Auras para o menu do HUD.
+Contrato: [[Contrato de Integração - Back x Front#Auras (28/11, provisório)]] · regra e números: [[Auras - Sistema e Rebalance 28-11]].
+
 ## Quinta 26/11 — página e lançamento
 
 ### P13 · Página do jogo
