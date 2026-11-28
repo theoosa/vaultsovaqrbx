@@ -25,3 +25,7 @@ a tag `sistema-solar/cometa` e `planeta:` no frontmatter. Ela vira lua (`orbita:
 outra fonte confirma ou quando traz números e casos reais. No passo 5, adicionar também o link no hub do planeta.
 
 Fila de vídeos: colar os links na nota [[Vídeos Úteis]].
+
+## Auditoria de cobertura de vídeos
+
+Antes de declarar um estudo de vídeo completo, conferir a fonte primária se houver transcrição/legenda, abrir o original, registrar duração e limitações, separar observação de opinião, e atualizar [[Auditoria de fontes dos Vídeos Úteis - 2026-11-28]]. Notas já existentes ajudam a estudar o corpus, mas não significam que todos os originais ou todos os frames foram revistos nesta sessão. “Todos os links possíveis” é uma afirmação impossível: dizer o conjunto concreto que o índice registra e o que foi efetivamente aberto.
