@@ -1,11 +1,29 @@
 ---
 tipo: auditoria-de-progressao
 projeto: Justice League Evolution
-atualizado_em: 2026-11-25
+atualizado_em: 2026-11-28
 tags: [roblox, justice-league-evolution, progressao, rebirth, maquinas, videos, balanceamento]
 ---
 
 # Auditoria da progressão — curva, rebirths e máquinas
+
+> [!success] Curva aplicada no place v63 (26/11/2026, aprovada pelo Théo) — esta é a verdade vigente
+> Metas **por conteúdo, não acumuladas**: Gotham ~40 min · Metrópolis ~60 min (da 1ª etapa de Metrópolis à 15ª dela) · Abismo ~3 h.
+>
+> - **Rebirth:** requisito `60 × 2,5ⁿ` de Força; multiplicador de treino `1,45ⁿ` (Base 1, PerRebirth 0, Growth 1,45).
+> - **Estações por mundo** (cada uma só vale no próprio mundo; estação de grupo 2× separada):
+>
+> | | E1 | E2 | E3 | E4 | E5 | E6 |
+> |---|---|---|---|---|---|---|
+> | Gotham | 1× (R0) | 2× (R2) | 3,5× (R5) | 7× (R8) | 13× (R11) | 25× (R13) |
+> | Metrópolis | 10× (ao entrar) | 25× (R19) | 55× (R21) | 120× (R23) | 280× (R25) | 650× (R27) |
+>
+> - **Simulação** (F2P, 3 cliques/s, pets plausíveis): Gotham **46:13** (R0→R14), Metrópolis **58:52** (R15→R30). Sem pets: 49:12 / 76:33. Sorte alta: 44:21 / 52:33.
+> - **Playtest controlado no Studio:** estações bloqueiam/liberam no rebirth certo e só no mundo da zona; `ProximaEstacao*` segue o mundo; rebirth passa com 60 e depois recusa 149 de 150. Viagem entre mundos concluída depois, no v65.
+> - **A escada 0/2/8/14/20/26 (abaixo) está SUPERADA** pelos gates acima; o texto anterior fica como histórico.
+> - Relatório completo e simulador: `GoblinLord/research/progressao-sim/RELATORIO-DECISAO.md` (seções 11–12).
+> - **Em aberto:** Abismo sem condição de "completo" definida (não simulado); piso de ~42 min em Gotham pela corrida sequencial; a estação mostrada cai de 25× para 10× ao entrar em Metrópolis (ganho efetivo igual por causa do mundo 2,5×); 2ª estação de Metrópolis só aos ~13 min; DataStore real e playtest de verdade ainda não feitos; place não publicado.
+> - **28/11:** o sistema de auras pedido pelo Théo mexe nesta curva — ver [[Auras - Sistema e Rebalance 28-11]].
 
 > [!important] Decisão mais recente do Théo
 > O primeiro rebirth deve acontecer muito rápido, em torno de 1 minuto. A meta antiga de 5–8 minutos está superada e não deve guiar a configuração.
@@ -143,15 +161,15 @@ A nota [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] também
 
 ## 6. Pendências
 
-- [ ] Simular configuração real atual com máquinas 0/2/8/14/20/26.
-- [ ] Conferir multiplicadores, IDs e RebirthMin no place/Config.
-- [ ] Incluir multiplicadores atuais dos heróis; simulação antiga pode não refletir o painel de Gotham.
-- [ ] Incluir pets equipáveis/duplicatas e bônus aditivos; comparar com cenário sem pets.
+- [x] Simular configuração real atual — feito em 26/11 com os gates novos (R0/2/5/8/11/13 em Gotham, R19–R27 em Metrópolis).
+- [x] Conferir multiplicadores, IDs e RebirthMin no place/Config (exportados em `config_ativo.json` e `config_aplicado_2611.json`).
+- [x] Incluir multiplicadores atuais dos heróis.
+- [x] Incluir pets equipáveis/duplicatas; cenário sem pets comparado.
 - [ ] Incluir gastos de vitórias/ovos e separar cenário de Robux.
-- [ ] Calcular tempos até cada rebirth, Etapa 15/Gotham e Etapa 30/Metrópolis.
-- [ ] Medir o efeito da estação de grupo 2×.
+- [x] Calcular tempos até cada rebirth, Gotham e Metrópolis.
+- [x] Medir o efeito da estação de grupo 2× (Gotham 45:29).
 - [ ] Playtest sem boosts pagos; registrar tempos reais e pontos fáceis/travados.
-- [ ] Atualizar [[Economia e Fórmulas - Config v0]], [[T01.2 - Config v0 e Handoff para Claude]] e [[Design - Core Loop e Sistemas]] com os resultados, mantendo o histórico anterior marcado como obsoleto.
+- [x] (28/11) Atualizar [[Economia e Fórmulas - Config v0]], [[T01.2 - Config v0 e Handoff para Claude]] e [[Design - Core Loop e Sistemas]] com os resultados, mantendo o histórico anterior marcado como obsoleto.
 
 ## 7. Fontes internas
 

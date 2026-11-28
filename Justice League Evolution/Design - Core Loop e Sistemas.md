@@ -315,3 +315,5 @@ A auditoria timestampada, decisões recentes e pendências da simulação estão
 
 Decisão atual: máquina inicial liberada com 0 rebirths, segunda máquina com 2, depois novos desbloqueios a cada aproximadamente 6 rebirths: 8, 14, 20 e 26. Isto define os requisitos de desbloqueio; **não define nem confirma os multiplicadores de cada máquina**. A proposta mais recente da estação inicial é 2× e da estação opcional de grupo é 4×. Reconciliar os valores das máquinas permanentes com o Config/place antes de alterar o balanceamento. A máquina de grupo é separada da sequência. Ver [[Progressão - Auditoria completa de curva, rebirths e máquinas]].
 
+> [!success] Atualização 28/11 — curva aplicada no place v63 (26/11)
+> Rebirth `60 × 2,5ⁿ` / treino `1,45ⁿ`; estações por mundo Gotham 1/2/3,5/7/13/25× (R0/2/5/8/11/13) e Metrópolis 10/25/55/120/280/650× (entrada/R19/21/23/25/27). Simulado: Gotham 46 min, Metrópolis 59 min. Os valores antigos desta nota (110 × 4ⁿ, 3ⁿ, escada 0/2/8/14/20/26, 1/4/10/20/35/50×) estão **obsoletos**. Detalhes em [[Progressão - Auditoria completa de curva, rebirths e máquinas]].

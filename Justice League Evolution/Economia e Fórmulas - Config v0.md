@@ -221,3 +221,5 @@ Nova proposta para os oito pools: seis pets/raridades por ovo (Comum, Incomum, R
 
 A sequência de requisitos das máquinas é 0, 2, 8, 14, 20 e 26 rebirths. Esses são marcos de desbloqueio; não atribuir multiplicadores novos sem conferir Config/place. A decisão mais recente de treino registra estação inicial 2× e estação de grupo opcional 4×. A antiga meta de primeiro rebirth em 5–8 min foi substituída por ~1 min. Gotham: alvo atual 30–45 min. A curva completa precisa ser simulada com heróis, máquinas, vitórias e pets. [[Progressão - Auditoria completa de curva, rebirths e máquinas]]
 
+> [!success] Atualização 28/11 — curva aplicada no place v63 (26/11)
+> Rebirth `60 × 2,5ⁿ` / treino `1,45ⁿ`; estações por mundo Gotham 1/2/3,5/7/13/25× (R0/2/5/8/11/13) e Metrópolis 10/25/55/120/280/650× (entrada/R19/21/23/25/27). Simulado: Gotham 46 min, Metrópolis 59 min. Os valores antigos desta nota (110 × 4ⁿ, 3ⁿ, escada 0/2/8/14/20/26, 1/4/10/20/35/50×) estão **obsoletos**. Detalhes em [[Progressão - Auditoria completa de curva, rebirths e máquinas]].
