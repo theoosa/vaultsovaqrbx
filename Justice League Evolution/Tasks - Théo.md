@@ -266,7 +266,7 @@ Detalhes: [[Idioma - Jogo em inglês 28-11]].
 - [x] T08.6 Implementar modificador semanal, ranking, loja/moeda e reset do ciclo.
 - [x] T08.7 Salvar progresso e validar resultado/recompensas no servidor.
 **Pronto quando:** dois jogadores entram juntos, limpam uma câmara, recebem o mesmo resultado válido e a recompensa persiste.
-🟡 28/11 (Claude): testado solo e **co-op com 2 jogadores**: mesma arena, inimigos compartilhados, mesmo resultado, prêmio persistido nos dois, saída no meio e grupos isolados. Um bug do botão NEXT foi corrigido, mas falta rejogar. Place não salvo. Detalhes em [[T08 - Abismo - Execução 28-11]].
+🟡 28/11 (Claude): testado solo e **co-op com 2 jogadores**: mesma arena, inimigos compartilhados, mesmo resultado, prêmio persistido nos dois, saída no meio e grupos isolados. O bug do botão NEXT foi corrigido e rejogado: PASSOU. Place não salvo. Detalhes em [[T08 - Abismo - Execução 28-11]].
 
 ### T16 · Sistema inovador
 **Depende de:** **T16.1–T16.2: decisão do Théo, fazer cedo** (destrava P15 do Pedro); T16.3–T16.4 dependem do loop jogável (T04, T05) e de P15

@@ -18,7 +18,7 @@ tags: [roblox, justice-league-evolution, T08, abismo, coop, execucao, sistema-so
 - `research/progressao-sim/RELATORIO-DECISAO.md` (bloqueio do Abismo);
 - [[T12 - Analytics - Execução 28-11]].
 
-> [!warning] Estado: testado solo **e co-op com 2 jogadores** (sessão "Clientes e Servidores", DataStore simulado). Um bug (botão NEXT) apareceu no co-op e foi corrigido; **a correção ainda não foi rejogada**. Place **não salvo**.
+> [!warning] Estado: testado solo **e co-op com 2 jogadores** (sessão "Clientes e Servidores", DataStore simulado). Um bug (botão NEXT) apareceu no co-op, foi corrigido e **rejogado com os 2 clientes reais: PASSOU**. Place **não salvo**.
 
 ## 1. Decisões
 **✅ do Théo (28/11):**
@@ -115,7 +115,7 @@ O prêmio sai na mesma passagem síncrona em que grava `CycleStars`, e só paga 
 | Convite/aceitar entre jogadores | PASSOU: o Player2 convidou pelo cliente real e o Player3 aceitou (a janela dele não conectou ao MCP, então agiu pelo mesmo handler do remote no servidor); a tela de Party do Player2 mostrou 2/4, coroa e KICK; não-líder tentando começar = recusado |
 | Inimigos compartilhados | PASSOU: os 4 golpes manuais do Player3 (CombatService) aparecem na barra de vida do cliente do Player2 (114.441 → 114.309); HUD "2 players" |
 | Membro sai no meio da luta | PASSOU: o Player3 saiu e voltou ao lobby; o Player2 continuou sozinho e terminou |
-| Botão NEXT do líder no co-op | **FALHOU → corrigido**: o "pode seguir" era calculado antes de pagar o 2º membro (a 1-2 parecia trancada para ele). Agora paga todos primeiro e decide depois. **Falta rejogar** |
+| Botão NEXT do líder no co-op | **FALHOU → corrigido**: o "pode seguir" era calculado antes de pagar o 2º membro (a 1-2 parecia trancada para ele). Agora paga todos primeiro e decide depois. **Rejogado: PASSOU.** Com os 2 clientes reais: convite pelo popup, ACCEPT clicado, NEXT visível só para o líder e clicado, o grupo foi junto para a 1-2 |
 | Grupos diferentes isolados (2 sessões ao mesmo tempo) | PASSOU: slots 1 e 2, câmaras 1-2 e 1-1; o Player2 vê só os 4 inimigos da sessão dele; o Player3 limpar a onda dele não mexe na do Player2 |
 | Celular (botões, HUD, legibilidade) | NÃO TESTADO |
 | Virada de semana e ranking com várias contas | NÃO TESTADO (há `cycleOffset` no AbyssDebug) |
@@ -135,7 +135,7 @@ O prêmio sai na mesma passagem síncrona em que grava `CycleStars`, e só paga 
   - `Server.Analytics` (eventos, funis e moeda).
 
 ## 8. Débitos
-- **Rejogar o co-op** para provar a correção do botão NEXT. O resto do critério de "pronto" passou.
+- Critério de "pronto" do co-op: **PASSOU** (28/11).
 - **Ritmo:** simulação do Abismo e decisão sobre a meta de ~3 h (seção 1).
 - **Animações (T06):** os inimigos ainda não atacam, então não há derrota por morte, só por tempo (igual às etapas hoje).
 - **Pedro (P08):** UI final, arena temática e o lugar definitivo do portal.
