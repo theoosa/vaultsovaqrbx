@@ -42,20 +42,20 @@ tags: [roblox, justice-league-evolution, auras, progressao, rebalance, ui-provis
 
 | # | Aura | Herói (par) | Raridade | Mult. | Cor | Efeito |
 |---|---|---|---|---|---|---|
-| 1 | Sinal do Oráculo | Batgirl (Robin + Batgirl) | Comum | 1,5× | roxo/amarelo | faíscas |
-| 2 | Chama Escarlate | Batwoman | Comum | 2× | vermelho/laranja | chama |
-| 3 | Sombra Felina | Catwoman | Rara | 3× | violeta/escuro | fumaça |
-| 4 | Vento Esmeralda | Green Arrow | Rara | 4× | verde | vento |
-| 5 | Laço da Verdade | Wonder Woman | Épica | 5,5× | dourado/laranja | anel |
-| 6 | Cavaleiro das Trevas | Batman (clássico) | Épica | 7× | grafite/amarelo | fumaça |
-| 7 | Relâmpago de Shazam | Shazam | Lendária | 9× | amarelo/vermelho | raio |
-| 8 | Maré de Atlântida | Aquaman | Lendária | 11× | turquesa/azul | bolhas |
-| 9 | Mente Marciana | Caçador de Marte | Mítica | 13× | verde-limão/azul | anel |
-| 10 | Flecha da Aurora | Green Arrow (Dawn of DC) | Mítica | 16× | laranja/rosa | vento |
-| 11 | Asas da Águia Dourada | Wonder Woman (Águia Dourada) | Secreta | 19× | branco/dourado | faíscas |
-| 12 | Noite Sem Fim | Batman (The Darkest Knight) | Secreta | 22× | carmesim/preto | chama |
+| 1 | Sinal do Oráculo | Batgirl (Robin + Batgirl) | Comum | **2×** | roxo/amarelo | faíscas |
+| 2 | Chama Escarlate | Batwoman | Comum | **3×** | vermelho/laranja | chama |
+| 3 | Sombra Felina | Catwoman | Rara | **5×** | violeta/escuro | fumaça |
+| 4 | Vento Esmeralda | Green Arrow | Rara | **8×** | verde | vento |
+| 5 | Laço da Verdade | Wonder Woman | Épica | **12×** | dourado/laranja | anel |
+| 6 | Cavaleiro das Trevas | Batman (clássico) | Épica | **18×** | grafite/amarelo | fumaça |
+| 7 | Relâmpago de Shazam | Shazam | Lendária | **25×** | amarelo/vermelho | raio |
+| 8 | Maré de Atlântida | Aquaman | Lendária | **35×** | turquesa/azul | bolhas |
+| 9 | Mente Marciana | Caçador de Marte | Mítica | **50×** | verde-limão/azul | anel |
+| 10 | Flecha da Aurora | Green Arrow (Dawn of DC) | Mítica | **70×** | laranja/rosa | vento |
+| 11 | Asas da Águia Dourada | Wonder Woman (Águia Dourada) | Secreta | **85×** | branco/dourado | faíscas |
+| 12 | Noite Sem Fim | Batman (The Darkest Knight) | Secreta | **100×** | carmesim/preto | chama |
 
-Multiplicadores na escala do Anime Eyes. Nomes e cores escolhidos por mim (💡): o Théo pode trocar qualquer um em `Config.Auras`.
+**Multiplicadores "mais fortes" (escolha do Théo, 28/11):** Gotham ×2 · 3 · 5 · 8 · 12 · 18 e Metrópolis ×25 · 35 · 50 · 70 · 85 · 100. A 1ª versão usava a escala do Anime Eyes (×1,5 → ×22). Nomes e cores escolhidos por mim (💡): o Théo pode trocar qualquer um em `Config.Auras`.
 
 ## 4. Rebalance (simulado)
 Simulador: `GoblinLord/research/progressao-sim/` (`aura_sim.js`, `auras_final.js`, resultado em `auras_final.txt`). Mesmo robô calibrado de 26/11.
@@ -68,6 +68,23 @@ Simulador: `GoblinLord/research/progressao-sim/` (`aura_sim.js`, `auras_final.js
 | Final sem pets | 42:05 | 60:23 | 6 · 3 · 0 · 7 |
 | Final sem clicar | 42:56 | 59:41 | 6 · 3 · 5 · 7 |
 | Final com boost 2× | 40:27 | 57:18 | 8 · 4 · 9 · 8 |
+
+**Com as auras "mais fortes" (versão aplicada, `auras_fortes.txt`):**
+
+| Perfil | Gotham | Metrópolis | Aos 15 min |
+|---|---|---|---|
+| Base | **41:04** | **57:18** | 8 heróis · 4 auras · 5 ovos · 8 rebirths · 3 estações |
+| Sem pets | 41:20 | 57:57 | 8 · 4 · 0 · 8 |
+| Sorte alta | 40:50 | 57:09 | 8 · 4 · 5 · 8 |
+| Sem clicar | 41:60 | 57:44 | 6 · 3 · 5 · 7 |
+| Boost 2× | 40:14 | 56:55 | 8 · 4 · 9 · 8 |
+
+- **Por que quase não mudou:** os dois mundos já estão no piso de refazer as etapas, então multiplicador maior só tira treino. A mesma rampa ×1 → ×2 segura Metrópolis.
+- **Rampa testada:** de 1→2 até 3→8, Metrópolis fica entre 51 e 67 min. 1→2 foi a mais estável entre os perfis.
+- **Momentos das auras (simulado):** 2:22 · 7:18 · 11:50 · 14:34 · 28:02 · 41:10 em Gotham; em Metrópolis 45:46 · 49:44 · 60:35 · 70:27 · 93:57; a última (×100) fica para depois da etapa 30.
+- **Testado no Play:** aura ×2 com Batgirl; ×12 com Wonder Woman, `MultTotal` 216 (herói 18 × aura 12); equipar a de ×2 cai para 36; sem erros no console.
+
+**A tabela acima desta (×1,5 → ×22) é da 1ª versão, mantida como histórico.**
 
 **Mudanças no Config:**
 1. **Preços de Gotham** (Vitórias). Os 8 primeiros ficaram baratos para a chuva de recompensas dos 15 min; depois, o grind:

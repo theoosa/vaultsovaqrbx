@@ -1,0 +1,43 @@
+cenário | Gotham | Metrópolis | R | 10 min (h/a/o/r) | 15 min (h/a/o/r/e) | maior vazio 15 min | treino Gotham | treino ≤15→15-fim
+auras v1 (×1,5→×22, rampa 1→2) | 41:36 | 58:26 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:41 | 8% | 15%→4%
+fortes, sem nova rampa (1→2) | 41:04 | 57:18 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:38 | 7% | 13%→3%
+FORTES base rampa 1→2 | 41:04 | 57:18 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:38 | 7% | 13%→3%
+FORTES sem pets rampa 1→2 | 41:20 | 57:57 | 14→30 | 5h/2a/0o/6r | 8h/4a/0o/8r/3e | 2:40 | 7% | 14%→4%
+FORTES sorte alta rampa 1→2 | 40:50 | 57:09 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:36 | 6% | 12%→3%
+FORTES sem clicar rampa 1→2 | 41:60 | 57:44 | 14→30 | 4h/2a/2o/5r | 6h/3a/5o/7r/2e | 2:29 | 9% | 17%→4%
+FORTES 4 cliques/s rampa 1→2 | 40:55 | 57:14 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/3e | 2:37 | 6% | 12%→3%
+FORTES grupo 2× rampa 1→2 | 40:17 | 57:18 | 14→30 | 5h/2a/3o/6r | 8h/4a/5o/8r/2e | 2:38 | 6% | 11%→3%
+FORTES boost 2× rampa 1→2 | 40:14 | 56:55 | 14→30 | 6h/3a/3o/6r | 8h/4a/9o/8r/3e | 2:35 | 5% | 8%→3%
+2:22 AURA Batgirl ×2
+7:18 AURA Batwoman ×3
+11:50 AURA Catwoman ×5
+14:34 AURA GreenArrow ×8
+28:02 AURA WonderWoman ×12
+41:04 etapa 15
+41:10 AURA Batman ×18
+45:46 AURA Shazam ×25
+49:44 AURA Aquaman ×35
+57:35 ovo EggMetropolisCaro → Common
+60:35 AURA MartianManhunter ×50
+67:01 ovo EggMetropolisCaro → Epic
+67:01 ovo EggMetropolisCaro → Uncommon
+67:01 ovo EggMetropolisCaro → Mythic
+67:01 ovo EggMetropolisCaro → Rare
+67:01 ovo EggMetropolisCaro → Common
+67:01 ovo EggMetropolisCaro → Epic
+70:27 AURA GreenArrowDawn ×70
+77:39 ovo EggMetropolisCaro → Uncommon
+77:39 ovo EggMetropolisCaro → Common
+77:39 ovo EggMetropolisCaro → Rare
+77:39 ovo EggMetropolisCaro → Uncommon
+77:39 ovo EggMetropolisCaro → Legendary
+77:39 ovo EggMetropolisCaro → Rare
+89:33 ovo EggMetropolisCaro → Common
+89:33 ovo EggMetropolisCaro → Epic
+89:33 ovo EggMetropolisCaro → Uncommon
+89:33 ovo EggMetropolisCaro → Common
+89:33 ovo EggMetropolisCaro → Rare
+89:33 ovo EggMetropolisCaro → Common
+93:57 AURA WonderWomanEagle ×85
+98:36 etapa 30
+Metro entrada 2470.167784131057 etapas 16-30: 16:42min F/rec=0.60 20:48min F/rec=0.47 25:64min F/rec=0.37 30:99min F/rec=0.30
