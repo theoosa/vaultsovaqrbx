@@ -143,6 +143,11 @@ Hub: [[Projeto - Justice League Evolution]] · Design: [[Design - Core Loop e Si
 - [ ] P16.3 Listar qualquer ativo ausente e entregar correção ao responsável antes da build.
 **Pronto quando:** Théo consegue integrar cada entrega sem renomear ou completar ativos manualmente.
 
+### P18 · Textos em inglês (28/11)
+- [x] Claude traduziu os textos das telas e placas existentes (sem mexer em layout ou lógica).
+- [ ] Tudo o que for criado daqui para a frente: texto em inglês, `AutoLocalize` ligado. Conferir a página do jogo (P13) em inglês.
+Detalhes: [[Idioma - Jogo em inglês 28-11]].
+
 ### P17 · Tela final de Auras (28/11)
 - [ ] Refazer a tela, o botão e o popup "NOVA AURA!" no padrão das outras telas. A UI provisória do Claude está em `StarterPlayerScripts.AuraClient`.
 - [ ] Levar o botão de Auras para o menu do HUD.

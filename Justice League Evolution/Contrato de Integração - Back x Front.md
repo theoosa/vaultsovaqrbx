@@ -16,6 +16,8 @@ Hub: [[Projeto - Justice League Evolution]] · Tasks: [[Tasks - Théo]] · [[Tas
 > escreverem neles. Assim as duas partes se encaixam sem ninguém precisar combinar nada. Se a IA precisar mudar um nome,
 > ela atualiza esta nota antes de mudar no Studio.
 
+> [!important] 28/11 — Jogo em inglês. Todo texto que o jogador vê é em **inglês** (Power, Wins, Stage, Boss, World…). Os nomes internos (remotes, atributos, pastas) continuam em português e **não mudaram**. Texto novo de UI: escrever em inglês e deixar `AutoLocalize` ligado. Ver [[Idioma - Jogo em inglês 28-11]].
+
 ## Regras
 1. **O servidor manda em tudo** (força, vitórias, compras, dano). A UI só **mostra** e **pede**.
 2. **Todo número fica no `ReplicatedStorage.Shared.Config`** (estações, etapas, heróis, pets, preços). A UI lê os

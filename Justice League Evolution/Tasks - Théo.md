@@ -248,6 +248,13 @@ Precisam do loop completo para ter o que recompensar e reaproveitar.
 - [ ] Testar no DataStore real, no celular e com vários jogadores.
 ✅ 28/11 (Claude): testado no Play do Studio e salvo (v79), não publicado. Detalhes em [[Auras - Sistema e Rebalance 28-11]].
 
+### Jogo em inglês (pedido do Théo, 28/11)
+- [x] Todo texto visível em inglês: servidor, Config, auras, telas e placas do mapa. Os nomes internos continuam em português.
+- [x] Varredura no Play: nenhum português na tela, no mapa nem nos prompts.
+- [x] Théo aprovou; place salvo (v81, 28/11), não publicado.
+- [ ] Creator Dashboard: idioma de origem English + captura e tradução automáticas.
+Detalhes: [[Idioma - Jogo em inglês 28-11]].
+
 ### T08 · Abismo cooperativo opcional (escopo de lançamento)
 **Depende de:** T04, T05, T06 (reaproveita inimigos, chefes e animações); P08 mapa/UI do Abismo
 **Destrava:** T13
