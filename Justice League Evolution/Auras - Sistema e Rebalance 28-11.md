@@ -7,8 +7,8 @@ tags: [roblox, justice-league-evolution, auras, progressao, rebalance, ui-provis
 
 # Auras — sistema e rebalance (28/11/2026)
 
-> [!warning] Estado: implementado e testado no Play do Studio, **place NÃO salvo** (pedido do Théo, para revisar e ajustar antes).
-> Se o Studio fechar sem salvar, tudo isto se perde. As mudanças estão listadas abaixo para refazer, se preciso.
+> [!success] Estado: implementado, testado no Play do Studio e **salvo no Team Create (versão 79, 28/11), não publicado**.
+> Aprovado pelo Théo com os multiplicadores "mais fortes".
 
 ## 1. Pedido do Théo
 - Sistema de auras no modelo do **+1 Slayer Evolution** e do **+1 Anime Eyes**, mas **grátis** (como no Eyes: liberada pelo avanço).

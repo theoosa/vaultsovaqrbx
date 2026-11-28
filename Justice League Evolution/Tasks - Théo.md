@@ -243,10 +243,10 @@ Precisam do loop completo para ter o que recompensar e reaproveitar.
 - [x] UI provisória (botão, lista, popup "NOVA AURA!") com o UIKit.
 - [x] Rebalance simulado e aplicado: preços de Gotham e rampa de Metrópolis ×1 → ×2. Gotham 41:36; Metrópolis 58:26; aos 15 min, 8 heróis e 4 auras.
 - [x] Multiplicadores "mais fortes" (Théo 28/11): ×2 → ×18 em Gotham, ×25 → ×100 em Metrópolis; Gotham 41:04, Metrópolis 57:18.
-- [ ] Théo aprovar e **salvar o place**.
+- [x] Théo aprovou; place salvo no Team Create (v79, 28/11), não publicado.
 - [ ] VFX final das auras (hoje são partículas nativas provisórias).
 - [ ] Testar no DataStore real, no celular e com vários jogadores.
-🟡 28/11 (Claude): testado no Play do Studio, **place NÃO salvo** (pedido do Théo). Detalhes em [[Auras - Sistema e Rebalance 28-11]].
+✅ 28/11 (Claude): testado no Play do Studio e salvo (v79), não publicado. Detalhes em [[Auras - Sistema e Rebalance 28-11]].
 
 ### T08 · Abismo cooperativo opcional (escopo de lançamento)
 **Depende de:** T04, T05, T06 (reaproveita inimigos, chefes e animações); P08 mapa/UI do Abismo

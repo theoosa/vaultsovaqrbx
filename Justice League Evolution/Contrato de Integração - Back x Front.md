@@ -331,7 +331,7 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 6. **Rebirth:** conferir multiplicador do 1º rebirth (a tela mostra x1 → x3; o Design diz 1 + n = x2).
 
 ### Auras (28/11, provisório)
-**Estado:** testado no Play do Studio com DataStore simulado; **place não salvo**. Regra e números em [[Auras - Sistema e Rebalance 28-11]].
+**Estado:** testado no Play do Studio com DataStore simulado; salvo no place v79 (28/11), não publicado. Regra e números em [[Auras - Sistema e Rebalance 28-11]].
 - **Config:** `Config.Auras.List` (12, na ordem). Cada aura tem `Id`, `DisplayName`, `HeroId`, `HeroName`, `WorldNumber`, `Order`, `Rarity`, `Multiplier`, `Color`, `Color2` e `Style`. Também há `Config.Auras.RarityNames` e `RarityColors`.
 - **Atributos no Player:**
   - `AuraAtual`: id equipado, ou "".
