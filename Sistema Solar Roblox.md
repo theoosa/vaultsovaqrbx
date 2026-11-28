@@ -1,7 +1,7 @@
 ---
 tipo: mapa
 orbita: mapa
-atualizado_em: 2026-11-22
+atualizado_em: 2026-11-28
 tags: [roblox, sistema-solar/mapa]
 ---
 
@@ -76,6 +76,7 @@ Fila de entrada: [[Vídeos Úteis]]. Um cometa vira lua quando outra fonte confi
 | [[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]] | Planeta 5 | Números de uma só fonte (8% de CTR, US$ 16/dia → 100 jogadores) |
 | [[09 - TikTok - Jaymeal - Bounce rate e playtime]] | Planeta 2 | Carrossel de dicas sem dados (combina com o Jay, mas não traz números) |
 | [[10 - TikTok - Vários - UI, 3D, animação e live ops]] | Planeta 7 | Clipes curtos, 3 deles sem fala |
+| [[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]] | Planeta 2 | Pós-mortem e números autorrelatados; diagnóstico não corroborado |
 
 ## 🪨 Cinturão de asteroides
 Nenhum foi apagado. Cada um tem um aviso no topo com o problema e uma sugestão.

@@ -347,6 +347,14 @@ Todas usam `ReplicatedStorage.Shared.UIKit` e têm um `ModuleScript` com `abrir(
 - **UI provisória (Claude):** `StarterPlayerScripts.AuraClient` monta em runtime três ScreenGuis, todas com atributo `Provisoria`: `AurasBotao`, `Auras` e `AuraNova`. O Pedro pode apagar o script e fazer a final no padrão das outras telas; só o contrato acima precisa continuar.
 - **Efeito no personagem:** pasta `Character.AuraVFX` (atributo `AuraId`), criada pelo servidor. Usa partículas provisórias; um VFX final pode trocar o conteúdo e manter o nome.
 
+### Analytics (T12, 28/11)
+- **Só servidor:** o `Server.Analytics` é o único que chama o `AnalyticsService`. **A UI não manda nada:** nenhum remote novo, nenhum evento do cliente.
+- **Funil de 1ª jornada (fixo):** 1 ExperienceJoined → 2 FirstStageEntered → 3 FirstStageCleared → 4 FirstVictoryClaimed → 5 FirstTrainingGranted.
+- **Funil RobuxOffer:** Prompted → Purchased.
+- **Funis de progresso (28/11):** StageProgress 1–30, HeroesGotham 1–12, HeroesMetropolis 1–12 e Rebirths 1–N, mais o `PlayerLeft`. Ver [[Funil de Progresso - Guia de leitura e conserto]].
+- **16 eventos custom.** Lista, campos e values em [[T12 - Analytics - Execução 28-11]].
+- **Sistema novo:** usar `Analytics.custom(player, Nome, Analytics.fields(...), value?)`, sempre depois do commit no servidor. Antes, registrar o nome no `CUSTOM` do módulo e neste contrato.
+
 ### Tela de Heróis vira inventário (Pedro, 27/11)
 - A tela `LojaHerois` (título **Meus Heróis**) agora é só **inventário**: mostra apenas os heróis que o jogador já possui (`Inventario.Herois`), com o equipado primeiro e os outros do mais forte para o mais fraco. Contador "Heróis: X/24" e "Equipado: …".
 - **A compra de heróis acontece só pelo mapa** (galeria/prompts do `HeroGalleryServer`). Sem abas de mundo e sem preços na tela.

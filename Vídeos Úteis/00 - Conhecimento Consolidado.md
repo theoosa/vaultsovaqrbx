@@ -1,8 +1,8 @@
 ---
 tipo: conhecimento-consolidado
-projeto: Fight a Goblin (SOVAQ Studios)
-atualizado_em: 2026-11-22
-fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]", "[[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]", "[[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]", "[[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]", "[[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]", "[[09 - TikTok - Jaymeal - Bounce rate e playtime]]", "[[10 - TikTok - Vários - UI, 3D, animação e live ops]]", "[[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]"]
+projeto: [Fight a Goblin, Justice League Evolution]
+atualizado_em: 2026-11-28
+fontes: ["[[01 - Tap - Jogo de 100 CCU que fez 2M Robux com IA]]", "[[02 - Tap - Psicologia Nintendo aplicada ao Roblox]]", "[[03 - Jay - Como faria 100k no Roblox do zero]]", "[[04 - Tap - Nichos que dão dinheiro e como achar uma boa ideia]]", "[[05 - TikTok - momentumcash - Prompts de Claude para Roblox]]", "[[06 - TikTok - lihfolk - Modelos com IA e thumbnails de alto CTR]]", "[[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]", "[[08 - TikTok - skumstudio - Como rodar ads com pouco dinheiro]]", "[[09 - TikTok - Jaymeal - Bounce rate e playtime]]", "[[10 - TikTok - Vários - UI, 3D, animação e live ops]]", "[[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]", "[[12 - YouTube - BayoBlox - Evolui de Noob a Venom]]", "[[13 - YouTube - Venom Evolution - Novo Mundo 3]]", "[[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]", "[[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]]"]
 orbita: sol
 tags: [sistema-solar/sol]
 ---
@@ -99,6 +99,8 @@ Síntese de tudo o que foi estudado, organizada por tema. Atualize esta nota a c
 - **IA não substitui habilidade de game design.** Sem entender core loop, um hit não se repete. Maratona, não corrida;
   não se apegue aos jogos. (Jay #07)
 - **Funis de analytics** pra ver onde o jogador desiste e redesenhar com base nisso. (Jaymeal #09)
+- **Um jogador-alvo e uma promessa por vez:** excesso de sistemas pode agradar um pouco vários perfis e não criar uma experiência amada por nenhum; valide a persona com jogadores reais, não só amigos e equipe. (Tizzy #15)
+- **Clareza do objetivo e UX móvel são partes do core loop:** um objetivo entendido tarde ou controles com carga alta podem anular o polimento e a otimização. Separe compreensão, retenção e FPS nos diagnósticos. (Tizzy #15)
 - **Comunidade:** crítica é feedback; filtre o raciocínio e descarte o ódio vazio. (Jaymeal #09)
 - **Ideias:** trends do TikTok/Steam/memes **sem jogo popular no Roblox ainda**, construíveis em 48 h e rankeadas por
   demanda e concorrência; ou tarefas satisfatórias de profissões incomuns. (@momentumcash #05)
@@ -157,3 +159,9 @@ QxIJF52JiaI e Yu2feBEzlFU foram estudados por meio de transcrições automática
 liberadas por número de rebirths dão os saltos (Avengers 50×/R10, 400×/R25, 600×/R26, 900×/R32). O pad de Vitórias pega
 no pisar e o jogador desvia dele para seguir lutando (confirma a regra de um pad por corrida). 💡 O Config do JLE hoje usa
 rebirth ×3 geométrico com requisito ×4: considerar rebirth linear + estações por marco de rebirth, simulando antes.
+
+## Estudo novo — fracasso por diluição do público (2026-11-28)
+
+[[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]] registra o pós-mortem de *Boats Go Boom*: seis meses e cerca de US$ 20 mil segundo o criador, pico de ~6k CCU, queda posterior; ele descreve uma mistura de FPS competitivo, construção criativa e sandbox de destruição, objetivo pouco claro, excesso de sistemas e UX móvel carregada. Isso é um caso autorrelatado; o diagnóstico causal é hipótese do criador.
+
+**Regra consolidada:** escolha um jogador principal, uma emoção e uma promessa de core loop. Procure público real além de amigos, deixe o objetivo claro no primeiro minuto e teste controles no dispositivo predominante. Uma feature nova só entra se fortalecer essa mesma promessa. Para Justice League Evolution, o Abismo pode aprofundar o desafio cooperativo da fantasia de evolução, mas precisa manter treino → etapas → Vitórias → heróis como referência e ser entendido sem onboarding longo. Meça entendimento e abandono por câmara separadamente de FPS e retenção. (Tizzy #15; cruzar com Jay #03/#07 e Jaymeal #09.)

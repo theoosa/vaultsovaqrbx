@@ -297,10 +297,12 @@ Ligam-se a sistemas que já precisam existir.
 ### T12 · Analytics/funil
 **Depende de:** os eventos medidos precisam existir: T02, T03, T05, T07, T09
 **Destrava:** T13 (funil conferido no playtest)
-- [ ] T12.1 Definir eventos e nomes comuns para entrada, treino, etapa, vitória, herói, rebirth e Mundo 2.
-- [ ] T12.2 Registrar primeiro evento por jogador sem enviar dados pessoais desnecessários.
-- [ ] T12.3 Registrar progressão e abandono por etapa para análise do funil.
-- [ ] T12.4 Conferir eventos em sessão de teste.
+- [x] T12.1 Definir eventos e nomes comuns para entrada, treino, etapa, vitória, herói, rebirth e Mundo 2.
+- [x] T12.2 Registrar primeiro evento por jogador sem enviar dados pessoais desnecessários.
+- [x] T12.3 Registrar progressão e abandono por etapa para análise do funil.
+- [ ] T12.4 Conferir eventos em sessão de teste. ⛔ 28/11: precisa de place publicado de teste + View Events (Studio não envia).
+🟡 28/11 (Claude): T12.1–T12.3 implementadas e provadas no Studio (rastro local), além do prompt: ritmo, parede, "pegar ou arriscar", funil RobuxOffer e RewardClaimed. Detalhes em [[T12 - Analytics - Execução 28-11]]. T12 salvo na v83.
+➕ 28/11: funis de progresso por conquista e `PlayerLeft` (Studio, não salvo); ver [[Funil de Progresso - Guia de leitura e conserto]].
 **Pronto quando:** uma sessão completa produz sequência consultável dos marcos do funil.
 
 ### T15 · Admin abuse/evento ao vivo

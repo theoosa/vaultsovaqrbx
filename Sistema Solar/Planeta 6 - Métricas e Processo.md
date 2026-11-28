@@ -16,6 +16,7 @@ Princípios: [[00 - Conhecimento Consolidado#6. Métricas e processo]] · Sol: [
 ## 🌙 Luas — estudos
 - [[03 - Jay - Como faria 100k no Roblox do zero]]: métricas do algoritmo, diagnóstico, MVP em até 7 dias, saber matar ideias.
 - [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]: habilidade antes de volume; maratona; não se apegar.
+- [[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]]: use dados de jogadores reais; combine telemetria e feedback, não uma métrica isolada.
 - [[_Como estudo os vídeos]]: o processo de estudo deste vault.
 
 ## 🌙 Luas — Fight a Goblin

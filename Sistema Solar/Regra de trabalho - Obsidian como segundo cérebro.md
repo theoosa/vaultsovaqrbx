@@ -1,7 +1,7 @@
 ---
 tipo: regra-de-trabalho
 orbita: sol
-atualizado_em: 2026-11-25
+atualizado_em: 2026-11-28
 tags: [roblox, sistema-solar/sol, obsidian, memoria, processo]
 aliases: [Obsidian como segundo cérebro, Regra de memória do vault]
 ---
@@ -27,6 +27,10 @@ Antes de gerar uma tarefa, checklist, prompt, especificação, plano ou implemen
 - Marque tarefas como concluídas apenas depois que seus critérios de aceite passarem. Registre o que não foi testado e bloqueios reais.
 - Preserve o histórico: complemente notas antigas e mantenha versões/decisões superadas contextualizadas. Não apague nem sobrescreva material do vault sem pedido explícito do Théo.
 - Ao estudar vídeos ou obras de terceiros, guarde uma análise própria com timestamps e links, não uma reprodução extensa da transcrição.
+
+## Corpus de vídeos úteis
+
+[[Vídeos Úteis]] é o índice de entrada e [[00 - Conhecimento Consolidado]] é a síntese-base. Em tarefas de design, retenção, métricas, monetização ou produção, leia a síntese e as notas-fonte pertinentes antes de decidir. Trate alegações de criadores como relatos até haver confirmação independente; aplique padrões ao projeto somente quando fizerem sentido para o jogador-alvo e para as decisões aprovadas.
 
 ## Transparência e escopo
 

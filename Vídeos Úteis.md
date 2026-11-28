@@ -36,6 +36,10 @@ https://youtu.be/fzVqdexAAAE (Avengers Evolution)
 https://youtu.be/robrZ5G6g-M (Avengers Evolution)
 ✅ Estudado → [[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]
 
+Justice League Evolution — estudo do fracasso e do público-alvo (28/11/2026):
+https://youtu.be/mNIV-kOU20w
+✅ Estudado → [[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]]
+
 ---
 📚 Síntese de tudo: [[00 - Conhecimento Consolidado]]
 ⚙️ Processo: [[_Como estudo os vídeos]]

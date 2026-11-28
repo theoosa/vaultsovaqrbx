@@ -1,0 +1,108 @@
+## StageProgress (1ª vez que limpa a etapa) — tempo de jogo acumulado
+| Passo | base | sem pets | sem clicar | intervalo desde o passo anterior (base) |
+|---|---|---|---|---|
+| Stage 01 | 0:24 | 0:24 | 0:24 | 0:24 |
+| Stage 02 | 2:16 | 2:16 | 2:31 | 1:51 |
+| Stage 03 | 3:35 | 3:35 | 3:54 | 1:19 |
+| Stage 04 | 5:15 | 5:15 | 5:39 | 1:40 |
+| Stage 05 (chefe) | 7:12 | 7:12 | 7:45 | 1:57 |
+| Stage 06 | 9:18 | 9:20 | 9:55 | 2:06 |
+| Stage 07 | 11:44 | 11:48 | 12:25 | 2:26 |
+| Stage 08 | 14:28 | 14:35 | 15:13 | 2:44 |
+| Stage 09 | 17:27 | 17:34 | 18:13 | 2:59 |
+| Stage 10 (chefe) | 20:40 | 20:48 | 21:27 | 3:13 |
+| Stage 11 | 24:09 | 24:19 | 24:58 | 3:29 |
+| Stage 12 | 27:56 | 28:08 | 28:48 | 3:47 |
+| Stage 13 | 32:02 | 32:15 | 32:55 | 4:06 |
+| Stage 14 | 36:26 | 36:40 | 37:21 | 4:24 |
+| Stage 15 (chefe) | 41:04 | 41:20 | 42:00 | 4:38 |
+| Stage 16 | 41:42 | 41:59 | 42:39 | 0:38 |
+| Stage 17 | 42:40 | 43:00 | 43:39 | 0:58 |
+| Stage 18 | 43:59 | 44:25 | 45:02 | 1:19 |
+| Stage 19 | 45:40 | 46:13 | 46:48 | 1:42 |
+| Stage 20 (chefe) | 47:32 | 48:07 | 48:41 | 1:51 |
+| Stage 21 | 49:38 | 50:17 | 50:50 | 2:06 |
+| Stage 22 | 52:03 | 52:44 | 53:17 | 2:25 |
+| Stage 23 | 54:48 | 55:32 | 56:04 | 2:45 |
+| Stage 24 | 60:29 | 61:16 | 61:47 | 5:41 |
+| Stage 25 (chefe) | 63:46 | 64:35 | 65:05 | 3:18 |
+| Stage 26 | 70:21 | 71:12 | 71:42 | 6:35 |
+| Stage 27 | 77:33 | 78:25 | 78:54 | 7:12 |
+| Stage 28 | 85:23 | 86:16 | 86:44 | 7:50 |
+| Stage 29 | 93:51 | 94:46 | 95:13 | 8:28 |
+| Stage 30 (chefe) | 98:36 | 99:32 | 99:59 | 4:45 |
+
+## Heróis (HeroesGotham 1–12, HeroesMetropolis 1–12)
+| Herói | base | sem pets | sem clicar |
+|---|---|---|---|
+| RobinDamianWayne | 0:00 | 0:00 | 0:00 |
+| BatgirlBarbaraGordon | 2:22 | 2:22 | 2:37 |
+| NightwingDickGrayson | 3:41 | 3:41 | 4:00 |
+| BatwomanKateKane | 7:18 | 7:18 | 7:51 |
+| RedHoodJasonTodd | 9:24 | 9:26 | 10:01 |
+| CatwomanSelinaKyle | 11:50 | 11:54 | 12:31 |
+| HarleyQuinn | 14:34 | 14:41 | 15:19 |
+| GreenArrowOliverQueen | 14:34 | 14:41 | 15:19 |
+| FlashBarryAllen | 20:46 | 20:54 | 21:33 |
+| WonderWomanDiana | 28:02 | 28:14 | 28:54 |
+| SupermanClassic | 32:08 | 32:21 | 33:01 |
+| BatmanClassic | 41:10 | 41:26 | 42:06 |
+| SupergirlKaraZorEl | 44:05 | 44:31 | 45:08 |
+| ShazamBillyBatson | 45:46 | 46:19 | 46:54 |
+| GreenLanternHalJordan | 47:38 | 48:13 | 48:47 |
+| AquamanArthurCurry | 49:44 | 50:23 | 50:56 |
+| CyborgVictorStone | 54:54 | 55:38 | 56:10 |
+| MartianManhunterJonnJonz | 60:35 | 61:22 | 61:53 |
+| BlackCanaryDinahLance | 63:52 | 64:41 | 65:11 |
+| GreenArrowDawnOfDC | 70:27 | 71:18 | 71:48 |
+| WallyWestMobiusChair | 81:24 | 82:16 | 82:45 |
+| WonderWomanGoldenEagle | 93:57 | 94:52 | 95:19 |
+| SupermanBlackRegeneration | 98:42 | 99:38 | 100:05 |
+| BatmanDarkestKnight | — | — | — |
+
+## Rebirths
+| Passo | base | sem pets | sem clicar |
+|---|---|---|---|
+| Rebirth 01 | 1:11 | 1:11 | 1:14 |
+| Rebirth 02 | 2:22 | 2:22 | 2:37 |
+| Rebirth 03 | 3:41 | 3:41 | 4:00 |
+| Rebirth 04 | 5:21 | 5:21 | 5:45 |
+| Rebirth 05 | 7:18 | 7:18 | 7:51 |
+| Rebirth 06 | 9:24 | 9:26 | 10:01 |
+| Rebirth 07 | 11:50 | 11:54 | 12:31 |
+| Rebirth 08 | 14:34 | 14:41 | 15:19 |
+| Rebirth 09 | 17:33 | 17:40 | 18:19 |
+| Rebirth 10 | 20:46 | 20:54 | 21:33 |
+| Rebirth 11 | 24:15 | 24:25 | 25:04 |
+| Rebirth 12 | 28:02 | 28:14 | 28:54 |
+| Rebirth 13 | 32:08 | 32:21 | 33:01 |
+| Rebirth 14 | 36:32 | 36:46 | 37:27 |
+| Rebirth 15 | 41:10 | 41:26 | 42:06 |
+| Rebirth 16 | 41:48 | 42:05 | 42:45 |
+| Rebirth 17 | 42:46 | 43:06 | 43:45 |
+| Rebirth 18 | 44:05 | 44:31 | 45:08 |
+| Rebirth 19 | 45:46 | 46:19 | 46:54 |
+| Rebirth 20 | 47:38 | 48:13 | 48:47 |
+| Rebirth 21 | 49:44 | 50:23 | 50:56 |
+| Rebirth 22 | 52:09 | 52:50 | 53:23 |
+| Rebirth 23 | 54:54 | 55:38 | 56:10 |
+| Rebirth 24 | 57:35 | 58:20 | 58:52 |
+| Rebirth 25 | 63:52 | 64:41 | 65:11 |
+| Rebirth 26 | 67:01 | 67:50 | 68:20 |
+| Rebirth 27 | 73:54 | 74:45 | 75:14 |
+| Rebirth 28 | 81:24 | 82:16 | 82:45 |
+| Rebirth 29 | 89:33 | 90:26 | 90:54 |
+| Rebirth 30 | 98:42 | 99:38 | 100:05 |
+
+## Auras (AuraUnlocked)
+- Batgirl ×2: 2:22
+- Batwoman ×3: 7:18
+- Catwoman ×5: 11:50
+- GreenArrow ×8: 14:34
+- WonderWoman ×12: 28:02
+- Batman ×18: 41:10
+- Shazam ×25: 45:46
+- Aquaman ×35: 49:44
+- MartianManhunter ×50: 60:35
+- GreenArrowDawn ×70: 70:27
+- WonderWomanEagle ×85: 93:57

@@ -39,6 +39,7 @@ os heróis da Liga da Justiça.
 | [[Cronograma - Testers 25-11 e Lançamento 26-11]] | Dia a dia, pontos de checagem, riscos, plano de updates |
 | [[Descrição da Página do Jogo]] | Texto da página Roblox em inglês e português, com versão curta e referências |
 | [[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]] | Estudo dos jogos de referência: loop, ganchos, monetização, mercado |
+| [[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]] | Pós-mortem usado para filtrar escopo, clareza de câmara e teste em celular no Abismo |
 
 ## Como usar os quadros de trabalho
 
@@ -90,7 +91,7 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 - [ ] **Game feel:** números de dano, hit-stop, pitch subindo no combo, teste sem som (Tap #02, #05).
 - [ ] **Produtos baratos e recompráveis + starter pack de 72 h** (Tap #02).
 - [ ] **Vídeo de gameplay na página + 10 thumbs testadas com ads**, objetivo "Plays" (Tap #01, skum #08).
-- [ ] **Funil no AnalyticsService** (Jaymeal #09).
+- [x] **Funil no AnalyticsService** (Jaymeal #09). Implementado em 28/11; falta conferir no View Events publicado: [[T12 - Analytics - Execução 28-11]].
 - [ ] **Plano de updates semanal + admin abuse** (#11). Natal chegando: um update com tema de fim de ano (Tap #04).
 
 
@@ -109,4 +110,5 @@ Contrato de Integração. As ideias de sistema inovador continuam só como ideia
 ## T09 — Pets
 - Pesquisa de odds, análise dos vídeos e proposta do sistema: [[T09 - Pets - Evidências e Probabilidades]].
 - Prompt de implementação para Claude: [[T09 - Prompt Mestre Claude]].
-
+## T12 — Analytics
+- Prompt: [[T12 - Prompt Mestre Claude]] · pesquisa: [[T12 - Analytics e funil - Pesquisa]] · execução: [[T12 - Analytics - Execução 28-11]] · guia dos funis: [[Funil de Progresso - Guia de leitura e conserto]].

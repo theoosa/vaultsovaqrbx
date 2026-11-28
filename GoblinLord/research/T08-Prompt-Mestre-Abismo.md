@@ -26,7 +26,9 @@ Antes de editar, confirme o place/projeto e leia:
 5. Código atual de T04/T05/T03/T07/T09: `CombatService`, `StageService`, Rebirth/PlayerState/DataService, catálogo e Config de NPCs, heróis, moedas e multiplicadores. Mapeie APIs antes de adicionar serviços ou remotes.
 6. Assets P06/P08 existentes: spawns/mapa, arena de chefe, portal, HUD/câmara, resultado, ranking e loja. Verifique o que realmente existe no Studio.
 
-O vault completo pode não estar montado. Se as notas não estiverem acessíveis, indique isso e use somente o material que está no workspace. Não declare uma fonte consultada sem tê-la aberto. O código e Config do place atual prevalecem sobre handoffs antigos.
+7. O vault `C:\Users\Théo Soares\Desktop\RBLX\RBLX\Vídeos Úteis`: `[[00 - Conhecimento Consolidado]]`, `[[11 - YouTube - Gênero +1 Evolution (Venom, Avengers, Slayer)]]`, `[[14 - YouTube - Eyes e Avengers Evolution - Rebirths, esteiras e progressão]]` e `[[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]]`. O estudo #15 é um pós-mortem autorrelatado; números são contexto e causas são hipóteses a testar.
+
+Se alguma nota não estiver acessível no momento da execução, indique isso e não declare que a consultou. O código e Config do place atual prevalecem sobre handoffs antigos.
 
 ### B. Pesquisa comparativa e critérios de adaptação
 
@@ -38,6 +40,8 @@ Use as fontes e timestamps na pesquisa T08 para compreender:
 - bônus antes da tentativa e modificador de ciclo;
 - retry, retomada, melhor recorde, recompensa de clear e recompensa recorrente;
 - como o ciclo mutável atualiza inimigos/condições sem apagar o progresso permanente.
+
+Antes de adicionar sistemas, escreva em uma linha o jogador principal, a emoção que o Abismo entrega e como a câmara reforça o loop de evolução do JLE. O pós-mortem de Tizzy mostra como features para públicos diferentes podem diluir o núcleo; trate isso como risco de design, não como lei causal universal. Simulação de persona não substitui playtest com jogadores novos.
 
 Adapte para controle de um avatar. Não copie equipes, troca de personagens, elementos/reactions, nomes ou ativos de Genshin. Converta escolhas de equipe em modificadores claros da tentativa e inimigos de JLE, sem inventar um segundo sistema de dano. Os vídeos mostram estratégias de composição; extraia somente lições de ritmo, legibilidade, ondas, bosses e estrelas.
 
@@ -74,6 +78,7 @@ Após conferir APIs e nomes reais do projeto, implemente na estrutura existente:
 - instâncias de inimigos isoladas por jogador conforme o padrão de T05/T04. Toda mutação de HP e decisão de clear ocorre no servidor.
 - salvamento idempotente por perfil/ciclo. Resgate duplicado, retry, remote repetido, saída, desconexão ou falha de save não duplica moeda/estrela/prêmio nem apaga progresso válido.
 - HUD/UX para portal, escolha/visão do desafio, condição e bônus atuais, piso/câmara, cronômetro, ondas, estrelas, retry, saída e resultado. Use a estrutura de P08 que existe; não crie uma tela paralela se houver equivalente.
+- UX móvel simples: objetivo, clear, timer, telegraphs e ação principal devem ser entendidos sem tutorial longo. Teste em tela pequena com jogador novo antes de acrescentar texto, botões ou sistemas.
 - registro do estado de melhor clear/estrelas e da temporada com chave/versionamento e reset testável. Não limpar dados antigos sem migração segura.
 - ranking só se o P08/Config atual e o escopo de lançamento o suportarem; validar privacidade, ordenação e reset. Se ausente, use um ranking de MVP finito e documente o que não será ativado, sem inventar leaderboard funcional só visual.
 
@@ -103,4 +108,4 @@ Entregue: mecânica escolhida, fontes usadas, diferenças de Genshin para JLE, r
 
 ## Referências
 
-[[T08-Abismo-Pesquisa|Pesquisa do Abismo]] · [[Tasks - Théo]] · [[Tasks - Pedro]] · [[Design - Core Loop e Sistemas]] · [[Contrato de Integração - Back x Front]]
+[[T08-Abismo-Pesquisa|Pesquisa do Abismo]] · [[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]] · [[00 - Conhecimento Consolidado]] · [[Tasks - Théo]] · [[Tasks - Pedro]] · [[Design - Core Loop e Sistemas]] · [[Contrato de Integração - Back x Front]]

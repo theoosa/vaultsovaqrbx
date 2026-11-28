@@ -17,6 +17,7 @@ Princípios: [[00 - Conhecimento Consolidado#2. Core loop e primeiros minutos]] 
 ## 🌙 Luas — estudos
 - [[03 - Jay - Como faria 100k no Roblox do zero]]: core loop em ≤ 4 passos; primeiros 30–60 s; tempos do Pet Simulator.
 - [[07 - TikTok - Jay - Core loop, D1 e habilidade de game design]]: loop explicável em < 10 s; escada 60 s → 5 min → 30 min → D1.
+- [[15 - YouTube - Tizzy - 4 jogos virais e o fracasso de Boats Go Boom]]: persona única, evitar excesso de features, vitória clara e UX móvel.
 
 ## 🌙 Luas — Fight a Goblin
 - [[Visão geral - Mundos e Armas]]: classes, armas por mundo, origem das armas, mecânica de cada mundo, pets, multiplayer.
